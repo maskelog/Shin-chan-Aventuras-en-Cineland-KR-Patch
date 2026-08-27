@@ -1,0 +1,2 @@
+Me vais a sacar los[0x8013]
+colores, de verdad... [0x8016]

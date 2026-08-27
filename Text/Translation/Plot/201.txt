@@ -1,2 +1,2 @@
-Do you realize what[0x8000]
-you just did?![0x8017]
+네가 방금 한 짓이[0x8000]
+뭔지 알기나 해?! [0x8017]

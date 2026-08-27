@@ -1,4 +1,4 @@
-They say there's a golden[0x8017]
-card on this level, I[0x8017]
-think that's the one[0x8017]
-I am looking for.[0x8017]
+황금 카드가 있다는데[0x8017]
+이 레벨의 카드가[0x8017]
+내가 찾는[0x8017]
+그 카드인 것 같아.[0x8017]

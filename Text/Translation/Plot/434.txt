@@ -1,3 +1,3 @@
-La novedad en Kasukabe,[0x8017]
-la ciudad de Shin-chan,[0x8017]
-esun parque: Cinema-Land![0x8018]
+짱구가 사는 떡잎마을에[0x8017]
+새로 생긴 화제의 놀이공원,[0x8017]
+시네마랜드![0x8018]

@@ -1,0 +1,4 @@
+Si deseo que seáis[0x8012]
+perros...[0x8009]
+¡¡Os convertís en perros[0x8018]
+de verdad!![0x800b]

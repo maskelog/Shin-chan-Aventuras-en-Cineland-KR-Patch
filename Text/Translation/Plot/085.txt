@@ -1,4 +1,4 @@
-Meanwhile, Shin-chan[0x8017]
-is locked up in a cell[0x800c]
-it's there that he[0x800c]
-meets a boy his age.[0x8017]
+한편, 신짱은 감옥에[0x8017]
+갇히게 되고[0x800c]
+그곳에서 같은 나이대의[0x800c]
+소년을 만난다.[0x8017]

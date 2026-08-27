@@ -1,3 +1,3 @@
-Lulu fights fiercely,[0x8015]
-but Habu is victorious...[0x8015]
-And takes Shin-chan![0x8017]
+루루는 맹렬히 싸우지만[0x8015]
+하부가 승리하고...[0x8015]
+신짱을 잡아간다![0x8017]

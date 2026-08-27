@@ -1,0 +1,4 @@
+Puede que alguien[0x8011]
+quiera tus objetos. [0x8014]
+Darlos podría ser[0x8011]
+buena idea...[0x800d]

@@ -1,0 +1,6 @@
+Si uno de esos cartuchos[0x8018]
+cae en la cubierta, [0x8014]
+¡se hundirá el barco![0x8015]
+Shin chan, encárgate de [0x8018]
+echar los cartuchos al[0x8016]
+mar cuando caigan, ¿eh?[0x8017]

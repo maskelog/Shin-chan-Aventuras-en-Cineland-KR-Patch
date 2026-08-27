@@ -1,4 +1,2 @@
-We will come pick you[0x8010]
-up tomorrow morning.[0x8010]
-Let's all enjoy[0x8010]
-the past together![0x8010]
+내일 아침에 데리러 오겠다. [0x8010]
+함께 과거를 즐기자! [0x8010]

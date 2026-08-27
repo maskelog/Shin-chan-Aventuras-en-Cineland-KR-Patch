@@ -1,4 +1,4 @@
-Shinnosuke![0x800c]
+신노스케![0x800c]
 [0x800c]
-Be careful not to fall![0x8012]
-There's holes nearby![0x8012]
+떨어지지 않게 조심해![0x8012]
+근처에 구멍이 있어![0x8012]

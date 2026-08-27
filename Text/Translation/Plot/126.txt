@@ -1,2 +1,2 @@
-Mom! Dad! Shiro wants[0x800e]
-to say something![0x800e]
+엄마! 아빠! 시로가[0x800e]
+할 말이 있대요![0x800e]

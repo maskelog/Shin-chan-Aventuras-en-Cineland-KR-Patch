@@ -1,4 +1,3 @@
-Hey, monkeys! Stop with[0x8015]
-the mean stuff! Go back[0x8015]
-to the jungle and[0x8015]
-live there in peace![0x8015]
+이봐, 원숭이들! 못된 짓 그만해! [0x8015]
+정글로 돌아가서[0x8015]
+평화롭게 살아라! [0x8015]

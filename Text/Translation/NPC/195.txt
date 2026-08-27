@@ -1,2 +1,2 @@
-It looks climbable...[0x8014]
-What's at the end?[0x8014]
+올라갈 수 있을 것 같아...[0x8014]
+끝에는 뭐가 있을까?[0x8014]

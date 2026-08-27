@@ -1,3 +1,3 @@
-Even after you complete[0x8015]
-a level, there might be[0x8015]
-some items left to find.[0x8015]
+레벨을 클리어한 뒤에도[0x8015]
+[0x8015]
+찾지 못한 아이템이 있을 수 있어.[0x8015]

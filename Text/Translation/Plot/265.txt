@@ -1,2 +1,1 @@
-Their strength is greater[0x8016]
-than that of the robot![0x8016]
+그들의 힘은 로봇보다 강했다! [0x8016]

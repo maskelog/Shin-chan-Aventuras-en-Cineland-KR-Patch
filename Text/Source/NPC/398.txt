@@ -1,0 +1,4 @@
+Con este traje, seguro[0x8016]
+que puedes cruzar. [0x8013]
+¡Pero cuidado[0x800d]
+con la energía![0x800f]

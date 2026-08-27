@@ -1,0 +1,2 @@
+Ojo al nivel de energía[0x8017]
+Si se acaba, ¡te caes![0x8016]

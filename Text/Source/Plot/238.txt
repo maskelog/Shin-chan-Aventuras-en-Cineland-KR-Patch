@@ -1,0 +1,5 @@
+¡Avisa a la gente de la[0x8017]
+base por megafonía![0x8013]
+¡Que dejen las armas y[0x8016]
+corran al dirigible![0x8014]
+¡Tenemos 3 minutos![0x8013]

@@ -1,0 +1,4 @@
+Disculpen,[0x800a]
+no me he presentado[0x8013]
+Soy el director[0x800f]
+de CineLand. [0x800d]

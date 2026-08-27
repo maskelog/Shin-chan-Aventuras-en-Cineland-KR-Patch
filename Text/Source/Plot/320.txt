@@ -1,0 +1,4 @@
+Oye, huir no lleva[0x8012]
+a ninguna parte.[0x8010]
+¿Y si nos metemos[0x8011]
+en el Parque?[0x800d]

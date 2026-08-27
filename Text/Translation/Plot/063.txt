@@ -1,4 +1,4 @@
-A good day like any[0x800d]
-other, on a raffle,[0x800d]
-Shin-chan wins[0x800f]
-a trip abroad![0x8017]
+평범한 어느 날,[0x800d]
+추첨에서 신짱이[0x800d]
+해외 여행을[0x800f]
+당첨받았다![0x8017]

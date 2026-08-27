@@ -1,4 +1,3 @@
-The cars take everyone[0x8017]
-back to their homes.[0x8017]
-They all return to their[0x8017]
-21th century lifes.[0x8017]
+차들은 모두를 집으로 데려갔다. [0x8017]
+그들은 21세기의 삶으로[0x8017]
+돌아갔다. [0x8017]

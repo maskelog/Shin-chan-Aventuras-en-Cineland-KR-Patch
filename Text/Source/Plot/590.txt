@@ -1,0 +1,2 @@
+Si no podéis volver, [0x8015]
+venid al castillo. [0x8013]

@@ -1,3 +1,2 @@
-Musculman:[0x800a]
-It must have been[0x8018]
-the blast wave.[0x8018]
+머슬맨: [0x800a]
+폭풍의 충격파였겠지. [0x8018]

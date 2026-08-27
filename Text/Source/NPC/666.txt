@@ -1,0 +1,7 @@
+Michi[0x8005]
+¿Sabías que la puerta...[0x8018]
+... Del pasillo central[0x8017]
+lleva a los minijuegos?[0x8017]
+Según superas las fases[0x8017]
+¡aumentan los juegos![0x8015]
+¡Qué divertido![0x800f]

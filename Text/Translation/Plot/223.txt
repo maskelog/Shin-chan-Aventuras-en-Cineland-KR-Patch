@@ -1,3 +1,2 @@
-He tells them that the[0x8014]
-kids have been kidnapped[0x8014]
-by the Pig's Hoof Gang.[0x8014]
+그는 아이들이 돼지발굽단에게[0x8014]
+납치됐다고 말했다. [0x8014]

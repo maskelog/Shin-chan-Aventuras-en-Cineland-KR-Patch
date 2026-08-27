@@ -1,3 +1,3 @@
-There are some spots[0x8015]
-that are sparkly![0x8015]
-Isn't that weird?[0x8015]
+반짝이는 곳이[0x8015]
+몇 군데 있어![0x8015]
+이상하지 않아?[0x8015]

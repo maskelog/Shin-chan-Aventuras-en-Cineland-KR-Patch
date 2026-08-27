@@ -1,4 +1,4 @@
-I need to climb up there[0x8012]
-to stop the witches![0x8012]
-I have to get there[0x8013]
-without getting caught![0x8012]
+저 위로 올라가서[0x8012]
+마녀들을 막아야 해![0x8012]
+들키지 않고[0x8013]
+거기까지 가야 해![0x8012]

@@ -1,0 +1,4 @@
+La tarjeta dorada de[0x8014]
+aquí llama a otro héroe. [0x8019]
+¿Qué tipo de héroe será?[0x8018]
+Tengo ganas de verlo...[0x8017]

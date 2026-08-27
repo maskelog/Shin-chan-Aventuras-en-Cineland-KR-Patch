@@ -1,2 +1,2 @@
-The Action Mask suit is[0x8015]
-helpful for this level![0x8015]
+액션가면 슈트는[0x8015]
+이 레벨에 도움이 돼![0x8015]

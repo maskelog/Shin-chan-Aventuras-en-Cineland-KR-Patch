@@ -1,0 +1,6 @@
+Los coches devuelven[0x8014]
+a la gente a sus casas.[0x8017]
+A partir de mañana[0x8012]
+[0x8000]
+volverán a vivir[0x8010]
+en el s. XXI.[0x800d]

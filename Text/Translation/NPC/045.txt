@@ -1,1 +1,1 @@
-Chicken is so tasty.[0x8018]
+닭고기는 정말 맛있어.[0x8018]

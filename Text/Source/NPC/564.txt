@@ -1,0 +1,2 @@
+Usa la patada en pared[0x8016]
+en pasillos estrechos.[0x8016]

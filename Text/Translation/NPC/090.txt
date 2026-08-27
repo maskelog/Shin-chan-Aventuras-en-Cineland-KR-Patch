@@ -1,4 +1,4 @@
-With that suit, monkeys[0x8018]
-will ignore you...[0x8018]
-Not like that's going to[0x8018]
-make a difference here.[0x8018]
+그 슈트를 입으면 원숭이들이[0x8018]
+너를 무시할 거야...[0x8018]
+그렇다고 여기서[0x8018]
+달라질 건 없지만.[0x8018]

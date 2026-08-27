@@ -1,2 +1,2 @@
-So what does that[0x8015]
-have to do with us?![0x8015]
+그래서 그게 우리와[0x8015]
+무슨 상관인데요?![0x8015]

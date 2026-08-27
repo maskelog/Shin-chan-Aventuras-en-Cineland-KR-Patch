@@ -1,0 +1,3 @@
+Oye, Shinnosuke.[0x8010]
+¿De dónde has sacado [0x8015]
+el traje? ¡Anda, dímelo![0x8018]

@@ -1,4 +1,3 @@
-Let's leave the island[0x8010]
-as soon as possible![0x8010]
-Who knows what[0x8010]
-he is up to.[0x8010]
+최대한 빨리 섬을 떠나자! [0x8010]
+녀석이 무슨 꾸민 짓인지[0x8010]
+아무도 몰라. [0x8010]

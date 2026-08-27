@@ -1,4 +1,4 @@
-The snakes hide stuff[0x8017]
-in their tree nests.[0x8017]
-Be careful if you want[0x8017]
-to go get those items...[0x8017]
+뱀은 물건을[0x8017]
+나무 둥지에 숨겨.[0x8017]
+그 아이템을 가지러 가려면[0x8017]
+조심해...[0x8017]

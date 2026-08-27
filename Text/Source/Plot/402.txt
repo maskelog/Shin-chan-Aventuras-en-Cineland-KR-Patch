@@ -1,0 +1,6 @@
+La novedad en Kasukabe,[0x8017]
+la ciudad de Shin chan,[0x8017]
+es un parque: ¡CineLand![0x8018]
+[0x8000]
+¡En él, puedes vivir[0x8014]
+aventuras de cine![0x8012]

@@ -1,2 +1,2 @@
-What is going on?[0x8014]
-This is so unsettling.[0x8014]
+무슨 일이야?[0x8014]
+정말 불안하네.[0x8014]

@@ -1,0 +1,2 @@
+¿Qué más da? [0x800d]
+Volvamos al barco. [0x8013]

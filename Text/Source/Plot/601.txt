@@ -1,0 +1,4 @@
+Oye, papá...[0x800c]
+[0x8000]
+¿Tú crees que          [0x8017]
+Mataré sobrevivirá?[0x8013]

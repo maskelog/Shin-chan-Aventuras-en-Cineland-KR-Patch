@@ -1,2 +1,2 @@
-Kyah! You spooked me! [0x8013]
-Don't do that, darn it![0x8017]
+꺄악! 놀랐잖아! [0x8013]
+그러지 마, 정말![0x8017]

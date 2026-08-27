@@ -1,2 +1,2 @@
-Huh...?[0x800e]
-Whatever you want.[0x800d]
+어...? [0x800e]
+네가 정하면 돼.[0x800d]

@@ -1,4 +1,4 @@
-Shinnosuke![0x800c]
-The Action Beam![0x800f]
-With the Action Stone,[0x8016]
-you too can cast it![0x8018]
+신노스케![0x800c]
+액션 빔이다![0x800f]
+액션 스톤이 있으면[0x8016]
+너도 쓸 수 있어![0x8018]

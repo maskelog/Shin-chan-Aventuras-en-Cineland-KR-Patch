@@ -1,0 +1,6 @@
+¡En la caja de galletas[0x8017]
+de la tienda de chuches,[0x8018]
+le toca el cromo 99,[0x8014]
+un cromo especial![0x8012]
+Con él, podrá viajar[0x8014]
+de una tierra a la otra.[0x8018]

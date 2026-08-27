@@ -1,0 +1,2 @@
+¡El suelo cambia de[0x8013]
+color! Qué raro, ¿no?[0x8015]

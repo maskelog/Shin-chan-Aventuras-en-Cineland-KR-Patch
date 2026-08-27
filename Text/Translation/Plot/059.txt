@@ -1,2 +1,2 @@
-Shinnosuke.[0x800b]
-There's mail for you.[0x8012]
+신노스케.[0x800b]
+네게 편지가 왔어.[0x8012]

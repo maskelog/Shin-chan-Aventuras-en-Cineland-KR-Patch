@@ -1,2 +1,2 @@
-Well said! We will get in[0x8018]
-and free all the adults![0x8018]
+잘했다! 우리가 들어가서[0x8018]
+모든 어른들을 구출하자! [0x8018]

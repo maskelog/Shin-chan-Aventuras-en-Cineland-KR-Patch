@@ -1,0 +1,357 @@
+{
+  "dropped": 0,
+  "events": [
+    {
+      "address": 83886080,
+      "breakpoint_id": 1,
+      "frame": 258,
+      "kind": "write",
+      "pc": 3088,
+      "regs": {
+        "cpsr": {
+          "carry": false,
+          "fiqDisable": true,
+          "irqDisable": false,
+          "negative": true,
+          "overflow": false,
+          "thumb": false,
+          "zero": false
+        },
+        "pc": 3088,
+        "r0": 50364064,
+        "r1": 83886080,
+        "r10": 83887104,
+        "r11": 0,
+        "r12": 50365088,
+        "r13": 50364032,
+        "r14": 3028,
+        "r15": 3088,
+        "r2": 0,
+        "r3": 0,
+        "r4": 0,
+        "r5": 0,
+        "r6": 0,
+        "r7": 0,
+        "r8": 0,
+        "r9": 0
+      },
+      "snapshot": [
+        {
+          "address": 0,
+          "hex": "ffff000000000000000000000000000000000000000000000000000000000000",
+          "memory_type": "gbaPaletteRam"
+        }
+      ],
+      "type": "breakpoint_hit",
+      "value": 0
+    },
+    {
+      "address": 83886084,
+      "breakpoint_id": 1,
+      "frame": 258,
+      "kind": "write",
+      "pc": 3088,
+      "regs": {
+        "cpsr": {
+          "carry": false,
+          "fiqDisable": true,
+          "irqDisable": false,
+          "negative": true,
+          "overflow": false,
+          "thumb": false,
+          "zero": false
+        },
+        "pc": 3088,
+        "r0": 50364064,
+        "r1": 83886112,
+        "r10": 83887104,
+        "r11": 0,
+        "r12": 50365088,
+        "r13": 50364032,
+        "r14": 3028,
+        "r15": 3088,
+        "r2": 0,
+        "r3": 0,
+        "r4": 0,
+        "r5": 0,
+        "r6": 0,
+        "r7": 0,
+        "r8": 0,
+        "r9": 0
+      },
+      "snapshot": [
+        {
+          "address": 0,
+          "hex": "0000000000000000000000000000000000000000000000000000000000000000",
+          "memory_type": "gbaPaletteRam"
+        }
+      ],
+      "type": "breakpoint_hit",
+      "value": 0
+    },
+    {
+      "address": 83886088,
+      "breakpoint_id": 1,
+      "frame": 258,
+      "kind": "write",
+      "pc": 3088,
+      "regs": {
+        "cpsr": {
+          "carry": false,
+          "fiqDisable": true,
+          "irqDisable": false,
+          "negative": true,
+          "overflow": false,
+          "thumb": false,
+          "zero": false
+        },
+        "pc": 3088,
+        "r0": 50364064,
+        "r1": 83886112,
+        "r10": 83887104,
+        "r11": 0,
+        "r12": 50365088,
+        "r13": 50364032,
+        "r14": 3028,
+        "r15": 3088,
+        "r2": 0,
+        "r3": 0,
+        "r4": 0,
+        "r5": 0,
+        "r6": 0,
+        "r7": 0,
+        "r8": 0,
+        "r9": 0
+      },
+      "snapshot": [
+        {
+          "address": 0,
+          "hex": "0000000000000000000000000000000000000000000000000000000000000000",
+          "memory_type": "gbaPaletteRam"
+        }
+      ],
+      "type": "breakpoint_hit",
+      "value": 0
+    },
+    {
+      "address": 83886092,
+      "breakpoint_id": 1,
+      "frame": 258,
+      "kind": "write",
+      "pc": 3088,
+      "regs": {
+        "cpsr": {
+          "carry": false,
+          "fiqDisable": true,
+          "irqDisable": false,
+          "negative": true,
+          "overflow": false,
+          "thumb": false,
+          "zero": false
+        },
+        "pc": 3088,
+        "r0": 50364064,
+        "r1": 83886112,
+        "r10": 83887104,
+        "r11": 0,
+        "r12": 50365088,
+        "r13": 50364032,
+        "r14": 3028,
+        "r15": 3088,
+        "r2": 0,
+        "r3": 0,
+        "r4": 0,
+        "r5": 0,
+        "r6": 0,
+        "r7": 0,
+        "r8": 0,
+        "r9": 0
+      },
+      "snapshot": [
+        {
+          "address": 0,
+          "hex": "0000000000000000000000000000000000000000000000000000000000000000",
+          "memory_type": "gbaPaletteRam"
+        }
+      ],
+      "type": "breakpoint_hit",
+      "value": 0
+    },
+    {
+      "address": 83886096,
+      "breakpoint_id": 1,
+      "frame": 258,
+      "kind": "write",
+      "pc": 3088,
+      "regs": {
+        "cpsr": {
+          "carry": false,
+          "fiqDisable": true,
+          "irqDisable": false,
+          "negative": true,
+          "overflow": false,
+          "thumb": false,
+          "zero": false
+        },
+        "pc": 3088,
+        "r0": 50364064,
+        "r1": 83886112,
+        "r10": 83887104,
+        "r11": 0,
+        "r12": 50365088,
+        "r13": 50364032,
+        "r14": 3028,
+        "r15": 3088,
+        "r2": 0,
+        "r3": 0,
+        "r4": 0,
+        "r5": 0,
+        "r6": 0,
+        "r7": 0,
+        "r8": 0,
+        "r9": 0
+      },
+      "snapshot": [
+        {
+          "address": 0,
+          "hex": "0000000000000000000000000000000000000000000000000000000000000000",
+          "memory_type": "gbaPaletteRam"
+        }
+      ],
+      "type": "breakpoint_hit",
+      "value": 0
+    },
+    {
+      "address": 83886100,
+      "breakpoint_id": 1,
+      "frame": 258,
+      "kind": "write",
+      "pc": 3088,
+      "regs": {
+        "cpsr": {
+          "carry": false,
+          "fiqDisable": true,
+          "irqDisable": false,
+          "negative": true,
+          "overflow": false,
+          "thumb": false,
+          "zero": false
+        },
+        "pc": 3088,
+        "r0": 50364064,
+        "r1": 83886112,
+        "r10": 83887104,
+        "r11": 0,
+        "r12": 50365088,
+        "r13": 50364032,
+        "r14": 3028,
+        "r15": 3088,
+        "r2": 0,
+        "r3": 0,
+        "r4": 0,
+        "r5": 0,
+        "r6": 0,
+        "r7": 0,
+        "r8": 0,
+        "r9": 0
+      },
+      "snapshot": [
+        {
+          "address": 0,
+          "hex": "0000000000000000000000000000000000000000000000000000000000000000",
+          "memory_type": "gbaPaletteRam"
+        }
+      ],
+      "type": "breakpoint_hit",
+      "value": 0
+    },
+    {
+      "address": 83886104,
+      "breakpoint_id": 1,
+      "frame": 258,
+      "kind": "write",
+      "pc": 3088,
+      "regs": {
+        "cpsr": {
+          "carry": false,
+          "fiqDisable": true,
+          "irqDisable": false,
+          "negative": true,
+          "overflow": false,
+          "thumb": false,
+          "zero": false
+        },
+        "pc": 3088,
+        "r0": 50364064,
+        "r1": 83886112,
+        "r10": 83887104,
+        "r11": 0,
+        "r12": 50365088,
+        "r13": 50364032,
+        "r14": 3028,
+        "r15": 3088,
+        "r2": 0,
+        "r3": 0,
+        "r4": 0,
+        "r5": 0,
+        "r6": 0,
+        "r7": 0,
+        "r8": 0,
+        "r9": 0
+      },
+      "snapshot": [
+        {
+          "address": 0,
+          "hex": "0000000000000000000000000000000000000000000000000000000000000000",
+          "memory_type": "gbaPaletteRam"
+        }
+      ],
+      "type": "breakpoint_hit",
+      "value": 0
+    },
+    {
+      "address": 83886108,
+      "breakpoint_id": 1,
+      "frame": 258,
+      "kind": "write",
+      "pc": 3088,
+      "regs": {
+        "cpsr": {
+          "carry": false,
+          "fiqDisable": true,
+          "irqDisable": false,
+          "negative": true,
+          "overflow": false,
+          "thumb": false,
+          "zero": false
+        },
+        "pc": 3088,
+        "r0": 50364064,
+        "r1": 83886112,
+        "r10": 83887104,
+        "r11": 0,
+        "r12": 50365088,
+        "r13": 50364032,
+        "r14": 3028,
+        "r15": 3088,
+        "r2": 0,
+        "r3": 0,
+        "r4": 0,
+        "r5": 0,
+        "r6": 0,
+        "r7": 0,
+        "r8": 0,
+        "r9": 0
+      },
+      "snapshot": [
+        {
+          "address": 0,
+          "hex": "0000000000000000000000000000000000000000000000000000000000000000",
+          "memory_type": "gbaPaletteRam"
+        }
+      ],
+      "type": "breakpoint_hit",
+      "value": 0
+    }
+  ]
+}

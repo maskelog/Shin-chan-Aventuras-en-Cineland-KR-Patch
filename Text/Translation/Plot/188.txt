@@ -1,4 +1,4 @@
-A man named Hecson[0x8000]
-suddenly barges in,[0x8000]
-he wants to take the ball[0x8000]
-that Himawari swallowed.[0x8000]
+헥슨이라는 남자가[0x8000]
+갑자기 난입해 왔다. [0x8000]
+그는 히마와리가 삼킨 구슬을[0x8000]
+빼앗아 가려 했다. [0x8000]

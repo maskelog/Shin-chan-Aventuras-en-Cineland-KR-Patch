@@ -1,3 +1,2 @@
-When both insert[0x8010]
-their keystones, the[0x8012]
-Palace door is sealed. [0x8017]
+두 사람이 열쇠돌을 넣자[0x8010]
+궁전 문은 봉인되었다. [0x8017]

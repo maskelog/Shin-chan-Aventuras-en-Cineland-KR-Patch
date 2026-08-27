@@ -1,4 +1,4 @@
-It looks like the cable[0x8016]
-cars only go down...[0x8016]
-How are you supposed to[0x8016]
-get to the other side?[0x8016]
+케이블카는[0x8016]
+아래로만 가는 것 같아...[0x8016]
+어떻게 반대편으로[0x8016]
+가야 하지?[0x8016]

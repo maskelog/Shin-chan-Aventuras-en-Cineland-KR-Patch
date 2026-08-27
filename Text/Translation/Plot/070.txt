@@ -1,4 +1,4 @@
-Prince?![0x800c]
-Prince Sunnokeshi!![0x8017]
-It's me, Lulu![0x800e]
-My grace, you are safe![0x8010]
+왕자님?! [0x800c]
+썬노케시 왕자님!![0x8017]
+저예요, 루루예요![0x800e]
+전하, 무사하셨군요![0x8010]

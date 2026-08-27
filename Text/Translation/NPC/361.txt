@@ -1,2 +1,2 @@
-You sure that'll work?[0x8017]
-What if you get tired?[0x8017]
+정말 그게 될까?[0x8017]
+지치면 어떡해?[0x8017]

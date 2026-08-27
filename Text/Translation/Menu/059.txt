@@ -1,1 +1,1 @@
-Pirate hat[0x800c]
+아이템[0x800c]

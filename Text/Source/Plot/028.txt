@@ -1,0 +1,3 @@
+Cuando tengas problemas,[0x8018]
+pulsa R para llamarnos.[0x8017]
+¡Nosotros te ayudaremos![0x8018]

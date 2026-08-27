@@ -1,4 +1,4 @@
-Huh... A blast door...[0x8018]
+어라... 방폭문이네...[0x8018]
 [0x8018]
-The Action Beam will[0x8018]
-be useful for this.[0x8018]
+액션 빔이[0x8018]
+여기에 유용할 거야.[0x8018]

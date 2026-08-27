@@ -1,0 +1,4 @@
+Oh, no me he presentado.[0x8018]
+Soy Mike Mizuho,[0x8010]
+director de CineLand.[0x8015]
+¡Ya nos conocemos![0x8012]

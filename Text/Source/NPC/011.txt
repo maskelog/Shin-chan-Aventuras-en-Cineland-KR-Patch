@@ -1,0 +1,4 @@
+Masao[0x8005]
+Fase O1[0x8007]
+Abeja[0x8005]
+No superada[0x800b]

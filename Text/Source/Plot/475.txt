@@ -1,0 +1,4 @@
+¡¿Qué sugieres?![0x8010]
+[0x8000]
+¡No hay más remedio[0x8013]
+que pasar esa pantalla![0x8017]

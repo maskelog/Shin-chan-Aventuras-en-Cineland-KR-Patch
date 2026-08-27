@@ -1,2 +1,2 @@
-With the monkey suit you[0x8018]
-might just fool them...[0x8018]
+원숭이 슈트를 입으면[0x8018]
+그들을 속일 수도 있어...[0x8018]

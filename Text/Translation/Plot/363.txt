@@ -1,2 +1,2 @@
-He also said their base[0x800c]
-is in Atami, right?[0x800c]
+본거지는 아타미라고[0x800c]
+했었지, 그치? [0x800c]

@@ -1,4 +1,3 @@
-The helmet will interface[0x8018]
-with your mind and allow[0x8018]
-you to transform into a[0x8018]
-powerful giant robot![0x8018]
+헬멧은 네 정신과 연결되어[0x8018]
+강력한 거대 로봇으로[0x8018]
+변신할 수 있게 해 줄 거야! [0x8018]

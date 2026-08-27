@@ -1,4 +1,4 @@
-Having trouble jumping[0x8018]
-high enough?[0x8018]
-Don't sweat it. [0x8017]
-Hop on, let's go!    [0x8017]
+점프가 높이 안 뛰어져서[0x8018]
+고민하고 있니?[0x8018]
+걱정할 것 없어.[0x8017]
+어서 타고 가자![0x8017]

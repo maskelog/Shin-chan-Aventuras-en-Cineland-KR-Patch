@@ -1,0 +1,4 @@
+Cuando empiece      [0x8014]
+la ofensiva, aprovechad[0x8017]
+para huir en la[0x800f]
+montura metálica. [0x8012]

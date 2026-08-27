@@ -1,2 +1,2 @@
-Aboard the next train,[0x8015]
-a young woman arrives. [0x8015]
+다음 기차에 젊은[0x8015]
+여성이 탑승해 온다. [0x8015]

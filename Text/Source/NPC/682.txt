@@ -1,0 +1,6 @@
+¿Has ido al mostrador [0x8016]
+derecho en esta planta? [0x8018]
+Allí podrás ver tu[0x8012]
+[quote]colección[quote], [0x800d]
+que aumenta cuantas más[0x8017]
+tarjetas azules reúnas.[0x8017]

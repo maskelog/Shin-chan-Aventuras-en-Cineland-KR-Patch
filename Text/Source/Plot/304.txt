@@ -1,0 +1,4 @@
+¡Hey, vosotros! [0x8010]
+¡Escuchadme bien! [0x8012]
+¡Veréis qué les pasa a[0x8016]
+quienes me desobedecen![0x8017]

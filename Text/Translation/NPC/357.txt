@@ -1,2 +1,2 @@
-Kyah! You spooked me! [0x8013]
-You'll make me fall![0x8017]
+꺄악! 놀랐잖아! [0x8013]
+떨어지게 할 거야![0x8017]

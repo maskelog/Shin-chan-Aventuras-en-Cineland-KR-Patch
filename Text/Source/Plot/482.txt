@@ -1,0 +1,4 @@
+Es muy precipitado...[0x8015]
+Tengo que mentalizarme.[0x8017]
+No me hagas daño, ¿eh?[0x8016]
+[0x8000]

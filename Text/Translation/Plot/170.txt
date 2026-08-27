@@ -1,4 +1,3 @@
-Ring Snow Storm fights[0x800f]
-against the robot and she[0x8016]
-gives Shin-chan the[0x8015]
-[quote]defender's helmet[quote].[0x8016]
+링 스노 스톰이 로봇과 싸우며[0x800f]
+신짱에게 [quote]수호자 헬멧[quote]을[0x8016]
+건넸다. [0x8015]

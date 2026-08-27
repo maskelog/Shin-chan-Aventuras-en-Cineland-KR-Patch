@@ -1,2 +1,1 @@
-You got the 40th[0x8015]
-collectible card.[0x800a]
+카드 40![0x800a]

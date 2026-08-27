@@ -1,0 +1,2 @@
+Hay máquinas virtuales.[0x8017]
+Parece ciencia-ficción.[0x8017]

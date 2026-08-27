@@ -1,0 +1,2 @@
+¿A qué esperas?[0x800f]
+¡Va, sigue al ascensor![0x8017]

@@ -1,2 +1,2 @@
-Hey! Where's the guy?[0x8010]
-That scoundrel![0x8010]
+이봐! 녀석은 어디 갔어? [0x8010]
+그 악당! [0x8010]

@@ -1,4 +1,4 @@
-Oh! That's the Action[0x8012]
-Suit I myself made![0x8012]
-Be nice to it, ok?[0x8012]
-High cut, high cut![0x8012]
+와! 저건 액션[0x8012]
+내가 직접 만든 슈트야![0x8012]
+잘 대해 줘, 알겠지?[0x8012]
+하이킥, 하이킥![0x8012]

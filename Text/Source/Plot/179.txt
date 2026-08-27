@@ -1,0 +1,4 @@
+Kantam derrota con[0x8012]
+su Ultra Rayo al rival.[0x8017]
+¡¡Ahora sí, es el fin[0x8015]
+de Chist E’malo!![0x8011]

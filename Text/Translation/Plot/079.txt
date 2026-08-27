@@ -1,4 +1,4 @@
-When they thought this[0x8016]
-whole ordeal was over,[0x8018]
-the White Snake Gang[0x8015]
-attacks once again![0x8010]
+모든 고난이 끝났다고[0x8016]
+생각한 순간,[0x8018]
+백화뱀단이 또다시[0x8015]
+습격해 온다![0x8010]

@@ -1,4 +1,4 @@
-The last level is...[0x8013]
-Struggling in vain![0x8013]
-What are you waiting for?[0x8013]
-Ha, ha, ha...[0x8013]
+마지막 스테이지는...[0x8013]
+헛된 발버둥![0x8013]
+뭘 기다리고 있지?[0x8013]
+하, 하, 하...[0x8013]

@@ -1,2 +1,2 @@
-The Action Beam...[0x8014]
-It can break stuff.[0x8014]
+액션 빔...[0x8014]
+물건을 부술 수 있어.[0x8014]

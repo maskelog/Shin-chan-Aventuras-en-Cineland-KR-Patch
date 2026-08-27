@@ -1,2 +1,2 @@
-Ha, ha, ha... Exactly![0x8016]
-It'll be a big surprise![0x8018]
+하, 하, 하... 맞아요![0x8016]
+깜짝 놀라실 겁니다![0x8018]

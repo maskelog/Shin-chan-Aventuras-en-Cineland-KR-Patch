@@ -1,0 +1,3 @@
+Kazama Cinecon[0x800e]
+Normal[0x8006]
+Cinecon 1[0x8009]

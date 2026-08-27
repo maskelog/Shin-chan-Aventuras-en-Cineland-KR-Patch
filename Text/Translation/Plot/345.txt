@@ -1,2 +1,2 @@
-Look at the essence[0x8017]
-level readings.[0x8017]
+본질 수치 측정값을[0x8017]
+봐라. [0x8017]

@@ -1,4 +1,4 @@
-W... Wait![0x8014]
-If you do that, a huge[0x8014]
-ammount of energy will[0x8014]
-go lose and... Aaargh![0x8014]
+잠... 잠깐![0x8014]
+그렇게 하면 엄청난[0x8014]
+양의 에너지가[0x8014]
+새어 나가서... 으아악![0x8014]

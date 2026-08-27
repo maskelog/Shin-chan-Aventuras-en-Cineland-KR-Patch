@@ -1,2 +1,1 @@
-You got the 1st[0x8015]
-collectible card. [0x800a]
+카드 1![0x800a]

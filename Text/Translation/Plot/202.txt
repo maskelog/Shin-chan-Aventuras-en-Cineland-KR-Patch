@@ -1,2 +1,2 @@
-The idol is bathed in[0x8000]
-light, and out comes...[0x8000]
+우상이 빛을 머금으며[0x8000]
+그중에서 나타난 것은... [0x8000]

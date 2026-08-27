@@ -1,2 +1,2 @@
-That suit isn't[0x8014]
-very useful here...[0x8014]
+그 슈트는 여기서[0x8014]
+별로 쓸모없어...[0x8014]

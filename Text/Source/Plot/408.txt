@@ -1,0 +1,5 @@
+La verdad es que[0x8010]
+pinta interesante.[0x8012]
+Podríamos probarlo,[0x8013]
+no será tan caro[0x8010]
+Venga, ¿nos animamos?[0x8015]

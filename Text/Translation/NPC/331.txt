@@ -1,2 +1,2 @@
-The monkey suit[0x8013]
-is no good here...[0x8013]
+원숭이 슈트는[0x8013]
+여기서 쓸모없어...[0x8013]

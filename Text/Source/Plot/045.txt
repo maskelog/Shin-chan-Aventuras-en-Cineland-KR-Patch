@@ -1,0 +1,6 @@
+¿En serio?[0x800a]
+¿Irás? [0x8007]
+¡En las afueras está mi[0x8017]
+Súper Triciclo volador![0x8017]
+¡Con él, irás a Shinjuku[0x8018]
+en un santiamén![0x8010]

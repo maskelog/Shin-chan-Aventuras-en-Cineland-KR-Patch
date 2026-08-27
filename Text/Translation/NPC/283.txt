@@ -1,2 +1,2 @@
-Before the snakes attack,[0x8016]
-you will see leafs fall![0x8016]
+뱀이 공격하기 전에[0x8016]
+나뭇잎이 떨어지는 걸 보게 될 거야![0x8016]

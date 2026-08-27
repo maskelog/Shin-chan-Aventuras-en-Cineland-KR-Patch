@@ -1,2 +1,2 @@
-Okay! Here he comes, the[0x8014]
-mighty Kuntam Robo![0x8010]
+좋아! 강력한 쿤탐 로보가[0x8014]
+등장한다! [0x8010]

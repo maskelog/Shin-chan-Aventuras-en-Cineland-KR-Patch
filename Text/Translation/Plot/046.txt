@@ -1,2 +1,2 @@
-The city is full of[0x8017]
-inavaders. Be careful![0x8018]
+도시는 침입자로 가득해.[0x8017]
+조심해![0x8018]

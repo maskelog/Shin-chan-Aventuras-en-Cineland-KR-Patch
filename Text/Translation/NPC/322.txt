@@ -1,2 +1,2 @@
-So many froggy spots...[0x8011]
-Where do they lead?[0x8011]
+개구리 발판이 정말 많네...[0x8011]
+어디로 이어질까?[0x8011]

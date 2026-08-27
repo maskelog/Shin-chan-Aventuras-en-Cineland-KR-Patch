@@ -1,0 +1,3 @@
+Empleada O1[0x800b]
+Normal[0x8006]
+Cinecon 3[0x8009]

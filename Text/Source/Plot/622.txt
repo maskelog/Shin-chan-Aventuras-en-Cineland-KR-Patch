@@ -1,0 +1,4 @@
+¡Pulsa los comandos[0x8013]
+conmigo, vamos![0x800f]
+¡¡Más rápido pulses los[0x8017]
+botones, más puntos!![0x8015]

@@ -1,0 +1,4 @@
+Esos somos nosotros.[0x8014]
+[0x8000]
+Venimos de muy lejos[0x8014]
+para encontrarte.[0x8011]

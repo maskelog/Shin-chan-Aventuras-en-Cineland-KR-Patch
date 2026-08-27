@@ -1,3 +1,2 @@
-I must ask you to come[0x8014]
-with me to the Warring[0x8014]
-States Period![0x8014]
+나와 함께 전국 시대로[0x8014]
+와 줬으면 해! [0x8014]

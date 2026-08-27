@@ -1,4 +1,4 @@
-The Action Mask suit is[0x8018]
-the best combat suit![0x8018]
-Use the Ultra Kick by[0x8018]
-pressing B after a jump![0x8018]
+액션가면 슈트는[0x8018]
+최고의 전투 슈트야![0x8018]
+점프 후 B를 눌러[0x8018]
+울트라 킥을 써![0x8018]

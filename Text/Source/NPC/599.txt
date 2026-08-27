@@ -1,0 +1,3 @@
+Disculpen el retraso. [0x8016]
+Las pantallas 5 y 6[0x8013]
+están ya preparadas. [0x8015]

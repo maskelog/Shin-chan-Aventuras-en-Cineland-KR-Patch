@@ -1,0 +1,4 @@
+¡El de Ultra Héroe es el[0x8018]
+mejor traje de combate![0x8017]
+¿Usas la Ultra patada?[0x8016]
+¡Con B durante el salto![0x8018]

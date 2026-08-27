@@ -1,0 +1,7 @@
+¡La base va a estallar![0x8017]
+[0x8000]
+Antes de que explote [0x8015]
+la bomba, ¡hay que  [0x8014]
+¡huir de la base![0x8011]
+[0x8000]
+¡Deprisa![0x8009]

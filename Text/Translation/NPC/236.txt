@@ -1,2 +1,2 @@
-What are you waiting for?[0x8017]
-Go race that elevator![0x8017]
+뭘 기다려?[0x8017]
+엘리베이터와 경주해![0x8017]

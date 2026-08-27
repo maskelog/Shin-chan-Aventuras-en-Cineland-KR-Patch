@@ -1,2 +1,2 @@
-I implore of you.[0x8018]
-Please, help us.[0x8016]
+간청한다. [0x8018]
+부탁이다, 도와 달라. [0x8016]

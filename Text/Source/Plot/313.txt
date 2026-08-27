@@ -1,0 +1,4 @@
+Mañana vendremos[0x8010]
+a buscarles.[0x800c]
+¡Disfrutemos juntos[0x8013]
+del pasado![0x800b]

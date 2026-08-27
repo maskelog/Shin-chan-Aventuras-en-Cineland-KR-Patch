@@ -1,4 +1,4 @@
-The blast doors are[0x8018]
-closed! What do we do?[0x8018]
-You will need a lot[0x8018]
-of power to break it.[0x8018]
+방폭문이[0x8018]
+닫혔어! 어떡하지?[0x8018]
+부수려면[0x8018]
+엄청난 힘이 필요해.[0x8018]

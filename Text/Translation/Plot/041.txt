@@ -1,4 +1,4 @@
-You didn't know jack![0x8012]
+네가 아는 건 하나도 없어![0x8012]
 [0x8012]
-You just wanted to[0x8012]
-believe it was true![0x8016]
+그냥 진짜일 거라고[0x8012]
+믿고 싶었을 뿐이잖아![0x8016]

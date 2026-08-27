@@ -1,0 +1,3 @@
+El traje de Ultra Héroe[0x8017]
+ayuda a romper bloques.[0x8017]
+¡Pues voy a buscar![0x8013]

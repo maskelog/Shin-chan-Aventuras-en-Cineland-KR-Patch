@@ -1,0 +1,2 @@
+¡Unos guerreros cuya[0x8014]
+fuerza supera a la mole![0x8018]

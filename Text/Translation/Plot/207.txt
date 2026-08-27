@@ -1,2 +1,1 @@
-Oh no, another[0x8000]
-drag queen![0x8000]
+아니, 또 드래그 퀸이라니! [0x8000]

@@ -1,2 +1,2 @@
-Careful with the bananas:[0x8016]
-They can hurt a bunch![0x8016]
+바나나를 조심해:[0x8016]
+많이 아플 수 있어![0x8016]

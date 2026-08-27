@@ -1,0 +1,3 @@
+Eres importante, ¿no?  [0x8017]
+¡Empezaste la guerra! [0x8016]
+¿Encima te escaqueas?  [0x8017]

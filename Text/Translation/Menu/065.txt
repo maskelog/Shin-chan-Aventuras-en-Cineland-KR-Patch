@@ -1,1 +1,1 @@
-Disposable camera[0x8016]
+아이템[0x8016]

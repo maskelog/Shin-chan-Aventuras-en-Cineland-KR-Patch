@@ -1,2 +1,2 @@
-Strange attire.[0x8011]
-Where do you hail from?[0x8011]
+이상한 옷차림이군.[0x8011]
+어디에서 왔느냐?[0x8011]

@@ -116,7 +116,7 @@ characterDict = {
 "-": " 110",
 "*": " 111",
 "[/]": " 112",
-"[\]": " 113",
+"[\\]": " 113",
 "<": " 114",
 ">": " 115",
 "_": " 116",
@@ -146,40 +146,48 @@ characterDict = {
 "[0x800d]": " 0x800d",
 "[0x800e]": " 0x800e",
 "[0x800f]": " 0x800f",
-"[0x8010]": " 0x8000",
-"[0x8011]": " 0x8001",
-"[0x8012]": " 0x8002",
-"[0x8013]": " 0x8003",
-"[0x8014]": " 0x8004",
-"[0x8015]": " 0x8005",
-"[0x8016]": " 0x8006",
-"[0x8017]": " 0x8007",
-"[0x8018]": " 0x8008",
-"[0x8019]": " 0x8009",
-"[0x801a]": " 0x800a",
-"[0x801b]": " 0x800b",
-"[0x801c]": " 0x800c",
-"[0x801d]": " 0x800d",
-"[0x801e]": " 0x800e",
-"[0x801f]": " 0x800f",
-"[0x8020]": " 0x8000",
-"[0x8021]": " 0x8001",
-"[0x8022]": " 0x8002",
-"[0x8023]": " 0x8003",
-"[0x8024]": " 0x8004",
-"[0x8025]": " 0x8005",
-"[0x8026]": " 0x8006",
-"[0x8027]": " 0x8007",
-"[0x8028]": " 0x8008",
-"[0x8029]": " 0x8009",
-"[0x802a]": " 0x800a",
-"[0x802b]": " 0x800b",
-"[0x802c]": " 0x800c",
-"[0x802d]": " 0x800d",
-"[0x802e]": " 0x800e",
-"[0x802f]": " 0x800f",
+"[0x8010]": " 0x8010",
+"[0x8011]": " 0x8011",
+"[0x8012]": " 0x8012",
+"[0x8013]": " 0x8013",
+"[0x8014]": " 0x8014",
+"[0x8015]": " 0x8015",
+"[0x8016]": " 0x8016",
+"[0x8017]": " 0x8017",
+"[0x8018]": " 0x8018",
+"[0x8019]": " 0x8019",
+"[0x801a]": " 0x801a",
+"[0x801b]": " 0x801b",
+"[0x801c]": " 0x801c",
+"[0x801d]": " 0x801d",
+"[0x801e]": " 0x801e",
+"[0x801f]": " 0x801f",
+"[0x8020]": " 0x8020",
+"[0x8021]": " 0x8021",
+"[0x8022]": " 0x8022",
+"[0x8023]": " 0x8023",
+"[0x8024]": " 0x8024",
+"[0x8025]": " 0x8025",
+"[0x8026]": " 0x8026",
+"[0x8027]": " 0x8027",
+"[0x8028]": " 0x8028",
+"[0x8029]": " 0x8029",
+"[0x802a]": " 0x802a",
+"[0x802b]": " 0x802b",
+"[0x802c]": " 0x802c",
+"[0x802d]": " 0x802d",
+"[0x802e]": " 0x802e",
+"[0x802f]": " 0x802f",
 "\n": "\n"
 }
+
+# Codes from 0x80 through 0x7FFF are available to the Korean extension font.
+# Bit 15 remains reserved for the game's line terminator/control words.
+if os.path.exists("korean_glyphs.txt"):
+    _korean_glyphs = open("korean_glyphs.txt", encoding="utf-8").read()
+    for _i, _char in enumerate(_korean_glyphs):
+        if _char != " ":
+            characterDict[_char] = " " + str(0x80 + _i)
 
 codeDic = {
 "[0x8000]": " 0x8000",
@@ -198,42 +206,51 @@ codeDic = {
 "[0x800d]": " 0x800d",
 "[0x800e]": " 0x800e",
 "[0x800f]": " 0x800f",
-"[0x8010]": " 0x8000",
-"[0x8011]": " 0x8001",
-"[0x8012]": " 0x8002",
-"[0x8013]": " 0x8003",
-"[0x8014]": " 0x8004",
-"[0x8015]": " 0x8005",
-"[0x8016]": " 0x8006",
-"[0x8017]": " 0x8007",
-"[0x8018]": " 0x8008",
-"[0x8019]": " 0x8009",
-"[0x801a]": " 0x800a",
-"[0x801b]": " 0x800b",
-"[0x801c]": " 0x800c",
-"[0x801d]": " 0x800d",
-"[0x801e]": " 0x800e",
-"[0x801f]": " 0x800f",
-"[0x8020]": " 0x8000",
-"[0x8021]": " 0x8001",
-"[0x8022]": " 0x8002",
-"[0x8023]": " 0x8003",
-"[0x8024]": " 0x8004",
-"[0x8025]": " 0x8005",
-"[0x8026]": " 0x8006",
-"[0x8027]": " 0x8007",
-"[0x8028]": " 0x8008",
-"[0x8029]": " 0x8009",
-"[0x802a]": " 0x800a",
-"[0x802b]": " 0x800b",
-"[0x802c]": " 0x800c",
-"[0x802d]": " 0x800d",
-"[0x802e]": " 0x800e",
-"[0x802f]": " 0x800f",
+"[0x8010]": " 0x8010",
+"[0x8011]": " 0x8011",
+"[0x8012]": " 0x8012",
+"[0x8013]": " 0x8013",
+"[0x8014]": " 0x8014",
+"[0x8015]": " 0x8015",
+"[0x8016]": " 0x8016",
+"[0x8017]": " 0x8017",
+"[0x8018]": " 0x8018",
+"[0x8019]": " 0x8019",
+"[0x801a]": " 0x801a",
+"[0x801b]": " 0x801b",
+"[0x801c]": " 0x801c",
+"[0x801d]": " 0x801d",
+"[0x801e]": " 0x801e",
+"[0x801f]": " 0x801f",
+"[0x8020]": " 0x8020",
+"[0x8021]": " 0x8021",
+"[0x8022]": " 0x8022",
+"[0x8023]": " 0x8023",
+"[0x8024]": " 0x8024",
+"[0x8025]": " 0x8025",
+"[0x8026]": " 0x8026",
+"[0x8027]": " 0x8027",
+"[0x8028]": " 0x8028",
+"[0x8029]": " 0x8029",
+"[0x802a]": " 0x802a",
+"[0x802b]": " 0x802b",
+"[0x802c]": " 0x802c",
+"[0x802d]": " 0x802d",
+"[0x802e]": " 0x802e",
+"[0x802f]": " 0x802f",
 "\n": "\n"
 }
 
-def parse(oldfile,newfile,label,oldlabel,offset):
+menuCharacterDict = dict(characterDict)
+if os.path.exists("menu_glyph_map.txt"):
+	with open("menu_glyph_map.txt", encoding="utf-8") as _menu_map:
+		for _line in _menu_map:
+			_slot, _char = _line.rstrip("\n").split("\t", 1)
+			menuCharacterDict[_char] = " " + _slot
+
+KOREAN_RENDER_MARKER = 0x4000
+
+def parse(oldfile,newfile,label,oldlabel,offset,mark_korean=False):
 	error = 0
 	output = []
 	w = open(newfile,"w+")
@@ -252,7 +269,7 @@ def parse(oldfile,newfile,label,oldlabel,offset):
 		output.append(label+"_"+str(i)+":\n")
 		output.append("SHORT ")
 		line = line.replace("\n","")
-		line = stringToDict(line)
+		line = stringToDict(line, mark_korean)
 		if line == "too big":
 			error = 1
 		elif line == "no end":
@@ -269,7 +286,7 @@ def parse(oldfile,newfile,label,oldlabel,offset):
 		w.write("ERROR \"Terminator Error: "+oldlabel+"\"")
 	return
 
-def parseName(oldfile,newfile,label,oldlabel,offset):
+def parseName(oldfile,newfile,label,oldlabel,offset,mark_korean=False):
 	error = 0
 	output = []
 	w = open(newfile,"w+")
@@ -280,7 +297,7 @@ def parseName(oldfile,newfile,label,oldlabel,offset):
 		output.append(label+":\n")
 		output.append("SHORT ")
 		line = line.replace("\n","")
-		line = stringToDict(line)
+		line = stringToDict(line, mark_korean)
 		if line == "too big":
 			error = 1
 		elif line == "no end":
@@ -325,7 +342,7 @@ def parseMenu(oldfile,newfile,label,oldlabel,offset):
 		w.write("ERROR \"Terminator Error: "+oldlabel+"\"")
 	return
 
-def stringToDict(string):
+def stringToDict(string, mark_korean=False):
 	result = ""
 	sample = ""
 	lastsample = ""
@@ -344,7 +361,14 @@ def stringToDict(string):
 				endofstring = 1
 			elif (endofstring == 0)&(sample not in codeDic):
 				size = size+1
-			result = result+characterDict.get(sample)
+			encoded = characterDict.get(sample)
+			# Mark every visible glyph in the extended-dialogue tables.  Mixing
+			# marked Hangul with legacy punctuation in one string makes the
+			# renderer switch descriptor formats mid-line and corrupts .!? glyphs.
+			# Bit-15 control/terminator tokens must remain untouched.
+			if mark_korean and sample not in codeDic:
+				encoded = " " + str(int(encoded.strip(), 0) | KOREAN_RENDER_MARKER)
+			result = result+encoded
 			lastsample = sample
 			sample = ""
 	if endofstring == 0:
@@ -363,7 +387,7 @@ def stringToDictMenu(string):
 	size = 0
 	for i in range(0,len(string)):
 		sample = sample+string[i]
-		if sample in characterDict:
+		if sample in menuCharacterDict:
 			if (sample == " ")&(lastsample == " ")&(endofstring == 0):
 				size = size-1
 				endofstring = 1
@@ -374,7 +398,15 @@ def stringToDictMenu(string):
 				endofstring = 1
 			elif (endofstring == 0)&(sample not in codeDic):
 				size = size+1
-			result = result+characterDict.get(sample)
+			encoded = menuCharacterDict.get(sample)
+			# Menu Hangul has a dark-palette duplicate in the combined font.  Mark
+			# it so the render hook loads that glyph instead of the legacy Latin
+			# font used by screens such as Family.
+			# Do not mix hook-loaded and legacy glyph descriptors within one
+			# string; punctuation after Hangul otherwise becomes corrupt tiles.
+			if sample not in codeDic:
+				encoded = " " + str(int(encoded.strip(), 0) | KOREAN_RENDER_MARKER)
+			result = result+encoded
 			lastsample = sample
 			sample = ""
 	if endofstring == 0:
@@ -385,39 +417,41 @@ def stringToDictMenu(string):
 		result = "too big"
 	return(result)
 
-for dirpath, dirnames, filenames in os.walk(".\Translation\ItemGet"):
+for dirpath, dirnames, filenames in os.walk(".\\Translation\\ItemGet"):
 	i = 0
 	for filename in [f for f in filenames if f.endswith(".txt")]:
 		newlabel = "ItemGet"+str(i)
 		offset = 4857864+(4*i)
-		parse(open(os.path.join(dirpath, filename)),"Parsed\\ItemGet\\"+filename,newlabel,"Translation\\ItemGet\\"+filename,offset)
+		parse(open(os.path.join(dirpath, filename)),"Parsed\\ItemGet\\"+filename,newlabel,"Translation\\ItemGet\\"+filename,offset,True)
 		i = i+1
 
-for dirpath, dirnames, filenames in os.walk(".\Translation\\NPC"):
+for dirpath, dirnames, filenames in os.walk(".\\Translation\\NPC"):
 	i = 0
 	for filename in [f for f in filenames if f.endswith(".txt")]:
 		newlabel = "NPC"+str(i)
 		offset = 4853612+(4*i)
-		parse(open(os.path.join(dirpath, filename)),"Parsed\\NPC\\"+filename,newlabel,"Translation\\NPC\\"+filename,offset)
+		parse(open(os.path.join(dirpath, filename)),"Parsed\\NPC\\"+filename,newlabel,"Translation\\NPC\\"+filename,offset,True)
 		i = i+1
 
-for dirpath, dirnames, filenames in os.walk(".\Translation\Plot"):
+for dirpath, dirnames, filenames in os.walk(".\\Translation\\Plot"):
 	i = 0
 	for filename in [f for f in filenames if f.endswith(".txt")]:
 		newlabel = "Plot"+str(i)
 		offset = 4869340+(4*i)
-		parse(open(os.path.join(dirpath, filename)),"Parsed\\Plot\\"+filename,newlabel,"Translation\\Plot\\"+filename,offset)
+		parse(open(os.path.join(dirpath, filename)),"Parsed\\Plot\\"+filename,newlabel,"Translation\\Plot\\"+filename,offset,True)
 		i = i+1
 
-for dirpath, dirnames, filenames in os.walk(".\Translation\\Names"):
+for dirpath, dirnames, filenames in os.walk(".\\Translation\\Names"):
 	i = 0
 	for filename in [f for f in filenames if f.endswith(".txt")]:
 		newlabel = "Names"+str(i)
 		offset = 4842720+(4*i)
-		parseName(open(os.path.join(dirpath, filename)),"Parsed\\Names\\"+filename,newlabel,"Translation\\Names\\"+filename,offset)
+		# Speaker names are drawn by the same dialogue glyph renderer as the
+		# body text, so they must use the combined-font marker as well.
+		parseName(open(os.path.join(dirpath, filename)),"Parsed\\Names\\"+filename,newlabel,"Translation\\Names\\"+filename,offset,True)
 		i = i+1
 
-for dirpath, dirnames, filenames in os.walk(".\Translation\\Menu"):
+for dirpath, dirnames, filenames in os.walk(".\\Translation\\Menu"):
 	i = 0
 	for filename in [f for f in filenames if f.endswith(".txt")]:
 		skip = 0
@@ -431,24 +465,55 @@ for dirpath, dirnames, filenames in os.walk(".\Translation\\Menu"):
 		i = i+1
 
 w = open("Installer.event","w+")
+# The dialogue renderer indexes 8x16 glyphs as font_base + code * 64.
+# The original ROM only stores the Latin $00-$7F glyphs.  A combined
+# Latin+Korean variable-size font is placed in expanded ROM, and the base
+# pointer is redirected to it.
+w.write("PUSH\n")
+w.write("ORG $493B40\n")
+w.write("POIN KoreanDialogueFont\n")
+w.write("ORG $9FD8\n")
+# Preserve r0, then use an absolute Thumb jump so the renderer helper may live
+# in expanded ROM beyond BL's +/-4 MiB range.  The helper restores r0 before
+# either handling a marked Korean glyph or replaying the overwritten legacy
+# instructions.
+w.write("SHORT $B401 $4801 $4700 $46C0\n")
+w.write("POIN (KoreanDialogueGlyphDma|1)\n")
+w.write("ORG $A8B8C\n")
+w.write("#incbin \"korean_map.bin\"\n")
+# The dialogue palette is copied to IWRAM and DMA'ed to palette RAM every
+# frame.  Patch the actual source blocks (entries 2 and 3), rather than the
+# unrelated font/map data at $A8C90.  All matching blocks share the original
+# dialogue palette signature and cover the resource variants used at runtime.
+for palette_offset in [0xAAD88, 0xAADE8, 0xAD460, 0xCEE0B8,
+					   0xD911A4, 0xDA2F98, 0xDA3378, 0xDA33D8]:
+	w.write(f"ORG ${palette_offset:X}\n")
+	w.write("SHORT $24C0 $24C0\n")
+w.write("POP\n")
+w.write("ALIGN 4\n")
+w.write("KoreanDialogueFont:\n")
+w.write("#incbin \"dialogue_font.bin\"\n")
+w.write("ALIGN 4\n")
+w.write("KoreanDialogueGlyphDma:\n")
+w.write("#incbin \"korean_render_hook.dmp\"\n")
 
-for dirpath, dirnames, filenames in os.walk(".\Translation\ItemGet"):
+for dirpath, dirnames, filenames in os.walk(".\\Translation\\ItemGet"):
 	for filename in [f for f in filenames if f.endswith(".txt")]:
 		w.write("#include \""+"Parsed\\ItemGet\\"+filename+"\"\n")
 		
-for dirpath, dirnames, filenames in os.walk(".\Translation\\NPC"):
+for dirpath, dirnames, filenames in os.walk(".\\Translation\\NPC"):
 	for filename in [f for f in filenames if f.endswith(".txt")]:
 		w.write("#include \""+"Parsed\\NPC\\"+filename+"\"\n")
 		
-for dirpath, dirnames, filenames in os.walk(".\Translation\Plot"):
+for dirpath, dirnames, filenames in os.walk(".\\Translation\\Plot"):
 	for filename in [f for f in filenames if f.endswith(".txt")]:
 		w.write("#include \""+"Parsed\\Plot\\"+filename+"\"\n")
 		
-for dirpath, dirnames, filenames in os.walk(".\Translation\\Names"):
+for dirpath, dirnames, filenames in os.walk(".\\Translation\\Names"):
 	for filename in [f for f in filenames if f.endswith(".txt")]:
 		w.write("#include \""+"Parsed\\Names\\"+filename+"\"\n")
 
-for dirpath, dirnames, filenames in os.walk(".\Translation\\Menu"):
+for dirpath, dirnames, filenames in os.walk(".\\Translation\\Menu"):
 	for filename in [f for f in filenames if f.endswith(".txt")]:
 		skip = 0
 		for line in open(os.path.join(dirpath, filename)):

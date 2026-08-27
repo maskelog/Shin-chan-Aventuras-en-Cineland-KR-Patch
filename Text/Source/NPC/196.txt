@@ -1,0 +1,4 @@
+Shinnosuke, ¿problemas? [0x8018]
+Usa los trajes.[0x800f]
+El Ultra Rayo[0x800d]
+podría servirte. [0x8011]

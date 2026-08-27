@@ -1,0 +1,4 @@
+Nada más llegar,[0x8010]
+¡unos ninjas les atacan![0x8018]
+Por suerte, un guerrero[0x8017]
+acude al rescate. [0x8012]

@@ -1,0 +1,6 @@
+Y ahora, basta con [0x8013]
+saltar a las cuerdas...[0x8017]
+Mm... Para bajar, uso [downarrowchar] [0x8018]
+y A y listos... [0x8010]
+Jo... ¡Son demasiadas[0x8015]
+cosas para recordar! [0x8015]

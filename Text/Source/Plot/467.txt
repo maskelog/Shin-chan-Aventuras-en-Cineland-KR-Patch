@@ -1,0 +1,4 @@
+La gracia está en probar[0x8018]
+la pantalla 12, mujer...[0x8018]
+Ju, ju, ju... [0x800e]
+[0x8000]

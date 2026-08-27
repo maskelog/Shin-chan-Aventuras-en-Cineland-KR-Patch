@@ -1,0 +1,2 @@
+¿Seguro que podrás?[0x8013]
+¿Y si agotas la fuerza?[0x8017]

@@ -1,0 +1,6 @@
+¿Me regalas esa cámara?[0x8017]
+[0x8000]
+A cambio, toma esta foto[0x8018]
+secreta. Guárdala bien. [0x8018]
+Has obtenido el cromo[0x8015]
+número 43. [0x800b]

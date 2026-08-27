@@ -1,3 +1,2 @@
-During the premiere[0x8018]
-wild monkeys show up[0x8018]
-and kidnap the adults.[0x8018]
+시사회 중 야생 원숭이들이 나타나[0x8018]
+어른들을 납치했다. [0x8018]

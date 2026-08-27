@@ -1,0 +1,4 @@
+¡Vosotros! ¡Habéis[0x8012]
+secuestrado al príncipe![0x8018]
+Por vuestro propio bien,[0x8018]
+¡decidme dónde está![0x8014]

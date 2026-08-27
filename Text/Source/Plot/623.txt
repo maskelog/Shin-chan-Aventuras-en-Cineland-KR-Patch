@@ -1,0 +1,6 @@
+¡Bienvenido a En Bici [0x8016]
+a toda marcha! [0x800f]
+Aquí no podrás utilizar [0x8018]
+Familia ni Trajes. [0x8013]
+Tienes 3 intentos.[0x8012]
+Luego, el juego termina.[0x8018]

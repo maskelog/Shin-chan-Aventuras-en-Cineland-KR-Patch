@@ -1,2 +1,2 @@
-What should I do now?[0x8018]
-Night fell upon me.[0x8018]
+이제 어떻게 하지?[0x8018]
+밤이 찾아왔어.[0x8018]

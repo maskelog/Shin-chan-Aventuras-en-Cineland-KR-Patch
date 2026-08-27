@@ -1,0 +1,6 @@
+En pleno salto, con A [0x8016]
+y el Panel de Control[0x8015]
+que apunta a la pared, [0x8017]
+puedo escalar paredes. [0x8017]
+¡Oooh! Jo, los mayores, [0x8018]
+cómo se complican...[0x8014]

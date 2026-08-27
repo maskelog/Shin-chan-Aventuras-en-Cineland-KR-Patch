@@ -1,2 +1,2 @@
-Without the password,[0x8017]
-we can't use the Crown.[0x8017]
+비밀번호 없이는 크라운을[0x8017]
+쓸 수 없다. [0x8017]

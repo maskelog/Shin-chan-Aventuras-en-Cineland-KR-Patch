@@ -1,4 +1,3 @@
-That's right,[0x8018]
-the airship![0x8018]
-It's still in[0x8018]
-the basemenet![0x8018]
+그래, 비행선! [0x8018]
+아직 지하실에[0x8018]
+있어! [0x8018]

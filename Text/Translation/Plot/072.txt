@@ -1,4 +1,4 @@
-Lulu, commander[0x8010]
-of the Royal Guard,[0x8013]
-is searching for[0x8011]
-Prince Sunnokeshi.[0x800b]
+왕실 근위대[0x8010]
+사령관 루루는[0x8013]
+썬노케시 왕자를[0x8011]
+수색하고 있었다.[0x800b]

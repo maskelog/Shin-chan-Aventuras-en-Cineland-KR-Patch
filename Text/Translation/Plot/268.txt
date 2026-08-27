@@ -1,2 +1,1 @@
-Let the water wash[0x8016]
-the pain away...[0x8016]
+물이 고통을 씻어 주길... [0x8016]

@@ -1,2 +1,2 @@
-I knew it! Action Mask[0x8017]
-is real, of course he is![0x8014]
+내가 알았지! 액션가면이[0x8017]
+진짜라니 당연하지![0x8014]

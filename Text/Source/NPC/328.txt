@@ -1,0 +1,4 @@
+¡La persiana cerrada![0x8015]
+¿Y ahora qué?[0x800d]
+Necesito algo con fuerza[0x8018]
+para romperla.[0x800e]

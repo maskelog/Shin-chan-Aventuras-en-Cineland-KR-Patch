@@ -1,2 +1,2 @@
-I knew it! Action[0x8016]
-Mask is unbeatable![0x8016]
+내가 알았지! 액션가면은[0x8016]
+무적이야! [0x8016]

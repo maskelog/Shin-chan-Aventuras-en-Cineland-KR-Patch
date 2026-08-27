@@ -1,1 +1,1 @@
-I can hover with A![0x8017]
+A를 누르면 날아![0x8017]

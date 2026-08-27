@@ -1,0 +1,2 @@
+Extrañas vestiduras.   [0x8017]
+¿De dónde vienes?[0x8011]

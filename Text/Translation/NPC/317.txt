@@ -1,2 +1,2 @@
-With the Action Mask suit[0x8017]
-victory is guaranteed![0x8017]
+액션가면 슈트라면[0x8017]
+승리는 보장돼![0x8017]

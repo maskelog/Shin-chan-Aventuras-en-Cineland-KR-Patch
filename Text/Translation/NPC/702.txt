@@ -1,4 +1,4 @@
-If a level is giving you[0x8017]
-trouble, talk to everyone[0x8017]
-and keep at it until you[0x8017]
-beat it, you can do it![0x8017]
+레벨이 어렵다면[0x8017]
+모두에게 말을 걸고[0x8017]
+계속 도전해서[0x8017]
+해치워, 넌 할 수 있어![0x8017]

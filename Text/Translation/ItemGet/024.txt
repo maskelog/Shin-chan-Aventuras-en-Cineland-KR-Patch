@@ -1,2 +1,1 @@
-You got the 25th[0x8016]
-collectible card.[0x800a]
+카드 25![0x800a]

@@ -1,4 +1,4 @@
-Below the balloon there[0x8014]
-seems to be something...[0x8014]
-But... If you[0x8014]
-fall here then...[0x8014]
+풍선 아래에[0x8014]
+뭔가 있는 것 같아...[0x8014]
+하지만... 여기서[0x8014]
+떨어지면...[0x8014]

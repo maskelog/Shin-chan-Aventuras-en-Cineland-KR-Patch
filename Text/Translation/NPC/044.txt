@@ -1,2 +1,2 @@
-The frog suit! With that[0x8016]
-you can go ot the right![0x8016]
+개구리 슈트야! 그걸 입으면[0x8016]
+오른쪽으로 갈 수 있어![0x8016]

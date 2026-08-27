@@ -1,0 +1,3 @@
+Me he perdido... Con[0x8014]
+la rana podré volver... [0x8018]
+Je, je... [0x800a]

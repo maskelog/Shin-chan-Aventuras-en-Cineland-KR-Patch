@@ -1,3 +1,3 @@
-Shinnosuke Nohara,[0x8012]
-I'm 5 years old.[0x8012]
-And what about you?[0x8011]
+노하라 신노스케,[0x8012]
+5살이야.[0x8012]
+너는 누구야?[0x8011]

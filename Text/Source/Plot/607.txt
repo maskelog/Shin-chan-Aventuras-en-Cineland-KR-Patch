@@ -1,0 +1,5 @@
+¡Encontrarás muchos [0x8014]
+obstáculos en el camino! [0x8019]
+¡Usa mi lavativa! ¡Ponte              [0x8026]
+detrás del enemigo [0x8013]
+y pulsa B para atacarle![0x8018]

@@ -1,4 +1,4 @@
-So Hiroshi's socks[0x8014]
-are very stinky...?[0x8014]
-Enemies would faint if[0x8014]
-they smelt them, right?[0x8014]
+신형만의 양말은[0x8014]
+정말 냄새나...?[0x8014]
+적들이 냄새를 맡으면[0x8014]
+기절하겠지?[0x8014]

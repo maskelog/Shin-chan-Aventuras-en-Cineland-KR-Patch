@@ -1,1 +1,1 @@
-That suit is no good.[0x8017]
+그 슈트는 안 좋아.[0x8017]

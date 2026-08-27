@@ -1,2 +1,1 @@
-He said it was something[0x800c]
-you can't touch...[0x800c]
+만질 수 없는 것이라며... [0x800c]

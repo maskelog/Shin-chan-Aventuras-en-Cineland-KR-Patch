@@ -1,0 +1,42 @@
+{
+  "dropped": 0,
+  "events": [
+    {
+      "address": 134834128,
+      "breakpoint_id": 1,
+      "frame": 826,
+      "kind": "exec",
+      "pc": 134834132,
+      "regs": {
+        "cpsr": {
+          "carry": false,
+          "fiqDisable": false,
+          "irqDisable": false,
+          "negative": false,
+          "overflow": false,
+          "thumb": true,
+          "zero": false
+        },
+        "pc": 134834132,
+        "r0": 10,
+        "r1": 135142556,
+        "r10": 1,
+        "r11": 1,
+        "r12": 134833623,
+        "r13": 50345808,
+        "r14": 134833595,
+        "r15": 134834132,
+        "r2": 33555336,
+        "r3": 134834097,
+        "r4": 33746992,
+        "r5": 33555336,
+        "r6": 1,
+        "r7": 1,
+        "r8": 33746992,
+        "r9": 50341109
+      },
+      "type": "breakpoint_hit",
+      "value": 43
+    }
+  ]
+}

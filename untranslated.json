@@ -1,0 +1,1962 @@
+﻿[
+    {
+        "file":  "Menu\\006.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\011.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\012.txt",
+        "text":  "...[0x8003]"
+    },
+    {
+        "file":  "Menu\\013.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\018.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\023.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\027.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\031.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\034.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\037.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\040.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\043.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\046.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\049.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\052.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\055.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\058.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\061.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\064.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\067.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\070.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\073.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\076.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "Menu\\077.txt",
+        "text":  "???[0x8003]"
+    },
+    {
+        "file":  "Menu\\079.txt",
+        "text":  "j[0xea00]"
+    },
+    {
+        "file":  "NPC\\097.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\098.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\099.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\100.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\101.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\102.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\103.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\104.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\105.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\106.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\107.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\108.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\136.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\138.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\140.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\170.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\171.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\172.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\173.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\174.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\175.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\176.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\177.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\178.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\179.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\180.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\181.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\303.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\304.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\305.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\306.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\307.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\308.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\309.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\310.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\311.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\312.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\313.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\314.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\412.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\413.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\414.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\415.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\416.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\417.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\418.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\419.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\420.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\421.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\422.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\423.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\472.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\473.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\474.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\475.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\476.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\477.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\478.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\479.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\480.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\481.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\482.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\483.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\535.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\539.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\541.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "NPC\\543.txt",
+        "text":  "[0x8000]"
+    },
+    {
+        "file":  "Plot\\000.txt",
+        "text":  "Having trouble jumping[0x8018]\nhigh enough?[0x8018]\nDon\u0027t sweat it. [0x8017]\nHop on, let\u0027s go!    [0x8017]"
+    },
+    {
+        "file":  "Plot\\001.txt",
+        "text":  "If you are in trouble[0x8017]\npress R to call on us.[0x8015]\nWe will lend you a hand![0x8018]"
+    },
+    {
+        "file":  "Plot\\002.txt",
+        "text":  "Well, I can\u0027t go through[0x8016]\na closed door, can I...[0x8016]"
+    },
+    {
+        "file":  "Plot\\003.txt",
+        "text":  "Shin-chan, the![0x8015]\nfrog suit![0x8015]"
+    },
+    {
+        "file":  "Plot\\004.txt",
+        "text":  "Here I go: Helplease![0x8015]"
+    },
+    {
+        "file":  "Plot\\005.txt",
+        "text":  "I lost...[0x800d]"
+    },
+    {
+        "file":  "Plot\\006.txt",
+        "text":  "Thanks, kid. [0x8010]\nI owe you my life![0x8018]\nThere\u0027s more people [0x8018]\nstuck in the lockers.[0x8010]\nI can\u0027t get them open. [0x8016]\nCould you try? [0x8013]\nRescue everyone and[0x8010]\ncome to the exit.[0x8012]"
+    },
+    {
+        "file":  "Plot\\007.txt",
+        "text":  "Many thanks... [0x8013]\n[0x8000]\nCan you reach the lift[0x8014]\nswitch with a butt poke?[0x8016]"
+    },
+    {
+        "file":  "Plot\\008.txt",
+        "text":  "Thanks. Could you go[0x8018]\nhelp everyone else?[0x8013]"
+    },
+    {
+        "file":  "Plot\\009.txt",
+        "text":  "Thanks. Save everyone[0x8010]\nand leave the boat.[0x8018]\nI\u0027ll be waiting at the[0x8010]\nexit with the captain.[0x8017]"
+    },
+    {
+        "file":  "Plot\\010.txt",
+        "text":  "Thanks, boy. [0x8010]\nYou saved my life.[0x8017]\nAs a reward, have these[0x8016]\ncookies from the locker![0x8015]"
+    },
+    {
+        "file":  "Plot\\011.txt",
+        "text":  "Thanks, boy! Could you[0x8018]\ngo help my friends?[0x8014]"
+    },
+    {
+        "file":  "Plot\\012.txt",
+        "text":  "I won\u0027t repeat myself.[0x8016]\nPress A to jump![0x8010]\nWhile in the air, press[0x8018]\nit again to double jump![0x801b]\nTo defeat foes, jump[0x8019]\non them, squish them![0x8015]\nYou can also press B[0x8016]\nto use the butt poke![0x8016]\nThe butt poke[0x8016]\nnever fails![0x8016]\nNow, you be careful out[0x8016]\nthere, alright?![0x8016]"
+    },
+    {
+        "file":  "Plot\\013.txt",
+        "text":  "Alright... If I lose, [0x8018]\nI will leave this planet.[0x8016]"
+    },
+    {
+        "file":  "Plot\\014.txt",
+        "text":  "Show yourself! I know [0x8014]\nyou came from the future,[0x8013]\nI\u0027m well aware![0x8010]"
+    },
+    {
+        "file":  "Plot\\015.txt",
+        "text":  "La... Lalaralaraaa... [0x8016]\nFunky dynamiteee![0x8012]"
+    },
+    {
+        "file":  "Plot\\016.txt",
+        "text":  "Thank you, Shin-chan.[0x8013]\nNow, listen:[0x8010]\nIf you speak with[0x8011]\npeople, they\u0027ll help you! [0x8018]\nPress the [uparrowchar] button[0x8010]\nto interact with them.[0x8016]\nHere, have a blue card![0x8017]\nTry to get them all, ok?[0x8016]"
+    },
+    {
+        "file":  "Plot\\017.txt",
+        "text":  "Oh, nice, the 5th[0x8015]\ncollectible card.[0x8009]\nYeesh, Masao...[0x8015]\nAlways asking for help.[0x8017]"
+    },
+    {
+        "file":  "Plot\\018.txt",
+        "text":  "No fair, Shin-chan![0x8018]\nI even gave you a card... [0x8017]\nWaaah![0x8008]"
+    },
+    {
+        "file":  "Plot\\019.txt",
+        "text":  "Shinnosuke-kun[0x800e]\nThis is a Supertricycle[0x8018]\nIt\u0027s capable of flight.[0x8012]\nIt has three features.[0x8012]\n1: Omnidirectionality.[0x8015]\nYou can use the D-pad to[0x8012]\nmove in any direction you[0x800f]\nwant, without delay.[0x8014]\n2: The trunk attack.[0x8012]\nPress B to strike.[0x8018]\n3: The smoke bomb.[0x8017]\nPress A to launch it.[0x8017]\nThe smoke blinds foes![0x8016]\nGood luck Shin-chan![0x8018]"
+    },
+    {
+        "file":  "Plot\\020.txt",
+        "text":  "Right! Let\u0027s goooo![0x8015]"
+    },
+    {
+        "file":  "Plot\\021.txt",
+        "text":  "Hey, the monkey suit.[0x8017]\nI\u0027ll try it on, mhm.  [0x801a]"
+    },
+    {
+        "file":  "Plot\\022.txt",
+        "text":  "After jumping I can press [0x8016]\nA and the D-pad direction[0x8015]\nthe wall is towards to [0x8017]\nbounce off of it.[0x8017]\nI can climb up walls by[0x8018]\nwall jumping like that![0x8014]\nHeh!, I bet the grownups[0x8018]\nwould never figure it out[0x8018]"
+    },
+    {
+        "file":  "Plot\\023.txt",
+        "text":  "Oh! The monkey[0x8017]\nfrom earlier. [0x8017]"
+    },
+    {
+        "file":  "Plot\\024.txt",
+        "text":  "Ok, I just have to [0x8013]\njump on the ropes...[0x8017]\nTo get down, I use [downarrowchar] and[0x8018]\nA and... That\u0027s it?... [0x8010]\nUgh... There\u0027s too many[0x8015]\nsteps to memorize! [0x8015]"
+    },
+    {
+        "file":  "Plot\\025.txt",
+        "text":  "I need to climb up there[0x8012]\nto stop the witches![0x8012]\nI have to get there[0x8013]\nwithout getting caught![0x8012]"
+    },
+    {
+        "file":  "Plot\\026.txt",
+        "text":  "The base is about to[0x8017]\nbe blown to bits![0x8000]\nQuick, we have to flee[0x8015]\nthe base before that[0x8015]\nbomb goes off on us![0x8015]\n[0x8000]\nHurry up![0x8000]"
+    },
+    {
+        "file":  "Plot\\027.txt",
+        "text":  "Having trouble jumping[0x8018]\nhigh enough?[0x8018]\nDon\u0027t sweat it. [0x8017]\nHop on, let\u0027s go!    [0x8017]"
+    },
+    {
+        "file":  "Plot\\028.txt",
+        "text":  "If you are in trouble[0x8017]\npress R to call on us.[0x8015]\nWe will lend you a hand![0x8018]"
+    },
+    {
+        "file":  "Plot\\029.txt",
+        "text":  "Well, I can\u0027t go through[0x8016]\na closed door, can I...[0x8016]"
+    },
+    {
+        "file":  "Plot\\030.txt",
+        "text":  "Use the help suit![0x8017]\nJust say Helplease![0x800e]"
+    },
+    {
+        "file":  "Plot\\031.txt",
+        "text":  "Here I go:[0x8009]\nHelplease![0x800b]"
+    },
+    {
+        "file":  "Plot\\032.txt",
+        "text":  "I lost... [0x800e]"
+    },
+    {
+        "file":  "Plot\\033.txt",
+        "text":  "I\u0027m hungry... [0x8010]"
+    },
+    {
+        "file":  "Plot\\034.txt",
+        "text":  "Shin-chan convinces his[0x8012]\nmom to buy him cookies.[0x8012]\nIn the cookie pack from[0x8017]\nthe candy story, he gets[0x8017]\nthe 99th card, a very[0x8017]\nspecial collectible card![0x8017]\nWith it, he can jump[0x8017]\nbetween the two worlds![0x8017]"
+    },
+    {
+        "file":  "Plot\\035.txt",
+        "text":  "Shin-chan and Co., chosen[0x8016]\nas the Ultra Soldiers,[0x8018]\nget on the time-space [0x8013]\nmachine in order to[0x8012]\ntravel to a whole[0x8008]\ndifferent world...[0x8013]"
+    },
+    {
+        "file":  "Plot\\036.txt",
+        "text":  "Leotard Devil is laying[0x8017]\nin wait for them.[0x8012]\nShe transforms people[0x8010]\nin a horrible way![0x800b]"
+    },
+    {
+        "file":  "Plot\\037.txt",
+        "text":  "Guys, Action Mask is[0x8016]\nmissing in action![0x800f]\nThey sent him to[0x800f]\nthe other world and[0x800e]\nwe need your help[0x800f]\nto get him back![0x800f]"
+    },
+    {
+        "file":  "Plot\\038.txt",
+        "text":  "So then, the Action Mask[0x8018]\non TV was the real deal?[0x8016]"
+    },
+    {
+        "file":  "Plot\\039.txt",
+        "text":  "That\u0027s right.[0x8007]"
+    },
+    {
+        "file":  "Plot\\040.txt",
+        "text":  "I knew it! Action Mask[0x8017]\nis real, of course he is![0x8014]"
+    },
+    {
+        "file":  "Plot\\041.txt",
+        "text":  "You didn\u0027t know jack![0x8012]\n[0x8012]\nYou just wanted to[0x8012]\nbelieve it was true![0x8016]"
+    },
+    {
+        "file":  "Plot\\042.txt",
+        "text":  "It\u0027s like an[0x800f]\nanime movie...[0x8016]"
+    },
+    {
+        "file":  "Plot\\043.txt",
+        "text":  "If we manage to carry the[0x8017]\nAction Stone to Shinjuku[0x8017]\nAction Mask will be[0x8017]\npulled back to this[0x8017]\ndimension by it...[0x8017]"
+    },
+    {
+        "file":  "Plot\\044.txt",
+        "text":  "I\u0027ll do it![0x800c]\n[0x8000]\nI\u0027ll help Action Mask[0x8016]\nget back home![0x8009]"
+    },
+    {
+        "file":  "Plot\\045.txt",
+        "text":  "Really?![0x800a]\nYou\u0027ll go?! [0x8007]\nMy Supertricycle is in[0x8007]\nthe outskirts!, it can[0x8007]\nfly and will take you[0x8007]\nto Shinjuku in a flash![0x8007]"
+    },
+    {
+        "file":  "Plot\\046.txt",
+        "text":  "The city is full of[0x8017]\ninavaders. Be careful![0x8018]"
+    },
+    {
+        "file":  "Plot\\047.txt",
+        "text":  "When Shin-chan reaches[0x8014]\nthe ship, he finds that[0x8014]\nLeotard Devil was[0x8017]\nwaiting for him![0x8017]"
+    },
+    {
+        "file":  "Plot\\048.txt",
+        "text":  "I am Leotard Devil,[0x8016]\nruler of the planet.[0x8017]\nYou have the Action[0x8014]\nStone in your tummy... [0x8014]\nAnd you are going to[0x8013]\nbe handing it over![0x8013]"
+    },
+    {
+        "file":  "Plot\\049.txt",
+        "text":  "Nah ah![0x800d]\nNot in a million years! [0x8016]"
+    },
+    {
+        "file":  "Plot\\050.txt",
+        "text":  "Action Maaask![0x800f]"
+    },
+    {
+        "file":  "Plot\\051.txt",
+        "text":  "With the Action Stone,[0x8012]\nhe summons Action Mask![0x8015]"
+    },
+    {
+        "file":  "Plot\\052.txt",
+        "text":  "Shinnosuke![0x800c]\nThe Action Beam![0x800f]\nWith the Action Stone,[0x8016]\nyou too can cast it![0x8018]"
+    },
+    {
+        "file":  "Plot\\053.txt",
+        "text":  "Here I go![0x800a]\nAction Beaaam![0x800e]"
+    },
+    {
+        "file":  "Plot\\054.txt",
+        "text":  "Defenseless against the[0x8017]\ncombined Action Beam,[0x8016]\nLeotard Devil surrenders.[0x8012]"
+    },
+    {
+        "file":  "Plot\\055.txt",
+        "text":  "Haaa, ha, ha, ha, ha![0x8016]\nHaaa, ha, ha, ha, ha![0x8016]"
+    },
+    {
+        "file":  "Plot\\056.txt",
+        "text":  "Action Mask[0x800b]\nHere, the Action Stone. [0x8015]"
+    },
+    {
+        "file":  "Plot\\057.txt",
+        "text":  "Thank you, Shinnosuke.[0x8014]\nI want to reward you.[0x8017]"
+    },
+    {
+        "file":  "Plot\\058.txt",
+        "text":  "A few days later... [0x8014]"
+    },
+    {
+        "file":  "Plot\\059.txt",
+        "text":  "Shinnosuke.[0x800b]\nThere\u0027s mail for you.[0x8012]"
+    },
+    {
+        "file":  "Plot\\060.txt",
+        "text":  "Action Mask sent him a[0x8015]\nfull Transformation Kit![0x8018]"
+    },
+    {
+        "file":  "Plot\\061.txt",
+        "text":  "Press the L button to[0x800f]\nopen the suit menu![0x800f]\nThen, choose the suit[0x800f]\nand I will transform into[0x800f]\nAction Mask right there![0x800f]"
+    },
+    {
+        "file":  "Plot\\062.txt",
+        "text":  "Just like Action Mask, I[0x8016]\ncan shoot beams with B![0x8016]\nI can also do a spin[0x8016]\nattack while jumping![0x8016]\nJust press B and [downarrowchar]![0x8016]\n[0x8016]\nThe Action Beam and[0x8016]\nthe Action Whirlwind![0x8016]"
+    },
+    {
+        "file":  "Plot\\063.txt",
+        "text":  "A good day like any[0x800d]\nother, on a raffle,[0x800d]\nShin-chan wins[0x800f]\na trip abroad![0x8017]"
+    },
+    {
+        "file":  "Plot\\064.txt",
+        "text":  "However, this is a trap[0x8013]\nthat the White Snake Gang[0x8018]\ntended for him![0x8018]"
+    },
+    {
+        "file":  "Plot\\065.txt",
+        "text":  "In order to escape from[0x8018]\nthe bad guys, the family[0x8018]\nends up jumping off the[0x8018]\nplane with parachutes![0x8018]"
+    },
+    {
+        "file":  "Plot\\066.txt",
+        "text":  "They land safe and[0x8013]\nsound, but...[0x800d]\nThey end up lost[0x8008]\nin a dense jungle... [0x8013]"
+    },
+    {
+        "file":  "Plot\\067.txt",
+        "text":  "Walking without respite,[0x8014]\nthey find some old ruins.[0x8017]"
+    },
+    {
+        "file":  "Plot\\068.txt",
+        "text":  "A group of monkeys leads[0x8014]\nthem to the train tracks.[0x8017]"
+    },
+    {
+        "file":  "Plot\\069.txt",
+        "text":  "Aboard the next train,[0x8015]\na young woman arrives. [0x8015]"
+    },
+    {
+        "file":  "Plot\\070.txt",
+        "text":  "Prince?![0x800c]\nPrince Sunnokeshi!![0x8017]\nIt\u0027s me, Lulu![0x800e]\nMy grace, you are safe![0x8010]"
+    },
+    {
+        "file":  "Plot\\071.txt",
+        "text":  "Huh...?![0x8009]\n[0x8000]\nYou look just like the,[0x8016]\nprince, somehow... [0x8013]"
+    },
+    {
+        "file":  "Plot\\072.txt",
+        "text":  "Lulu, commander[0x8010]\nof the Royal Guard,[0x8013]\nis searching for[0x8011]\nPrince Sunnokeshi.[0x800b]"
+    },
+    {
+        "file":  "Plot\\073.txt",
+        "text":  "I see... [0x800c]\nPrince Sunnokeshi\u0027s[0x8013]\nkidnappers and the White[0x8018]\nSnake Gang that attacked[0x8017]\nyou are one and the same.[0x8018]"
+    },
+    {
+        "file":  "Plot\\074.txt",
+        "text":  "But why would[0x800f]\nthey do that?![0x800f]"
+    },
+    {
+        "file":  "Plot\\075.txt",
+        "text":  "Finding out and rescuing[0x8017]\nPrince Sunnokeshi[0x8016]\nis my duty![0x800c]"
+    },
+    {
+        "file":  "Plot\\076.txt",
+        "text":  "Even though you[0x8018]\nare so young...[0x8018]"
+    },
+    {
+        "file":  "Plot\\077.txt",
+        "text":  "There are so many[0x8018]\nweird jobs out there.[0x8018]"
+    },
+    {
+        "file":  "Plot\\078.txt",
+        "text":  "My teammates are over at[0x8016]\nthe next train station.[0x8015]\nYou can rest easy now.[0x8018]"
+    },
+    {
+        "file":  "Plot\\079.txt",
+        "text":  "When they thought this[0x8016]\nwhole ordeal was over,[0x8018]\nthe White Snake Gang[0x8015]\nattacks once again![0x8010]"
+    },
+    {
+        "file":  "Plot\\080.txt",
+        "text":  "Luckily Shin-chan just[0x8017]\nhappened to be carrying a[0x8018]\nradio transmitter that[0x8018]\nwill come in handy.[0x8018]"
+    },
+    {
+        "file":  "Plot\\081.txt",
+        "text":  "You! You are the[0x8012]\nprince\u0027s kidnappeers![0x8018]\nFor your own good,[0x8018]\ndisclose his location![0x8014]"
+    },
+    {
+        "file":  "Plot\\082.txt",
+        "text":  "Not a chance...[0x8016]"
+    },
+    {
+        "file":  "Plot\\083.txt",
+        "text":  "Lulu fights fiercely,[0x8015]\nbut Habu is victorious...[0x8015]\nAnd takes Shin-chan![0x8017]"
+    },
+    {
+        "file":  "Plot\\084.txt",
+        "text":  "That man wasn\u0027t[0x8016]\neven armed...[0x8015]\nNext time I will[0x8014]\nsettle the score.[0x800f]\nChange of plans![0x8016]\nStrike back![0x8011]"
+    },
+    {
+        "file":  "Plot\\085.txt",
+        "text":  "Meanwhile, Shin-chan[0x8017]\nis locked up in a cell[0x800c]\nit\u0027s there that he[0x800c]\nmeets a boy his age.[0x8017]"
+    },
+    {
+        "file":  "Plot\\086.txt",
+        "text":  "Oooh?![0x8008]"
+    },
+    {
+        "file":  "Plot\\087.txt",
+        "text":  "Who would you be?[0x800f]"
+    },
+    {
+        "file":  "Plot\\088.txt",
+        "text":  "Shinnosuke Nohara,[0x8012]\nI\u0027m 5 years old.[0x8012]\nAnd what about you?[0x8011]"
+    },
+    {
+        "file":  "Plot\\089.txt",
+        "text":  "Sunnokeshi, prince of[0x8014]\nthe Buri Buri Kingdom. [0x8014]"
+    },
+    {
+        "file":  "Plot\\090.txt",
+        "text":  "Pretty face...[0x800f]"
+    },
+    {
+        "file":  "Plot\\091.txt",
+        "text":  "Uuh... [0x8008]\n[0x8000]\nYou, too, are[0x800f]\nvery handsome. [0x800c]"
+    },
+    {
+        "file":  "Plot\\092.txt",
+        "text":  "I thought so... [0x8011]"
+    },
+    {
+        "file":  "Plot\\093.txt",
+        "text":  "...[0x8003]\n[0x8010]\nWe are like two[0x8010]\npeas in a pod.[0x8010]"
+    },
+    {
+        "file":  "Plot\\094.txt",
+        "text":  "Whaat?! Yeah, no!![0x8014]\nI\u0027m twice as handsome!! [0x8015]"
+    },
+    {
+        "file":  "Plot\\095.txt",
+        "text":  "...[0x8003]"
+    },
+    {
+        "file":  "Plot\\096.txt",
+        "text":  "Have you ever been told[0x8015]\nyou are a bit bizarre?[0x8015]"
+    },
+    {
+        "file":  "Plot\\097.txt",
+        "text":  "All the time![0x800f]\nAhem![0x8006]"
+    },
+    {
+        "file":  "Plot\\098.txt",
+        "text":  "He, he, he... [0x800e]"
+    },
+    {
+        "file":  "Plot\\099.txt",
+        "text":  "We\u0027ll get along fine.[0x8014]\nWe can be friends.[0x800f]\nI\u0027m Shin-chan.[0x8014]\nDo you want me[0x800c]\nto call you Sun-chan[0x8012]\nso it matches my name?[0x800b]"
+    },
+    {
+        "file":  "Plot\\100.txt",
+        "text":  "Huh...?[0x800e]\nWhatever you want.[0x800d]"
+    },
+    {
+        "file":  "Plot\\101.txt",
+        "text":  "I\u0027ll break the seal on[0x8014]\nyour new nickname![0x8014]"
+    },
+    {
+        "file":  "Plot\\102.txt",
+        "text":  "Sun-chan![0x800a]"
+    },
+    {
+        "file":  "Plot\\103.txt",
+        "text":  "Here I am![0x8004]"
+    },
+    {
+        "file":  "Plot\\104.txt",
+        "text":  "Nice.[0x8005]\nNow you say mine![0x8017]"
+    },
+    {
+        "file":  "Plot\\105.txt",
+        "text":  "Shin-chan![0x800b]"
+    },
+    {
+        "file":  "Plot\\106.txt",
+        "text":  "He, he![0x8008]\nWhat is it?[0x800d]"
+    },
+    {
+        "file":  "Plot\\107.txt",
+        "text":  "Uhm... [0x8006]"
+    },
+    {
+        "file":  "Plot\\108.txt",
+        "text":  "The White Snake Gang\u0027s[0x8013]\nsubmarine is headed[0x8013]\ntowards the Palace of the[0x8015]\nBuri Buri Hill Island...[0x8016]"
+    },
+    {
+        "file":  "Plot\\109.txt",
+        "text":  "Shin-chan, when I saw you[0x8014]\nI remembered something... [0x8015]"
+    },
+    {
+        "file":  "Plot\\110.txt",
+        "text":  "Oooh...[0x8007]"
+    },
+    {
+        "file":  "Plot\\111.txt",
+        "text":  "A very old legend told[0x8016]\nin the royal family... [0x8016]"
+    },
+    {
+        "file":  "Plot\\112.txt",
+        "text":  "Oooh...[0x8007]"
+    },
+    {
+        "file":  "Plot\\113.txt",
+        "text":  "...[0x8003]\nOh, heirs of the[0x800d]\nBuri Buri Kingdom,[0x8013]\nhe who, after his fifth[0x8013]\nspring, would find his[0x8014]\nvisage reflected upon[0x8012]\nthat of another, is[0x8016]\nthe chosen one.[0x8016]\nReach the sealed door[0x8016]\nand follow the path.[0x8016]\nThus you will reach the[0x8016]\nGolden Palace below.[0x8016]\nIt is there that I will[0x8016]\ngrant you the power...[0x8016]"
+    },
+    {
+        "file":  "Plot\\114.txt",
+        "text":  "Anaconda, leader of[0x8016]\nthe White Snake Gang,[0x8011]\nkidnapped Shin-chan and[0x8016]\nthe prince in order to[0x8012]\nget his hands on this[0x8015]\nlegendary treasure...[0x8011]"
+    },
+    {
+        "file":  "Plot\\115.txt",
+        "text":  "The Palace is[0x800d]\nsacred ground.[0x8016]\nIt\u0027s there that lies the[0x8018]\ntreasure that not even[0x8010]\na thousand elephants[0x8017]\ncould carry...[0x8017]"
+    },
+    {
+        "file":  "Plot\\116.txt",
+        "text":  "It is over those who dare[0x8012]\ntry to steal the treasure[0x8012]\nthat the curse falls on.[0x8012]\nThey will be trapped in[0x8017]\neternal darkness...[0x8018]\nIt\u0027s a place nobody[0x8017]\nshould enter...[0x8016]\nAnd much less should the[0x8015]\nsleeping one we woken...[0x8010]\nIt creeps me out...[0x8014]\nShin-chan! We must[0x8014]\nstop Anaconda![0x8013]"
+    },
+    {
+        "file":  "Plot\\117.txt",
+        "text":  "Alright![0x8006]"
+    },
+    {
+        "file":  "Plot\\118.txt",
+        "text":  "One, two...[0x800d]"
+    },
+    {
+        "file":  "Plot\\119.txt",
+        "text":  "When both insert[0x8010]\ntheir keystones, the[0x8012]\nPalace door is sealed. [0x8017]"
+    },
+    {
+        "file":  "Plot\\120.txt",
+        "text":  "Oh, no! We need to leave![0x8015]\nWe are going to sink![0x8017]"
+    },
+    {
+        "file":  "Plot\\121.txt",
+        "text":  "Thanks to Lulu\u0027s[0x800f]\nlifeboat, they[0x8013]\nmanaged to escape[0x800e]\njust in time.[0x800e]"
+    },
+    {
+        "file":  "Plot\\122.txt",
+        "text":  "The one time they go on a[0x8018]\nvacation, this happens...[0x8018]\nWhat a shame...[0x8018]\n[0x8018]\nWell, at least the prince[0x8018]\nthrew them a party.[0x8018]"
+    },
+    {
+        "file":  "Plot\\123.txt",
+        "text":  "And they all lived ha-...[0x8017]"
+    },
+    {
+        "file":  "Plot\\124.txt",
+        "text":  "Hey, Sun-chan![0x800f]\nThat\u0027s my line![0x8012]"
+    },
+    {
+        "file":  "Plot\\125.txt",
+        "text":  "On a morning like[0x800e]\nany other... [0x800e]"
+    },
+    {
+        "file":  "Plot\\126.txt",
+        "text":  "Mom! Dad! Shiro wants[0x800e]\nto say something![0x800e]"
+    },
+    {
+        "file":  "Plot\\127.txt",
+        "text":  "There\u0027s something I[0x8018]\nhave to tell you.[0x8018]"
+    },
+    {
+        "file":  "Plot\\128.txt",
+        "text":  "...?![0x8007]\nSh... Shiro...[0x800f]"
+    },
+    {
+        "file":  "Plot\\129.txt",
+        "text":  "...He can talk![0x800a]"
+    },
+    {
+        "file":  "Plot\\130.txt",
+        "text":  "Ok, let\u0027s set the[0x8017]\nrecord straight.[0x8017]\nYou are [quote]Ring Snow Storm[quote][0x8016]\nfrom the Time Patrol.[0x8016]\nand you came from the[0x8016]\n30th century.[0x8016]\nYour ship\u0027s busted deep[0x8017]\nbelow Shiro\u0027s house, so[0x8017]\nyou are stuck there...[0x8017]\n[0x8017]\nYou took over Shiro so[0x8014]\nyou could get help...[0x8014]\nA Japanese officer on a[0x8015]\nmission will do whatever[0x8015]\nit takes, right?...[0x8015]"
+    },
+    {
+        "file":  "Plot\\131.txt",
+        "text":  "That\u0027s it![0x8008]"
+    },
+    {
+        "file":  "Plot\\132.txt",
+        "text":  "Oooh![0x8006]\nDad, you are so cool![0x8012]"
+    },
+    {
+        "file":  "Plot\\133.txt",
+        "text":  "I didn\u0027t break a sweat... [0x8014]"
+    },
+    {
+        "file":  "Plot\\134.txt",
+        "text":  "I must ask you to come[0x8014]\nwith me to the Warring[0x8014]\nStates Period![0x8014]"
+    },
+    {
+        "file":  "Plot\\135.txt",
+        "text":  "What\u0027s in it for us?[0x8010]"
+    },
+    {
+        "file":  "Plot\\136.txt",
+        "text":  "If we don\u0027t act the Earth[0x8013]\nmight end up being[0x8013]\nannihilated! Please![0x8013]\n[0x8013]\nNobody else would believe[0x8013]\nthis story, I need you![0x8013]"
+    },
+    {
+        "file":  "Plot\\137.txt",
+        "text":  "I will help![0x800f]"
+    },
+    {
+        "file":  "Plot\\138.txt",
+        "text":  "Shinnosuke?![0x800e]"
+    },
+    {
+        "file":  "Plot\\139.txt",
+        "text":  "Shinnosuke?![0x800e]"
+    },
+    {
+        "file":  "Plot\\140.txt",
+        "text":  "Coz we are friends![0x8015]"
+    },
+    {
+        "file":  "Plot\\141.txt",
+        "text":  "I\u0027m not too concerned[0x8017]\nabout the Earth... but[0x8017]\nif Shinnosuke says he[0x8017]\nis going to help...[0x8017]"
+    },
+    {
+        "file":  "Plot\\142.txt",
+        "text":  "Let\u0027s go![0x800b]"
+    },
+    {
+        "file":  "Plot\\143.txt",
+        "text":  "Thus, the Nohara family[0x8017]\nembarks on a journey.[0x8017]"
+    },
+    {
+        "file":  "Plot\\144.txt",
+        "text":  "Upon arrival, they are[0x8017]\nattacked by ninjas![0x8017]\nLuckily a warrior comes[0x8017]\nto their rescue.[0x8017]"
+    },
+    {
+        "file":  "Plot\\145.txt",
+        "text":  "Damn...[0x800a]\nI am Fubukimaru.[0x8014]\nYou must be the 3[0x8015]\nhuamans and 1 dog[0x8015]\nthat came to save us.[0x8015]"
+    },
+    {
+        "file":  "Plot\\146.txt",
+        "text":  "Fubukimaru was searching[0x8012]\nfor heroes that could[0x8018]\nbeat Unkokusai. [0x8017]"
+    },
+    {
+        "file":  "Plot\\147.txt",
+        "text":  "That\u0027s us.[0x8014]\n[0x8000]\nWe came from far away[0x8014]\nto meet with you.[0x8011]"
+    },
+    {
+        "file":  "Plot\\148.txt",
+        "text":  "Shin-chan and Co., the[0x8016]\nlegendary warriors,[0x8016]\naccompany Fubukimaru[0x8016]\nto Unkokusai\u0027s castle.[0x8016]"
+    },
+    {
+        "file":  "Plot\\149.txt",
+        "text":  "They are confronted by[0x8018]\nUnkokusai\u0027s subordinates![0x8018]\nBut with the combined[0x8018]\nefforts of Fubukimaru and[0x8018]\nthe Nohara family, they[0x8018]\nare quickly dispatched![0x8018]"
+    },
+    {
+        "file":  "Plot\\150.txt",
+        "text":  "Finally they reach[0x8012]\nUnkokusai\u0027s castle...[0x8017]"
+    },
+    {
+        "file":  "Plot\\151.txt",
+        "text":  "Shinnosuke, over here...[0x8017]"
+    },
+    {
+        "file":  "Plot\\152.txt",
+        "text":  "Comin\u0027... [0x8007]"
+    },
+    {
+        "file":  "Plot\\153.txt",
+        "text":  "My... My body won\u0027t...[0x800b]\nIt won\u0027t move...[0x800b]"
+    },
+    {
+        "file":  "Plot\\154.txt",
+        "text":  "The gas from the previous[0x8017]\nfight must be the cause.[0x8017]"
+    },
+    {
+        "file":  "Plot\\155.txt",
+        "text":  "Shin-chan and Co. make[0x8015]\ntheir way into the[0x8017]\nfortress, however...[0x8017]\n[0x8017]\nFubukimaru has been fully[0x8017]\nimmobilized by the gas.[0x8017]"
+    },
+    {
+        "file":  "Plot\\156.txt",
+        "text":  "Fubukimaru hands over the[0x8014]\nshattered katana to[0x8015]\nShinnosuke...[0x8015]"
+    },
+    {
+        "file":  "Plot\\157.txt",
+        "text":  "I beg of you... Take it![0x8017]"
+    },
+    {
+        "file":  "Plot\\158.txt",
+        "text":  "Mom says blades and[0x8017]\nkids don\u0027t mix...[0x8017]"
+    },
+    {
+        "file":  "Plot\\159.txt",
+        "text":  "Come on, Shin-chan![0x8012]\nAren\u0027t you a warrior?![0x8017]\nGo get them!![0x8014]\nOnwards!   [0x800d]"
+    },
+    {
+        "file":  "Plot\\160.txt",
+        "text":  "Here I go![0x8016]\nTake this! [0x8007]\nSoiled pants attack![0x8016]\nWhirlwind, gooo![0x800c]"
+    },
+    {
+        "file":  "Plot\\161.txt",
+        "text":  "Upon hearing Fubukimaru\u0027s[0x8013]\nwords, Shin-chan, filled[0x8018]\nwith determination,[0x8018]\nclimbs up to where[0x8018]\nUnkokusai is hiding.[0x8018]"
+    },
+    {
+        "file":  "Plot\\162.txt",
+        "text":  "After beating Unkokusai,[0x8015]\nthe Nohara family returns[0x8015]\nto the present, but...[0x8015]\n[0x8015]\nSomething strange is[0x8015]\ntaking place...[0x8015]"
+    },
+    {
+        "file":  "Plot\\163.txt",
+        "text":  "Upon arrival, Ring Snow[0x8016]\nStorm of the Time Patrol[0x8016]\nfills them in on[0x8016]\nthe situation[0x8016]"
+    },
+    {
+        "file":  "Plot\\164.txt",
+        "text":  "After finding himself[0x8014]\ndefeated, Unkokusai fled[0x8014]\nto the present, his real[0x8014]\nname is Stinkpoop![0x8014]"
+    },
+    {
+        "file":  "Plot\\165.txt",
+        "text":  "He aims to change history[0x8016]\nand take over of Japan.[0x8016]"
+    },
+    {
+        "file":  "Plot\\166.txt",
+        "text":  "The Nohara family joins[0x8016]\nthe fight against him![0x8015]"
+    },
+    {
+        "file":  "Plot\\167.txt",
+        "text":  "Stinkpoop, time criminal![0x800e]\n[0x800e]\nHow can a human[0x800e]\nbe so ugly?![0x800e]\nI mean... You are under[0x800e]\narrest for violating the[0x800e]\nlaws of time travel![0x800e]"
+    },
+    {
+        "file":  "Plot\\168.txt",
+        "text":  "Huh... Fascinating, you[0x800e]\nknow of my true name...[0x800e]\nIt must mean I\u0027m famous,[0x800e]\nI might even make my way[0x800e]\ninto history books...[0x800e]\n[quote]Stinkpoop, the great[0x800e]\nconqueror of the Japan[0x800e]\nof the 20th century[quote].[0x800e]\nBut if I allow myself to[0x800e]\nbe captured now, all my[0x800e]\nwork will go to waste...[0x800e]\nThat\u0027d be no fun...[0x800e]\nInstead, I will wipe out[0x800e]\nall of you right now![0x800e]"
+    },
+    {
+        "file":  "Plot\\169.txt",
+        "text":  "Unkokusai\u0027s castle has[0x8017]\ntransformed into a giant[0x8017]\nrobot and is about to[0x8017]\nsquash Shin-chan and Co.![0x8017]"
+    },
+    {
+        "file":  "Plot\\170.txt",
+        "text":  "Ring Snow Storm fights[0x800f]\nagainst the robot and she[0x8016]\ngives Shin-chan the[0x8015]\n[quote]defender\u0027s helmet[quote].[0x8016]"
+    },
+    {
+        "file":  "Plot\\171.txt",
+        "text":  "The helmet will interface[0x8018]\nwith your mind and allow[0x8018]\nyou to transform into a[0x8018]\npowerful giant robot![0x8018]"
+    },
+    {
+        "file":  "Plot\\172.txt",
+        "text":  "Such violence...[0x8011]"
+    },
+    {
+        "file":  "Plot\\173.txt",
+        "text":  "We square adults can\u0027t[0x8018]\nkeep up with this...[0x8018]"
+    },
+    {
+        "file":  "Plot\\174.txt",
+        "text":  "I know this is a lot to[0x8018]\nask of you, but time is[0x8018]\nrunning out, you must act[0x8018]\nnow, don\u0027t hesitate![0x8018]\nShin-chan, you can do it![0x8018]"
+    },
+    {
+        "file":  "Plot\\175.txt",
+        "text":  "Okay! Here he comes, the[0x8014]\nmighty Kuntam Robo![0x8010]"
+    },
+    {
+        "file":  "Plot\\176.txt",
+        "text":  "The helmet connects[0x8018]\nShin-chan\u0027s brain to the[0x8018]\ntime machina and...[0x8018]\n[0x8018]\nHe transforms into[0x8018]\nKuntam Robo![0x8018]"
+    },
+    {
+        "file":  "Plot\\177.txt",
+        "text":  "Very interesting...[0x8011]\nYour demise is nigh![0x8011]\nThis will be fun![0x8011]"
+    },
+    {
+        "file":  "Plot\\178.txt",
+        "text":  "Alright![0x800a]\nMom! Dad![0x800d]\nMash the buttons with[0x8013]\nme and we\u0027ll beat him![0x8015]"
+    },
+    {
+        "file":  "Plot\\179.txt",
+        "text":  "Kuntam Robo defeats the[0x8012]\nfoe with a powerful beam.[0x8017]\nAnd just like that,[0x8017]\nStinkpoop is done for![0x8017]"
+    },
+    {
+        "file":  "Plot\\180.txt",
+        "text":  "Hiroshi:[0x8008]\nWe did it![0x8008]\nWith this, we protected[0x8017]\nthe ozone layer, the cute[0x8017]\nanimals and the family[0x8017]\nbonds across the globe.[0x8017]"
+    },
+    {
+        "file":  "Plot\\181.txt",
+        "text":  "Misae:[0x8006]\nWait, what?[0x8017]\nWhat are you even[0x8017]\ntalking about...[0x8017]"
+    },
+    {
+        "file":  "Plot\\182.txt",
+        "text":  "Hiroshi:[0x8008]\nI just felt the need to![0x8017]\nI\u0027ve always wanted to[0x8017]\nsay something like that![0x8017]"
+    },
+    {
+        "file":  "Plot\\183.txt",
+        "text":  "Shinnosuke:[0x800b]\nHaaa, ha, ha, ha, ha![0x8016]"
+    },
+    {
+        "file":  "Plot\\184.txt",
+        "text":  "A long time ago...[0x8011]\n[0x8011]\nThe Tamayomi and[0x800e]\nthe Tamayura were[0x8012]\ntwo clans that protected[0x8018]\nthe world from all[0x800b]\nevil spirits.[0x8014]"
+    },
+    {
+        "file":  "Plot\\185.txt",
+        "text":  "Both of them were[0x8011]\nhighly powerful and[0x8011]\ntogether they sealed the[0x8011]\nDevil Jack in an idol.[0x8011]"
+    },
+    {
+        "file":  "Plot\\186.txt",
+        "text":  "Many years later...[0x8016]\n[0x8000]\nThe descendants of the[0x8000]\nTamayomi clan plan to[0x8000]\nresurrect Devil Jack.[0x8000]\n[0x8000]\nThey want to use him[0x8000]\nto conquer the world.[0x8000]"
+    },
+    {
+        "file":  "Plot\\187.txt",
+        "text":  "In order to prevent this,[0x8000]\nthe Tamayura steal one of[0x8000]\nDevil Jack\u0027s balls, which[0x8000]\ncontain his magic power.[0x8000]\nHowever...![0x8000]\n[0x8000]\nHimawari swallows it![0x8000]"
+    },
+    {
+        "file":  "Plot\\188.txt",
+        "text":  "A man named Hecson[0x8000]\nsuddenly barges in,[0x8000]\nhe wants to take the ball[0x8000]\nthat Himawari swallowed.[0x8000]"
+    },
+    {
+        "file":  "Plot\\189.txt",
+        "text":  "Shin-chan and Co. team up[0x8000]\nto protect Himawari,[0x8000]\nhowever, Hecson wins and[0x8000]\nhe kidnaps the baby.[0x8000]"
+    },
+    {
+        "file":  "Plot\\190.txt",
+        "text":  "In order to rescue her,[0x8000]\nthey sneak into the main[0x8000]\noffice of the Tamayomi[0x8000]\nclan, where Hecson is.[0x8000]"
+    },
+    {
+        "file":  "Plot\\191.txt",
+        "text":  "The son of the Tamayomi[0x8000]\nchief, Satake, grows fond[0x8000]\nof Himawari and turns on[0x8000]\nhis own clan to save her.[0x8000]"
+    },
+    {
+        "file":  "Plot\\192.txt",
+        "text":  "But she has already[0x8000]\npooped out the ball.[0x8000]\nThe Tamayomi clan has[0x8000]\neverything they need[0x8000]\nto summon Devil Jack.[0x8000]"
+    },
+    {
+        "file":  "Plot\\193.txt",
+        "text":  "If you want to save the[0x8000]\nworld, you\u0027ll have to[0x8000]\nstop me first.[0x8000]\n[0x8000]\nCome on, I\u0027m bored![0x8000]\nGive me something to do!![0x8000]\nLet\u0027s dance!![0x8000]"
+    },
+    {
+        "file":  "Plot\\194.txt",
+        "text":  "He can read our minds![0x8000]\n[0x8000]\nThat\u0027s why he can dodge[0x8000]\nall of our attacks![0x8000]"
+    },
+    {
+        "file":  "Plot\\195.txt",
+        "text":  "We\u0027ll keep him busy![0x8000]\n[0x8000]\nShin-chan, attack him[0x8000]\nwhile he\u0027s distracted![0x8000]"
+    },
+    {
+        "file":  "Plot\\196.txt",
+        "text":  "I know your weak spot![0x8000]\nI can beat you![0x8000]\nWait and see...![0x8000]\nCoochy, coochy, coo...[0x8000]"
+    },
+    {
+        "file":  "Plot\\197.txt",
+        "text":  "Ahh, ha, ha, ha, ha![0x8016]\nStop! Ahh, ha, ha...![0x8017]"
+    },
+    {
+        "file":  "Plot\\198.txt",
+        "text":  "However, Shin-chan slips[0x8000]\nup and ends up inserting[0x8000]\nthe balls in the idol...[0x8000]\n[0x8000]\nHe has resurrected[0x8000]\nDevil Jack![0x8000]"
+    },
+    {
+        "file":  "Plot\\199.txt",
+        "text":  "So... They lived happily[0x8000]\never after, right?[0x8000]"
+    },
+    {
+        "file":  "Plot\\200.txt",
+        "text":  "Of course not![0x800e]"
+    },
+    {
+        "file":  "Plot\\201.txt",
+        "text":  "Do you realize what[0x8000]\nyou just did?![0x8017]"
+    },
+    {
+        "file":  "Plot\\202.txt",
+        "text":  "The idol is bathed in[0x8000]\nlight, and out comes...[0x8000]"
+    },
+    {
+        "file":  "Plot\\203.txt",
+        "text":  "Who woke me up and why?[0x8000]"
+    },
+    {
+        "file":  "Plot\\204.txt",
+        "text":  "It was me![0x8000]\nI want to recruit you![0x8000]"
+    },
+    {
+        "file":  "Plot\\205.txt",
+        "text":  "...[0x8003]\n[0x8000]\nSame story all over[0x8012]\nagain! Unbelievable.[0x8017]\nYou look just like the[0x8000]\ndude that so long ago[0x8000]\nmade me conquer the Earth[0x8000]\nand her people![0x8000]"
+    },
+    {
+        "file":  "Plot\\206.txt",
+        "text":  "...[0x8003]"
+    },
+    {
+        "file":  "Plot\\207.txt",
+        "text":  "Oh no, another[0x8000]\ndrag queen![0x8000]"
+    },
+    {
+        "file":  "Plot\\208.txt",
+        "text":  "What can you expect, my[0x8000]\nballs were taken away for[0x8000]\nover a thousand years![0x8000]\n[0x8000]\nWhat would you know?![0x8000]\nSmartass![0x8000]\nI\u0027m sorry, but I can\u0027t[0x8000]\nhelp you out, if you look[0x8000]\nhere you\u0027ll see my magic[0x8000]\npowers expired last year.[0x8000]\nWe devils don\u0027t really[0x8000]\nlast that long...[0x8000]\nNow I\u0027m just a regular[0x8000]\ndrag queen. Sorry![0x8000]"
+    },
+    {
+        "file":  "Plot\\209.txt",
+        "text":  "We barely made it...[0x8000]"
+    },
+    {
+        "file":  "Plot\\210.txt",
+        "text":  "So much pain[0x8000]\nfor naught...[0x8000]"
+    },
+    {
+        "file":  "Plot\\211.txt",
+        "text":  "Devil Jack being a drag[0x8000]\nqueen just adds insult to[0x8000]\ninjury, am I right?[0x8000]\nMom! Dad![0x8000]"
+    },
+    {
+        "file":  "Plot\\212.txt",
+        "text":  "The principal won a night[0x8015]\non a cruise in a raffle.[0x8015]\nWhile dining, a[0x8015]\nwoman shows up.[0x8015]\nShe\u0027s called Sexygirl.[0x8015]\n[0x8015]\nShe is a SML member.[0x8015]\nThey protect the Earth.[0x8015]"
+    },
+    {
+        "file":  "Plot\\213.txt",
+        "text":  "A mysterious aircraft[0x8017]\nis after the woman.[0x8017]\nShin-chan and his friends[0x8017]\nend up being captured[0x8017]\nalongside her.[0x8017]"
+    },
+    {
+        "file":  "Plot\\214.txt",
+        "text":  "... What did the[0x8003]\nofficers say?[0x8015]"
+    },
+    {
+        "file":  "Plot\\215.txt",
+        "text":  "That they\u0027ll call us back[0x8017]\nand we shouldn\u0027t go out.[0x8017]"
+    },
+    {
+        "file":  "Plot\\216.txt",
+        "text":  "Are you joking?![0x8017]\n[0x8017]\nI\u0027m going to that[0x8017]\nlake right now![0x8017]"
+    },
+    {
+        "file":  "Plot\\217.txt",
+        "text":  "Are you blind? The boat[0x8017]\nwas blown to bits...![0x8017]"
+    },
+    {
+        "file":  "Plot\\218.txt",
+        "text":  "Shut up![0x8014]\nNonsense![0x8000]\nOur ignorant scoundrel[0x8017]\nwouldn\u0027t die like that![0x8017]"
+    },
+    {
+        "file":  "Plot\\219.txt",
+        "text":  "Your kid lives.[0x8013]"
+    },
+    {
+        "file":  "Plot\\220.txt",
+        "text":  "...?![0x8007]"
+    },
+    {
+        "file":  "Plot\\221.txt",
+        "text":  "What did you say...?[0x800e]"
+    },
+    {
+        "file":  "Plot\\222.txt",
+        "text":  "This man that came to see[0x8014]\nthe Noharas is Musculman.[0x8014]\nA member of the SML.[0x8014]"
+    },
+    {
+        "file":  "Plot\\223.txt",
+        "text":  "He tells them that the[0x8014]\nkids have been kidnapped[0x8014]\nby the Pig\u0027s Hoof Gang.[0x8014]"
+    },
+    {
+        "file":  "Plot\\224.txt",
+        "text":  "The Pig\u0027s Hoof Gang want[0x8018]\nto take back a disk that[0x8018]\nSexygirl stole from them.[0x8018]"
+    },
+    {
+        "file":  "Plot\\225.txt",
+        "text":  "This disk contains a[0x8018]\nvery dangerous virus.[0x8018]\nThis computer virus is[0x8018]\nknown as Brave Pig![0x8018]"
+    },
+    {
+        "file":  "Plot\\226.txt",
+        "text":  "They are going to launch[0x8018]\nan attack using the disk![0x8018]"
+    },
+    {
+        "file":  "Plot\\227.txt",
+        "text":  "Go, piggy, go![0x8018]\nDestroy this world![0x8018]\nLet panic take over the[0x8018]\nhearts of the people![0x8018]"
+    },
+    {
+        "file":  "Plot\\228.txt",
+        "text":  "Right... I was[0x8018]\ncreated to rule over[0x8018]\nhumanity with[0x8018]\nan iron hoof.[0x8018]"
+    },
+    {
+        "file":  "Plot\\229.txt",
+        "text":  "No, Brave Pig![0x8018]\n[0x8018]\nYou are my friend[0x8018]\nand a great hero![0x8018]"
+    },
+    {
+        "file":  "Plot\\230.txt",
+        "text":  "I\u0027m a hero...?[0x8018]\nGo on, go on...[0x8018]"
+    },
+    {
+        "file":  "Plot\\231.txt",
+        "text":  "Sure.[0x8005]"
+    },
+    {
+        "file":  "Plot\\232.txt",
+        "text":  "Shin-chan talks the Brave[0x8018]\nPig virus into being[0x8018]\nreborn as a great hero.[0x8018]\n[0x8018]\nThe Pig decides to[0x8018]\ndisassemble himself...[0x8018]"
+    },
+    {
+        "file":  "Plot\\233.txt",
+        "text":  "But the Pig\u0027s Hoof Gang[0x8018]\nchief, Mouse, is angry at[0x8018]\nShin-chan for stopping[0x8018]\nhis evil plan![0x8018]"
+    },
+    {
+        "file":  "Plot\\234.txt",
+        "text":  "This device will start[0x8018]\nthe self-destruct[0x8018]\nsequence of the base![0x8018]\n[0x8018]\nIn just 5 minutes[0x8018]\neverything will be gone.[0x8018]\nThis will be my end...[0x8018]\nbut also yours![0x8018]"
+    },
+    {
+        "file":  "Plot\\235.txt",
+        "text":  "Can\u0027t we just fly out?[0x8018]"
+    },
+    {
+        "file":  "Plot\\236.txt",
+        "text":  "That\u0027s right,[0x8018]\nthe airship![0x8018]\nIt\u0027s still in[0x8018]\nthe basemenet![0x8018]"
+    },
+    {
+        "file":  "Plot\\237.txt",
+        "text":  "Let\u0027s go![0x800d]"
+    },
+    {
+        "file":  "Plot\\238.txt",
+        "text":  "Go to the loudspeaker[0x8018]\nroom and tell the staff[0x8018]\nof the base to drop their[0x8018]\nweapons and board the[0x8018]\nairship right now![0x8018]\n[0x8018]\nWe have about 3[0x8018]\nminutes to do this![0x8018]"
+    },
+    {
+        "file":  "Plot\\239.txt",
+        "text":  "You want to save even[0x8018]\nthe Pig\u0027s Hoof staff?[0x8018]"
+    },
+    {
+        "file":  "Plot\\240.txt",
+        "text":  "The SML is the protector[0x8018]\nof justice, as members[0x8018]\nwe can\u0027t leave them[0x8018]\nto perish here![0x8018]"
+    },
+    {
+        "file":  "Plot\\241.txt",
+        "text":  "The Kasukabe Defence[0x8018]\nForce won\u0027t allow[0x8018]\nthat to happen either![0x8018]"
+    },
+    {
+        "file":  "Plot\\242.txt",
+        "text":  "Understood! Hurry up![0x8015]"
+    },
+    {
+        "file":  "Plot\\243.txt",
+        "text":  "They all board the ship,[0x8018]\nbut they realize the[0x8018]\nload is too heavy...[0x8018]\n[0x8018]\nThe airship can\u0027t take[0x8018]\noff like this...[0x8018]"
+    },
+    {
+        "file":  "Plot\\244.txt",
+        "text":  "Brave Pig![0x8018]\nHeeeeelp![0x8018]"
+    },
+    {
+        "file":  "Plot\\245.txt",
+        "text":  "Hiroshi:[0x8008]\nIt was as if a great[0x8018]\nforce pushed us along.[0x8018]"
+    },
+    {
+        "file":  "Plot\\246.txt",
+        "text":  "Misae:[0x8006]\nYes. As if pressure[0x8018]\ncarried the ship.[0x8018]"
+    },
+    {
+        "file":  "Plot\\247.txt",
+        "text":  "Musculman:[0x800a]\nIt must have been[0x8018]\nthe blast wave.[0x8018]"
+    },
+    {
+        "file":  "Plot\\248.txt",
+        "text":  "Sexygirl:[0x8009]\nYou think so?[0x800a]"
+    },
+    {
+        "file":  "Plot\\249.txt",
+        "text":  "Musculman:[0x800a]\nWhat else could it be?[0x8013]"
+    },
+    {
+        "file":  "Plot\\250.txt",
+        "text":  "Misae:[0x8006]\nIt doesn\u0027t matter. [0x8013]"
+    },
+    {
+        "file":  "Plot\\251.txt",
+        "text":  "Sexygirl:[0x8009]\nYou are right... [0x8010]"
+    },
+    {
+        "file":  "Plot\\252.txt",
+        "text":  "Seigi:[0x8006]\nShin-chan, what\u0027s that?[0x8013]"
+    },
+    {
+        "file":  "Plot\\253.txt",
+        "text":  "Shin-chan:[0x800a]\nOh, this? Just... [0x8013]"
+    },
+    {
+        "file":  "Plot\\254.txt",
+        "text":  "My hero.[0x800c]\nThe Brave Pig... [0x8017]"
+    },
+    {
+        "file":  "Plot\\255.txt",
+        "text":  "The teachers are enjoying[0x8017]\nthe balneary, but...[0x8017]\nA huge shadow rises[0x8017]\njust behind them...[0x8017]"
+    },
+    {
+        "file":  "Plot\\256.txt",
+        "text":  "The robot belongs to the[0x8017]\nYUZAME organization,[0x8017]\na balneary-hating[0x8017]\norganization.[0x8017]\nIts leader is[0x8017]\nDr. Filthman.[0x8017]"
+    },
+    {
+        "file":  "Plot\\257.txt",
+        "text":  "Dr. Filthman and his[0x800e]\nfollowers are hell-bent[0x8015]\non destryoing all the[0x8015]\nbalnearies of Japan![0x8015]"
+    },
+    {
+        "file":  "Plot\\258.txt",
+        "text":  "Hoewever, there is also[0x8017]\na resistance group that[0x8017]\ndefends balnearies,[0x8017]\nthey are the G Men![0x8017]\nThey want to use the[0x8017]\npower of the Spirit[0x8017]\nWater that is deep below[0x8017]\nthe Nohara household![0x8017]"
+    },
+    {
+        "file":  "Plot\\259.txt",
+        "text":  "YUZAME kidnaps the family[0x8015]\nfor being with the G Men.[0x8015]\nThey are taken to[0x8015]\nFilthalnd for torture.[0x8015]\nAnd now everyone knows[0x8015]\nabout the Spirit Water...[0x8015]"
+    },
+    {
+        "file":  "Plot\\260.txt",
+        "text":  "We\u0027ve been bested...[0x8011]"
+    },
+    {
+        "file":  "Plot\\261.txt",
+        "text":  "Now that the YUZAME know[0x8015]\nthe secret of the Water[0x8015]\nthey won\u0027t take long to[0x8015]\nattack Kasukabe...[0x8015]"
+    },
+    {
+        "file":  "Plot\\262.txt",
+        "text":  "This is it, we[0x8015]\nare back home...[0x8015]"
+    },
+    {
+        "file":  "Plot\\263.txt",
+        "text":  "Shin-chan comes[0x8015]\nto the rescue![0x8015]"
+    },
+    {
+        "file":  "Plot\\264.txt",
+        "text":  "Upon bathing in the[0x8016]\nSpirit Water, the Nohara[0x8016]\nfamily transforms into[0x8016]\nthe balneary warriors![0x8016]"
+    },
+    {
+        "file":  "Plot\\265.txt",
+        "text":  "Their strength is greater[0x8016]\nthan that of the robot![0x8016]"
+    },
+    {
+        "file":  "Plot\\266.txt",
+        "text":  "Even Filthman comes back[0x8016]\nto his senses after[0x8016]\nbathing in Spirit Water.[0x8016]\n[0x8016]\nHe agrees to help[0x8016]\nresconstruct the city[0x8016]"
+    },
+    {
+        "file":  "Plot\\267.txt",
+        "text":  "So... [0x800b]"
+    },
+    {
+        "file":  "Plot\\268.txt",
+        "text":  "Let the water wash[0x8016]\nthe pain away...[0x8016]"
+    },
+    {
+        "file":  "Plot\\269.txt",
+        "text":  "Ultra Mask\u0027s new[0x8016]\nmovie: Millenium Wars![0x8016]"
+    },
+    {
+        "file":  "Plot\\270.txt",
+        "text":  "Shin-chan, family and[0x8018]\nfriends enter a raffle...[0x8018]\nAnd they win a[0x8018]\ncruise trip![0x8018]\nThe movie will be[0x8018]\npremiered on board.[0x8018]"
+    },
+    {
+        "file":  "Plot\\271.txt",
+        "text":  "During the premiere[0x8018]\nwild monkeys show up[0x8018]\nand kidnap the adults.[0x8018]"
+    },
+    {
+        "file":  "Plot\\272.txt",
+        "text":  "The kids are waiting for[0x8018]\nthe adults to come back[0x8018]\nto the ship, but...[0x8018]"
+    },
+    {
+        "file":  "Plot\\273.txt",
+        "text":  "Waiting\u0027s boring.[0x8018]\n[0x8018]\nShould we go[0x8018]\nlook for them?[0x8018]"
+    },
+    {
+        "file":  "Plot\\274.txt",
+        "text":  "We cannot...[0x8017]"
+    },
+    {
+        "file":  "Plot\\275.txt",
+        "text":  "The monkeys[0x8018]\nwould get us![0x8018]"
+    },
+    {
+        "file":  "Plot\\276.txt",
+        "text":  "But aren\u0027t we the[0x8018]\nKasukabe Defence Force!?[0x8018]\nKazama, will you[0x8018]\nnot come with us?[0x8018]\nYou\u0027re always pretending[0x8018]\nto be sooo brave,[0x8018]\nyou can\u0027t back down[0x8018]\nnow, can you?[0x8018]"
+    },
+    {
+        "file":  "Plot\\277.txt",
+        "text":  "I-it\u0027s not... Like[0x8016]\nthat... Well...[0x8016]\nFirst let\u0027s see what the[0x8016]\nothers have to say...[0x8016]"
+    },
+    {
+        "file":  "Plot\\278.txt",
+        "text":  "Waiting is for naught.[0x8016]\n[0x8016]\nWe might even find some[0x8016]\nclues in this island![0x8016]"
+    },
+    {
+        "file":  "Plot\\279.txt",
+        "text":  "Wooow...[0x8007]\n[0x8016]\nYeah, Boo-chan, spoken[0x8016]\nlike a true champ![0x8016]"
+    },
+    {
+        "file":  "Plot\\280.txt",
+        "text":  "...Well, what are[0x8016]\nbe waiting for?![0x8016]"
+    },
+    {
+        "file":  "Plot\\281.txt",
+        "text":  "Boo-chan\u0027s right.[0x8015]\nI\u0027ll go, too![0x8010]"
+    },
+    {
+        "file":  "Plot\\282.txt",
+        "text":  "Eeeh...?[0x8009]\nDo I have to go?[0x8014]"
+    },
+    {
+        "file":  "Plot\\283.txt",
+        "text":  "You are coming...[0x8016]\nRIGHT?[0x8016]"
+    },
+    {
+        "file":  "Plot\\284.txt",
+        "text":  "Eeeek! Of... Of course.[0x8018]"
+    },
+    {
+        "file":  "Plot\\285.txt",
+        "text":  "That\u0027s right![0x800b]"
+    },
+    {
+        "file":  "Plot\\286.txt",
+        "text":  "Oh, Masao... I want to[0x8016]\nsee where you end up[0x8016]\nwhen you grow up...[0x8016]"
+    },
+    {
+        "file":  "Plot\\287.txt",
+        "text":  "Alright! Kasukabe[0x8016]\nDefence Force, forward![0x8016]"
+    },
+    {
+        "file":  "Plot\\288.txt",
+        "text":  "The kids hid among the[0x8016]\nbananas to infiltrate[0x8016]\nthe monkey lair and[0x8016]\nrescue the adults.[0x8016]\nThe monkey lair is[0x8016]\nowned by Paradise King.[0x8016]"
+    },
+    {
+        "file":  "Plot\\289.txt",
+        "text":  "The adults are being[0x8016]\nforced to work as[0x8016]\nanimators for Paradise[0x8016]\nKing\u0027s future show.[0x8016]"
+    },
+    {
+        "file":  "Plot\\290.txt",
+        "text":  "Paradise King wants to[0x8016]\nbeat Action Mask in front[0x8016]\nof the kids and force[0x8016]\nthem to join him too.[0x8016]"
+    },
+    {
+        "file":  "Plot\\291.txt",
+        "text":  "However, Shin-chan is[0x8016]\nfreing the adults.[0x8016]"
+    },
+    {
+        "file":  "Plot\\292.txt",
+        "text":  "One, two![0x8017]\nOne, two![0x8017]"
+    },
+    {
+        "file":  "Plot\\293.txt",
+        "text":  "Since their hands and[0x8015]\nfeet are tied, Shin-chan[0x8015]\ndecides to teach them how[0x8015]\nto walk on their butts.[0x8015]"
+    },
+    {
+        "file":  "Plot\\294.txt",
+        "text":  "The monkeys see them and[0x8015]\nflee, absolutely shocked.[0x8015]"
+    },
+    {
+        "file":  "Plot\\295.txt",
+        "text":  "Shin-chan mimics the King[0x8015]\nusing Shiro as a wig.[0x8015]\nHe speaks to the monkeys:[0x8015]"
+    },
+    {
+        "file":  "Plot\\296.txt",
+        "text":  "Hey, monkeys! Stop with[0x8015]\nthe mean stuff! Go back[0x8015]\nto the jungle and[0x8015]\nlive there in peace![0x8015]"
+    },
+    {
+        "file":  "Plot\\297.txt",
+        "text":  "While Shin-chan is[0x8011]\ntalking to the monkeys,[0x8011]\nParadise King flees.[0x8011]"
+    },
+    {
+        "file":  "Plot\\298.txt",
+        "text":  "Hey! Where\u0027s the guy?[0x8010]\nThat scoundrel![0x8010]"
+    },
+    {
+        "file":  "Plot\\299.txt",
+        "text":  "Who cares?[0x8010]\nLet\u0027s return to our boat.[0x8010]"
+    },
+    {
+        "file":  "Plot\\300.txt",
+        "text":  "Let\u0027s leave the island[0x8010]\nas soon as possible![0x8010]\nWho knows what[0x8010]\nhe is up to.[0x8010]"
+    },
+    {
+        "file":  "Plot\\301.txt",
+        "text":  "You\u0027re right. [0x800b]"
+    },
+    {
+        "file":  "Plot\\302.txt",
+        "text":  "Everyone goes back to[0x8010]\nthe boat and leave the[0x8010]\nisland behind.[0x8010]"
+    },
+    {
+        "file":  "Plot\\303.txt",
+        "text":  "But the King is tailing[0x8016]\nthem in his gyroplane![0x8016]"
+    },
+    {
+        "file":  "Plot\\304.txt",
+        "text":  "Hey, you guys![0x8017]\nListen up![0x8017]\nNow you\u0027ll see what\u0027s in[0x8017]\nstore for those who dare[0x8017]\nto defy their King![0x8017]"
+    },
+    {
+        "file":  "Plot\\305.txt",
+        "text":  "Paradise King starts[0x8017]\nflinging dynamite sticks.[0x8017]"
+    },
+    {
+        "file":  "Plot\\306.txt",
+        "text":  "If dynamite lands on the[0x8017]\ndeck, the boat will sink![0x8017]\nShin-chan, you\u0027ll kick[0x8017]\nthe dynamite if it lands[0x8017]\non the ship, alright?[0x8017]"
+    },
+    {
+        "file":  "Plot\\307.txt",
+        "text":  "Got it!![0x800d]"
+    },
+    {
+        "file":  "Plot\\308.txt",
+        "text":  "In the end, Paradise King[0x8017]\nfalls to the combined[0x8017]\nstrength of team[0x8017]\nShin-chan-Action Mask.[0x8017]"
+    },
+    {
+        "file":  "Plot\\309.txt",
+        "text":  "I knew it! Action[0x8016]\nMask is unbeatable![0x8016]"
+    },
+    {
+        "file":  "Plot\\310.txt",
+        "text":  "That\u0027s right![0x8008]"
+    },
+    {
+        "file":  "Plot\\311.txt",
+        "text":  "Although this time I did[0x8016]\na better job than you!![0x8016]"
+    },
+    {
+        "file":  "Plot\\312.txt",
+        "text":  "Mmm... [0x8007]\n[0x8000]\nActually, you[0x8016]\nare right!![0x8018]"
+    },
+    {
+        "file":  "Plot\\313.txt",
+        "text":  "We will come pick you[0x8010]\nup tomorrow morning.[0x8010]\nLet\u0027s all enjoy[0x8010]\nthe past together![0x8010]"
+    },
+    {
+        "file":  "Plot\\314.txt",
+        "text":  "Early to bed... [0x8016]"
+    },
+    {
+        "file":  "Plot\\315.txt",
+        "text":  "... And early to rise...[0x8016]"
+    },
+    {
+        "file":  "Plot\\316.txt",
+        "text":  "An amusement park opens[0x8013]\nits doors in Kasukabe.[0x8013]\nThe 20th Century Park.[0x8013]\n[0x8013]\nHere, adults completely[0x8013]\nlose track of time.[0x8013]\nOne day, some cars come[0x8013]\npick the adults up.[0x8013]\nAll the adults leave,[0x8013]\nabandoning the kids.[0x8013]"
+    },
+    {
+        "file":  "Plot\\317.txt",
+        "text":  "With no trace of the[0x8013]\nadults in sight, the[0x8013]\nkids decide to gather.[0x8013]\n[0x8013]\nThen, a message starts[0x8013]\nplaying on the radio:[0x8013]\nGood evening, kids.[0x8013]\nI am ken, leader of[0x8013]\nYesterday Once More.[0x8013]\n[0x8013]\nTime has moved backwards,[0x8013]\nthis can\u0027t be undone...[0x8013]\nYour parents are[0x8013]\nkids once more.[0x8013]\nYour future is no more.[0x8013]\n[0x8013]\nWe are sending cars to[0x8013]\npick you up, please, do[0x8013]\nnot refuse to ride them.[0x8013]\nWe will provide food, and[0x8013]\nyou\u0027ll get to see your[0x8013]\nparents again.[0x8013]\nAny kid that refuses will[0x8013]\nbe branded as a Rebel.[0x8013]\nAt 8 o\u0027clock all Rebels[0x8013]\nwill be arrested, and[0x8013]\nthey will lose the right[0x8013]\nto see their parents.[0x8013]\nThe choice is yours...[0x8013]\n[0x8013]\nJust keep in mind that[0x8013]\nI really like obedience.[0x8013]"
+    },
+    {
+        "file":  "Plot\\318.txt",
+        "text":  "In order to avoid arrest,[0x8013]\nShin-chan and friends[0x8013]\nhide in the school bus...[0x8013]\n[0x8013]\nThe kids start the bus[0x8013]\nand the chase is on![0x8013]"
+    },
+    {
+        "file":  "Plot\\319.txt",
+        "text":  "Oh, no! We are heading[0x8013]\ntowards the Park![0x8013]"
+    },
+    {
+        "file":  "Plot\\320.txt",
+        "text":  "Hey, fleeing doesn\u0027t[0x8013]\nget you anything.[0x8013]\nWhy don\u0027t we just[0x8013]\ninfiltrate the Park?[0x8013]"
+    },
+    {
+        "file":  "Plot\\321.txt",
+        "text":  "Yeah, why not?[0x8013]\nOur parents are there![0x8013]"
+    },
+    {
+        "file":  "Plot\\322.txt",
+        "text":  "Okay![0x8006]"
+    },
+    {
+        "file":  "Plot\\323.txt",
+        "text":  "Alright! Count me in![0x8013]"
+    },
+    {
+        "file":  "Plot\\324.txt",
+        "text":  "Well said! We will get in[0x8018]\nand free all the adults![0x8018]"
+    },
+    {
+        "file":  "Plot\\325.txt",
+        "text":  "Kasukabe Defence Force![0x8018]\nChaaaaarge![0x8018]"
+    },
+    {
+        "file":  "Plot\\326.txt",
+        "text":  "Shin-chan manages to find[0x8018]\nhis father in the Park.[0x8018]"
+    },
+    {
+        "file":  "Plot\\327.txt",
+        "text":  "Dad, I came looking[0x8018]\nfor you, go back home.[0x8018]"
+    },
+    {
+        "file":  "Plot\\328.txt",
+        "text":  "Are you talking to me?[0x8018]\n[0x8018]\nJust who are you?[0x8018]"
+    },
+    {
+        "file":  "Plot\\329.txt",
+        "text":  "Dad, it\u0027s me![0x8018]"
+    },
+    {
+        "file":  "Plot\\330.txt",
+        "text":  "Come on! I can\u0027t[0x8018]\nbe your father![0x8018]"
+    },
+    {
+        "file":  "Plot\\331.txt",
+        "text":  "Your parents are[0x8018]\nkids once more.[0x8018]"
+    },
+    {
+        "file":  "Plot\\332.txt",
+        "text":  "Well, smell this![0x8011]"
+    },
+    {
+        "file":  "Plot\\333.txt",
+        "text":  "You are my father![0x8011]\nCan\u0027t you smell it?![0x8011]"
+    },
+    {
+        "file":  "Plot\\334.txt",
+        "text":  "Upon smelling the stinky[0x8011]\nshoes, the family goes[0x8011]\nback to normal, but[0x8011]\nKen shows up....[0x8011]"
+    },
+    {
+        "file":  "Plot\\335.txt",
+        "text":  "How intriguing...[0x8012]"
+    },
+    {
+        "file":  "Plot\\336.txt",
+        "text":  "So you are behind this?![0x8017]\nWe\u0027re leaving![0x8017]"
+    },
+    {
+        "file":  "Plot\\337.txt",
+        "text":  "We must talk.[0x8014]"
+    },
+    {
+        "file":  "Plot\\338.txt",
+        "text":  "Ken invites the Noharas[0x8017]\nover and explains to them[0x8017]\nhis plan to spread the[0x8017]\nessence of the past from[0x8017]\nthe top of the tower,[0x8017]\nwhich he thinks should[0x8017]\naffect all of Japan.[0x8017]"
+    },
+    {
+        "file":  "Plot\\339.txt",
+        "text":  "If you are so in love[0x8017]\nwith the 21th century,[0x8017]\nthen prove it![0x8017]\nFight for the future![0x8017]\nStop us from getting to[0x8017]\nthe top of the tower[0x8017]\nand pressing that button![0x8017]\nWhat are you waiting for?[0x8017]\nHurry up or the past will[0x8017]\nget a hook on you again.[0x8017]"
+    },
+    {
+        "file":  "Plot\\340.txt",
+        "text":  "What should we do?![0x8017]"
+    },
+    {
+        "file":  "Plot\\341.txt",
+        "text":  "Well, for starters we[0x8017]\nstop that machine![0x8017]"
+    },
+    {
+        "file":  "Plot\\342.txt",
+        "text":  "Nohara family, forward![0x8017]"
+    },
+    {
+        "file":  "Plot\\343.txt",
+        "text":  "... It can\u0027t be.[0x800c]"
+    },
+    {
+        "file":  "Plot\\344.txt",
+        "text":  "What?![0x8007]"
+    },
+    {
+        "file":  "Plot\\345.txt",
+        "text":  "Look at the essence[0x8017]\nlevel readings.[0x8017]"
+    },
+    {
+        "file":  "Plot\\346.txt",
+        "text":  "...![0x8005]"
+    },
+    {
+        "file":  "Plot\\347.txt",
+        "text":  "When people saw their[0x8017]\npassion, they wished[0x8017]\nto go back to the[0x8017]\n21th century.[0x8017]"
+    },
+    {
+        "file":  "Plot\\348.txt",
+        "text":  "No! It can\u0027t be![0x8017]\n[0x8017]\nOur own people[0x8017]\nturned on us?![0x8017]"
+    },
+    {
+        "file":  "Plot\\349.txt",
+        "text":  "Exactly.[0x8008]"
+    },
+    {
+        "file":  "Plot\\350.txt",
+        "text":  "All of you, thanks.[0x8017]\nGo follow your heart.[0x8017]"
+    },
+    {
+        "file":  "Plot\\351.txt",
+        "text":  "We wish only the[0x8017]\nbest for you.[0x8017]"
+    },
+    {
+        "file":  "Plot\\352.txt",
+        "text":  "But why?[0x8017]\nTell me, why?![0x8017]\nThe 21th century is[0x8017]\nan abomination![0x8017]"
+    },
+    {
+        "file":  "Plot\\353.txt",
+        "text":  "...[0x8017]\nBecause...[0x8017]\nBecause I want to be with[0x8017]\nMom and dad... and...[0x8017]\nHima and Shiro...[0x8017]\n[0x8017]\nEven if we often argue[0x8017]\nI want to be with them...[0x8017]"
+    },
+    {
+        "file":  "Plot\\354.txt",
+        "text":  "I want to grow up![0x8017]\n[0x8017]\nI\u0027ll grow up and ask out[0x8017]\npretty girls like you...[0x8017]\nThat\u0027s why![0x8017]"
+    },
+    {
+        "file":  "Plot\\355.txt",
+        "text":  "It\u0027s over...[0x800b]"
+    },
+    {
+        "file":  "Plot\\356.txt",
+        "text":  "Yes...[0x8017]\nThe 20th century is over.[0x8017]"
+    },
+    {
+        "file":  "Plot\\357.txt",
+        "text":  "The cars take everyone[0x8017]\nback to their homes.[0x8017]\nThey all return to their[0x8017]\n21th century lifes.[0x8017]"
+    },
+    {
+        "file":  "Plot\\358.txt",
+        "text":  "Tonight, the Noharas have[0x8017]\ngrilled beef for dinner![0x8017]\nWell... that\u0027s what they[0x8017]\nwere planning to have...[0x8017]\nA group called Sweet[0x8017]\nBoys shows up and[0x8017]\neveryone starts going[0x8017]\nafter the family![0x8017]"
+    },
+    {
+        "file":  "Plot\\359.txt",
+        "text":  "The whole world branded[0x8017]\nthe family as criminals.[0x8017]\nIn order to escape the[0x8017]\ncity, they dress up.[0x8017]"
+    },
+    {
+        "file":  "Plot\\360.txt",
+        "text":  "But why would this[0x800c]\nhappen to us...?[0x800c]\nWhat do these Sweet[0x800c]\nBoys want from us?[0x800c]"
+    },
+    {
+        "file":  "Plot\\361.txt",
+        "text":  "He said it was something[0x800c]\nyou can\u0027t touch...[0x800c]"
+    },
+    {
+        "file":  "Plot\\362.txt",
+        "text":  "That would change[0x800c]\nthe whole world. [0x8018]"
+    },
+    {
+        "file":  "Plot\\363.txt",
+        "text":  "He also said their base[0x800c]\nis in Atami, right?[0x800c]"
+    },
+    {
+        "file":  "Plot\\364.txt",
+        "text":  "Well, let\u0027s go, to Atami![0x800c]\n[0x800c]\nThis has to be just[0x800c]\na misunderstanding.[0x800c]\nWe\u0027ll talk it out[0x800c]\nwith their boss.[0x800c]\nAnd then we can have[0x800c]\nour grilled beef![0x800c]"
+    },
+    {
+        "file":  "Plot\\365.txt",
+        "text":  "Think of the meat![0x800c]\n[0x800c]\nFirst grade beef[0x800c]\nin our fridge![0x800c]\nToday, we eat beef![0x800c]"
+    },
+    {
+        "file":  "Plot\\366.txt",
+        "text":  "Yeah![0x8004]"
+    },
+    {
+        "file":  "Plot\\367.txt",
+        "text":  "Today, we eat beef![0x800c]"
+    },
+    {
+        "file":  "Plot\\368.txt",
+        "text":  "Tai ta ta ta te![0x8011]\nWoof! Woof! Woof![0x8014]"
+    },
+    {
+        "file":  "Plot\\369.txt",
+        "text":  "Thus, the family start[0x8017]\ntheir journey to Atami.[0x8017]\nHowever, the Sweet Boys[0x8017]\nare on their trail, and[0x8017]\nthey cause the family[0x8017]\nto get divided.[0x8017]\nShin-chan takes Kazama\u0027s[0x8017]\nbike and heads to Atami,[0x8017]\ndirectly to the main[0x8017]\nbase of the Sweet Boys.[0x8017]"
+    },
+    {
+        "file":  "Plot\\370.txt",
+        "text":  "Is that...[0x8017]\nThe boss...?[0x8017]"
+    },
+    {
+        "file":  "Plot\\371.txt",
+        "text":  "I\u0027m the sweatiest man[0x8017]\nin the whole peninsula.[0x8017]\nAllow me to speak[0x8017]\nfrom my bathtub...[0x8017]\nI\u0027m sorry I dragged[0x8017]\nyou guys into this...[0x8017]"
+    },
+    {
+        "file":  "Plot\\372.txt",
+        "text":  "What do you[0x8017]\nwant from us?![0x8017]"
+    },
+    {
+        "file":  "Plot\\373.txt",
+        "text":  "[quote]This[quote]. [0x8008]"
+    },
+    {
+        "file":  "Plot\\374.txt",
+        "text":  "The boss\u0027 brother, which[0x8017]\ndeserted the Sweet Boys,[0x8017]\nrecorded a conversation[0x8017]\nthe Noharas had.[0x8017]\nHe used it as password[0x8017]\nfor the Atami Crown.[0x8017]\nThis is why the Sweet[0x8017]\nBoys were after them.[0x8017]"
+    },
+    {
+        "file":  "Plot\\375.txt",
+        "text":  "Without the password,[0x8017]\nwe can\u0027t use the Crown.[0x8017]"
+    },
+    {
+        "file":  "Plot\\376.txt",
+        "text":  "To revivify this city...[0x8016]\n[0x8016]\nWe need your voice[0x8016]\nand the Atami Crown.[0x8016]"
+    },
+    {
+        "file":  "Plot\\377.txt",
+        "text":  "I implore of you.[0x8018]\nPlease, help us.[0x8016]"
+    },
+    {
+        "file":  "Plot\\378.txt",
+        "text":  "Okay, okay. We will help.[0x8016]\n[0x8016]\nBut after that,[0x8016]\nwe\u0027ll leave![0x8016]"
+    },
+    {
+        "file":  "Plot\\379.txt",
+        "text":  "You\u0027ll drive us[0x8016]\nhome, I hope![0x8016]"
+    },
+    {
+        "file":  "Plot\\380.txt",
+        "text":  "After repeating this[0x8016]\nmorning\u0027s conversations[0x8016]\nover 72 times, they find[0x8016]\nthe right password.[0x8016]\nBut the boss is not[0x8016]\nwilling to let them go.[0x8016]"
+    },
+    {
+        "file":  "Plot\\381.txt",
+        "text":  "When I said I would free[0x8016]\nyou... I was lying![0x8016]"
+    },
+    {
+        "file":  "Plot\\382.txt",
+        "text":  "Whaaaat?![0x800a]"
+    },
+    {
+        "file":  "Plot\\383.txt",
+        "text":  "I will need the password[0x8015]\nevery time I use this.[0x8015]\nWe are too far in, the[0x8015]\npassword can no longer[0x8015]\nbe changed...[0x8015]\nIt is permanent![0x8015]"
+    },
+    {
+        "file":  "Plot\\384.txt",
+        "text":  "Heck no!![0x8015]"
+    },
+    {
+        "file":  "Plot\\385.txt",
+        "text":  "Was the whole Crown[0x8015]\nthing just a lie?[0x8015]"
+    },
+    {
+        "file":  "Plot\\386.txt",
+        "text":  "No, the Crown will serve[0x8015]\nits purpoes for me.[0x8015]\nThe Crown can hipnotize[0x8015]\npeople and send orders.[0x8015]\nI can make them believe[0x8015]\nanything I want.[0x8015]"
+    },
+    {
+        "file":  "Plot\\387.txt",
+        "text":  "If I wish you[0x800b]\nto be dogs...[0x800b]\nYou\u0027ll literally turn[0x800b]\ninto actual dogs!![0x800b]"
+    },
+    {
+        "file":  "Plot\\388.txt",
+        "text":  "Shin-chan manages to[0x800b]\nsnatch the crown and[0x800b]\nturns everyone[0x800b]\ninto Brave Pigs![0x800b]"
+    },
+    {
+        "file":  "Plot\\389.txt",
+        "text":  "Boss, show yourself! [0x8013]\n[0x8000]\nYou\u0027ll regret what[0x800b]\nyou did to us!![0x800b]\nWhere are you?![0x800b]"
+    },
+    {
+        "file":  "Plot\\390.txt",
+        "text":  "Stop hiding!![0x8012]"
+    },
+    {
+        "file":  "Plot\\391.txt",
+        "text":  "No fair![0x800b]\nYou coward...!![0x800b]"
+    },
+    {
+        "file":  "Plot\\392.txt",
+        "text":  "Dad, dad. [0x800c]\nLook...[0x8007]"
+    },
+    {
+        "file":  "Plot\\393.txt",
+        "text":  "Oh, right, the boss...[0x800b]"
+    },
+    {
+        "file":  "Plot\\394.txt",
+        "text":  "He couldn\u0027t[0x800b]\nstop sweating![0x800b]"
+    },
+    {
+        "file":  "Plot\\395.txt",
+        "text":  "After defeating the boss[0x800b]\nShin-chan used the Crown[0x800b]\nto turn everyone[0x800b]\nback into people.[0x800b]\nFinally, they return[0x800b]\nback to their home...[0x800b]\nThat same night...[0x800b]"
+    },
+    {
+        "file":  "Plot\\396.txt",
+        "text":  "Dig in![0x800b]"
+    },
+    {
+        "file":  "Plot\\602.txt",
+        "text":  "...[0x8003]"
+    }
+]

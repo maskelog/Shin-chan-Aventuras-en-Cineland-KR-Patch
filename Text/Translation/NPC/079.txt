@@ -1,2 +1,2 @@
-Ugh, disgusting...[0x800e]
-Shin-chan, stop it![0x800e]
+으, 더러워...[0x800e]
+짱구야, 그만해![0x800e]

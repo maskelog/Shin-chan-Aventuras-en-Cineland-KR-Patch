@@ -1,2 +1,2 @@
-Thanks. Could you go[0x8018]
-help everyone else?[0x8013]
+고마워. 다른 사람들도[0x8018]
+구해 줄 수 있겠니?[0x8013]

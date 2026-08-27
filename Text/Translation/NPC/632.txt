@@ -1,3 +1,3 @@
-Kazama Cinema-Land[0x800e]
-Normal[0x8006]
-Cinema-Land 5[0x8009]
+카자마 시네마랜드[0x800e]
+보통[0x8006]
+시네마랜드 5[0x8009]

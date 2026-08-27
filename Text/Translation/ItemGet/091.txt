@@ -1,2 +1,1 @@
-You got the 92th[0x8016]
-collectible card.[0x800a]
+카드 92![0x800a]

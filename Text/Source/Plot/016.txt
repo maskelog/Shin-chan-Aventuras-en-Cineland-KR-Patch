@@ -1,0 +1,8 @@
+Gracias, Shin chan.[0x8013]
+Y ahora escucha:[0x8010]
+Si hablas con los[0x8011]
+personajes, ¡te ayudan! [0x8018]
+Pulsa el Botón [uparrowchar][0x8010]
+para hablar con ellos.[0x8016]
+¡Toma una tarjeta azul![0x8017]
+¡Coge muchas, ¡¿vale?![0x8016]

@@ -1,4 +1,4 @@
-Be careful with[0x8012]
-the moving walls![0x8012]
-Try to pose in front of[0x8012]
-the holes to dodge them![0x8012]
+조심해[0x8012]
+움직이는 벽을![0x8012]
+구멍 앞에서 포즈를 취해[0x8012]
+피해 보세요![0x8012]

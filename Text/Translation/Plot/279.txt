@@ -1,4 +1,3 @@
-Wooow...[0x8007]
+우와아... [0x8007]
 [0x8016]
-Yeah, Boo-chan, spoken[0x8016]
-like a true champ![0x8016]
+그래, 부쨩, 참 멋진 말이야! [0x8016]

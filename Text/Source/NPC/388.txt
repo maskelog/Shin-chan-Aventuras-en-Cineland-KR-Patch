@@ -1,0 +1,2 @@
+Si el teleférico baja, [0x8017]
+¿cómo ir al otro lado?[0x8016]

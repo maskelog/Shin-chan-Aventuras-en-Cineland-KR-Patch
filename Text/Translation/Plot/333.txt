@@ -1,2 +1,2 @@
-You are my father![0x8011]
-Can't you smell it?![0x8011]
+당신은 내 아빠! [0x8011]
+이 냄새도 모르니?! [0x8011]

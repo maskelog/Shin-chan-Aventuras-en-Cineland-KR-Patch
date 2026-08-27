@@ -1,0 +1,4 @@
+¿Kasukabe?[0x800a]
+                 [0x8011]
+Esto es Kasuga, [0x8010]
+país de Musashi. [0x8011]

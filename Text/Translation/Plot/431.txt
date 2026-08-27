@@ -1,2 +1,2 @@
-Mom, dad! Hurry, the[0x800f]
-next level's waiting![0x800f]
+엄마, 아빠! 빨리요![0x800f]
+다음 스테이지가 기다려요![0x800f]

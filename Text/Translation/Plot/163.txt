@@ -1,4 +1,3 @@
-Upon arrival, Ring Snow[0x8016]
-Storm of the Time Patrol[0x8016]
-fills them in on[0x8016]
-the situation[0x8016]
+도착하자마자 타임 패트롤의[0x8016]
+링 스노 스톰이 상황을[0x8016]
+설명해 주었다. [0x8016]

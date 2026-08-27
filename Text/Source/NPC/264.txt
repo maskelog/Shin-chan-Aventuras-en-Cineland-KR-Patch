@@ -1,0 +1,2 @@
+¡Hey, que todo recto[0x8014]
+te encontrarás al jefe![0x8017]

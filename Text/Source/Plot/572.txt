@@ -1,0 +1,3 @@
+Tus posaderas me [0x8011]
+han salvado la vida.            [0x8020]
+Estoy en deuda contigo.[0x8017]

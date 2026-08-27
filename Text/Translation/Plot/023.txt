@@ -1,2 +1,2 @@
-Oh! The monkey[0x8017]
-from earlier. [0x8017]
+오! 아까 그[0x8017]
+원숭이다.[0x8017]

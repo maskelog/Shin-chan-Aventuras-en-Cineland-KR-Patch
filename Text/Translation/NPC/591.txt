@@ -1,2 +1,2 @@
-Did you know? You can[0x8015]
-climb the street lights.[0x8015]
+알고 있니?[0x8015]
+가로등을 오를 수 있어.[0x8015]

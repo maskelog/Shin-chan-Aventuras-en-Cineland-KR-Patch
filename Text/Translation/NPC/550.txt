@@ -1,4 +1,4 @@
-Do you use the sumo[0x8013]
-suit that I made?[0x8013]
-What do you mean you[0x8013]
-have never seen it?[0x8013]
+스모 슈트를 쓰니[0x8013]
+내가 만든 슈트?[0x8013]
+뭐라고, 네가[0x8013]
+그걸 본 적이 없다고?[0x8013]

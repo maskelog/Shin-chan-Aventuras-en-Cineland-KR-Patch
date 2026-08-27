@@ -1,0 +1,4 @@
+El director es[0x800e]
+un hombre estupendo...[0x8016]
+Oh, no... Fíjate...[0x8013]
+¡Si hablo como él! [0x8013]

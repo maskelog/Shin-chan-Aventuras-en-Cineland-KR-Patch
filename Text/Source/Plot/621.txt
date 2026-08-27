@@ -1,0 +1,6 @@
+¡Bienvenido a[0x800d]
+Duelo de robots![0x8010]
+Aquí no podrás utilizar[0x8017]
+Familia ni Trajes. [0x8013]
+Tienes 3 intentos. [0x8013]
+Luego, el juego termina.[0x8018]

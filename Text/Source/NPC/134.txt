@@ -1,0 +1,4 @@
+Algo brilla en el suelo.[0x8018]
+¿Habrá algo enterrado? [0x8017]
+¡Igual si cava un perro[0x8017]
+encuentra un tesoro![0x8014]

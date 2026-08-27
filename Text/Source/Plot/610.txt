@@ -1,0 +1,6 @@
+¡Lía la lengua en los [0x8016]
+colgadores-rana!         [0x8019]
+¡Con B, alárgala![0x8011]
+[0x8000]
+Y, con [uparrowchar] y B, ¡alárgala [0x8018]
+hacia arriba y vertical![0x8018]

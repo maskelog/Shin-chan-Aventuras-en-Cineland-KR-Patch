@@ -1,2 +1,2 @@
-That would change[0x800c]
-the whole world. [0x8018]
+세계 전체를 바꿀[0x800c]
+무언가래. [0x8018]

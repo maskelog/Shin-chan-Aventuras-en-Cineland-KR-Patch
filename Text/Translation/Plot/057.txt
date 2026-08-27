@@ -1,2 +1,2 @@
-Thank you, Shinnosuke.[0x8014]
-I want to reward you.[0x8017]
+고맙다, 신노스케.[0x8014]
+보상을 주고 싶구나.[0x8017]

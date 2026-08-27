@@ -1,2 +1,2 @@
-Maybe you can break it...[0x8017]
-Are you going to try it?[0x8017]
+어쩌면 부술 수 있을지도...[0x8017]
+한번 해 볼래?[0x8017]

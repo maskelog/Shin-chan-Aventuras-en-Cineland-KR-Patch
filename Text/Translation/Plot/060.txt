@@ -1,2 +1,2 @@
-Action Mask sent him a[0x8015]
-full Transformation Kit![0x8018]
+액션가면이 완전한 변신[0x8015]
+키트를 보내왔다![0x8018]

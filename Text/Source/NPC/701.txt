@@ -1,0 +1,4 @@
+Cuando se te resista[0x8014]
+una fase, pregunta a los[0x8018]
+personajes y practica[0x8015]
+hasta lograrlo. ¡Ánimo![0x8017]

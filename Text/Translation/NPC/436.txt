@@ -1,4 +1,4 @@
-This floor breaks...[0x8016]
-There's an area below.[0x8016]
-But... Without the frog[0x8016]
-suit, it's dangerous.[0x8016]
+이 바닥은 부서져...[0x8016]
+아래에 공간이 있어.[0x8016]
+하지만... 개구리[0x8016]
+슈트야, 위험해.[0x8016]

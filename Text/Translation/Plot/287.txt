@@ -1,2 +1,2 @@
-Alright! Kasukabe[0x8016]
-Defence Force, forward![0x8016]
+좋아! 카스카베 방위대,[0x8016]
+진격하라! [0x8016]

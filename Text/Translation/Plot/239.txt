@@ -1,2 +1,1 @@
-You want to save even[0x8018]
-the Pig's Hoof staff?[0x8018]
+돼지발굽단 직원들까지 구할 생각이야? [0x8018]

@@ -1,3 +1,3 @@
-I get to be a[0x800a]
-frog again...[0x800a]
-He, he...[0x800a]
+다시[0x800a]
+개구리가 됐어...[0x800a]
+헤헤...[0x800a]

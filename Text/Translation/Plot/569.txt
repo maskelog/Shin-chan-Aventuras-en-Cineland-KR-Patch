@@ -1,3 +1,2 @@
-Shiro                          [0x8020]
-Group vandalism and          [0x801d]
-drunken driving[0x800c]
+흰둥이[0x8020]
+공동 기물 파손 및 음주 운전[0x800c]

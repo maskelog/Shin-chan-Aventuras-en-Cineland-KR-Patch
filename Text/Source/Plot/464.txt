@@ -1,0 +1,6 @@
+Oiga... Se lo[0x800d]
+agradecemos, pero...[0x8014]
+Ha sido un día muy largo[0x8018]
+y estamos cansados.[0x8013]
+Lo dejaremos[0x800c]
+para otra ocasión... [0x8015]

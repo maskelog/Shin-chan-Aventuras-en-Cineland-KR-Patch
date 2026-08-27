@@ -1,4 +1,4 @@
-Luckily Shin-chan just[0x8017]
-happened to be carrying a[0x8018]
-radio transmitter that[0x8018]
-will come in handy.[0x8018]
+운 좋게도 신짱은[0x8017]
+마침 유용하게 쓸[0x8018]
+무전기를 휴대하고[0x8018]
+있었던 것이다.[0x8018]

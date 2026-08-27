@@ -1,0 +1,4 @@
+Gracias. Salva a[0x8010]
+todos y salid del barco.[0x8018]
+Yo te espero con[0x8010]
+el capitán a la salida.[0x8017]

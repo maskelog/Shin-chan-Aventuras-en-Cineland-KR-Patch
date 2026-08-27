@@ -1,2 +1,2 @@
-I'm Shinnosuke Nohara.[0x8016]
-What's your name?[0x8006]
+난 노하라 신노스케야.[0x8016]
+네 이름은 뭐야?[0x8006]

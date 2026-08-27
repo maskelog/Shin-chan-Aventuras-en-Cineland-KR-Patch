@@ -1,2 +1,2 @@
-Walking without respite,[0x8014]
-they find some old ruins.[0x8017]
+쉬지 않고 걷던 중[0x8014]
+그들은 오래된 유적을 발견한다.[0x8017]

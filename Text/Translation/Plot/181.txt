@@ -1,4 +1,3 @@
-Misae:[0x8006]
-Wait, what?[0x8017]
-What are you even[0x8017]
-talking about...[0x8017]
+봉미선: [0x8006]
+잠깐, 뭐? [0x8017]
+무슨 소리를 하는 거야... [0x8017]

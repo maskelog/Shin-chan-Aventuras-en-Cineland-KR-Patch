@@ -1,0 +1,6 @@
+Me temo que...[0x800e]
+Va a ser imposible...[0x8015]
+Lo lamento, no puedo[0x8014]
+dejaros marchar...[0x8012]
+Especialmente a ti...[0x8015]
+¡Shinnosuke! [0x800d]

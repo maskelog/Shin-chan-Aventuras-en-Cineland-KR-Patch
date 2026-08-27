@@ -1,2 +1,2 @@
-I don't think that suit[0x8015]
-is fit for this level...[0x8015]
+그 슈트는 이 레벨에[0x8015]
+적합하지 않은 것 같아...[0x8015]

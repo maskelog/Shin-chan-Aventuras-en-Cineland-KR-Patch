@@ -1,3 +1,2 @@
-Everyone goes back to[0x8010]
-the boat and leave the[0x8010]
-island behind.[0x8010]
+모두 배로 돌아가[0x8010]
+섬을 떠났다. [0x8010]

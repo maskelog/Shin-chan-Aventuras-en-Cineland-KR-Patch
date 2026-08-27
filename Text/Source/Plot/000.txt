@@ -1,0 +1,3 @@
+¿Problemas para saltar? [0x8018]
+Venga, no vas a poder. [0x8017]
+¡Súbete a mí, anda!    [0x8017]

@@ -1,2 +1,2 @@
-Finally they reach[0x8012]
-Unkokusai's castle...[0x8017]
+드디어 운코쿠사이의 성에[0x8012]
+도착했다... [0x8017]

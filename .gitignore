@@ -1,0 +1,23 @@
+# ROM dumps and save data are copyrighted / user-owned -- never commit them.
+*.gba
+*.sav
+*.sfc
+*.srm
+
+# Windows folder metadata
+Thumbs.db
+desktop.ini
+
+# Third-party build tools -- downloaded separately per the build instructions,
+# not redistributed from this repo (see README "직접 빌드하고 싶다면").
+/Event Assembler/
+/ups/
+
+# Local runtime/scratch state, not project content.
+/.krpatch/
+Text/__pycache__/
+
+# Ad-hoc emulator memory dumps from debugging sessions -- not build output,
+# not referenced by any script.
+/color-debug-memory/
+/emucap-dialogue-memory/

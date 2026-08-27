@@ -1,0 +1,3 @@
+Vence al Barón del Tanga[0x8018]
+que saldrá al final,[0x8014]
+¡y la partida es tuya![0x8016]

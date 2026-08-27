@@ -1,0 +1,6 @@
+De esta manera,[0x800f]
+los Nohara entran[0x8011]
+a la fase de prueba[0x8013]
+de la Atracción Virtual.[0x8018]
+¡Otra gran aventura está[0x8018]
+a punto de empezar![0x8013]

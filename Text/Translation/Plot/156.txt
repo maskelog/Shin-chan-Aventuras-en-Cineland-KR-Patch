@@ -1,3 +1,2 @@
-Fubukimaru hands over the[0x8014]
-shattered katana to[0x8015]
-Shinnosuke...[0x8015]
+후부키마루는 부러진 카타나를[0x8014]
+신노스케에게 넘겼다... [0x8015]

@@ -1,2 +1,1 @@
-You got the 88th[0x8016]
-collectible card.[0x800a]
+카드 88![0x800a]

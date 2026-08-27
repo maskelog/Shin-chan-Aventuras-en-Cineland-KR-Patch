@@ -1,0 +1,3 @@
+¡La culpa de esto    [0x8015]
+es tuya!             [0x8015]
+¡No te dejaré ir![0x8011]

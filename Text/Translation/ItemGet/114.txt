@@ -1,2 +1,1 @@
-You got the item[0x800f]
-[quote]name brand handbag[quote]. [0x8012]
+카드 115![0x8012]

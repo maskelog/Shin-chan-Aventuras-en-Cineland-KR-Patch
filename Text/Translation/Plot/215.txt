@@ -1,2 +1,1 @@
-That they'll call us back[0x8017]
-and we shouldn't go out.[0x8017]
+다시 연락할 테니 외출하지 말라고 했어. [0x8017]

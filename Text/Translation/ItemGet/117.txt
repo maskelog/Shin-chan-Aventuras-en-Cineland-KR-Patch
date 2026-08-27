@@ -1,2 +1,1 @@
-You got the item [0x8010]
-[quote]volleyball[quote].  [0x8014]
+카드 118![0x8014]

@@ -1,2 +1,2 @@
-With that suit you can't[0x8018]
-jump over tall fences.[0x8018]
+그 슈트로는[0x8018]
+높은 울타리를 넘을 수 없어.[0x8018]

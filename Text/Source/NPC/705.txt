@@ -1,0 +1,4 @@
+Qu... ¡Quieto! [0x800f]
+Si haces eso, liberarás[0x8017]
+una cantidad de energía[0x8017]
+brutal y... ¡Aaargh![0x8014]

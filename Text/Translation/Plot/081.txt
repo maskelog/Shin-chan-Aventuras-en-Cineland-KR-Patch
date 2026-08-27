@@ -1,4 +1,4 @@
-You! You are the[0x8012]
-prince's kidnappeers![0x8018]
-For your own good,[0x8018]
-disclose his location![0x8014]
+너희! 왕자님을[0x8012]
+납치한 범인들이구나![0x8018]
+자신을 위해서라도[0x8018]
+그의 위치를 말해라![0x8014]

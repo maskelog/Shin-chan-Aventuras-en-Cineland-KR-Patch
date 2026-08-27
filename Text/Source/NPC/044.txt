@@ -1,0 +1,2 @@
+¡El traje de rana! ¡Para [0x8019]
+avanzar a la derecha! [0x8016]

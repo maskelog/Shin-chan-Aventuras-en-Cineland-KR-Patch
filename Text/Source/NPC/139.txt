@@ -1,0 +1,4 @@
+Encima del letrero, [0x8014]
+¿es una tarjeta azul?[0x8015]
+Si no es una dorada, [0x8015]
+no importa, pero... [0x8014]

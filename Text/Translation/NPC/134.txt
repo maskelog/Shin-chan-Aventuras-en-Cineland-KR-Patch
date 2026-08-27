@@ -1,4 +1,4 @@
-There's a shiny spot.[0x8014]
-Maybe a buried item?[0x8014]
-A dog might be able to[0x8014]
-unearth the treasure![0x8014]
+반짝이는 곳이 있어.[0x8014]
+묻힌 아이템일까?[0x8014]
+개라면[0x8014]
+보물을 파낼 수 있을 거야![0x8014]

@@ -1,0 +1,2 @@
+¡El dirigible, claro![0x8015]
+¡Está en el sótano![0x8013]

@@ -1,0 +1,6 @@
+Al llenar el dirigible,[0x8017]
+[0x8000]
+se dan cuenta de que[0x8014]
+pesan demasiado[0x800f]
+y la máquina no puede[0x8015]
+alzar el vuelo... [0x8012]

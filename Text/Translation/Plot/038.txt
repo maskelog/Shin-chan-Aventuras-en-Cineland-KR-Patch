@@ -1,2 +1,2 @@
-So then, the Action Mask[0x8018]
-on TV was the real deal?[0x8016]
+그럼 TV에 나오던 액션가면은[0x8018]
+진짜였다는 거야?[0x8016]

@@ -1,2 +1,1 @@
-...Well, what are[0x8016]
-be waiting for?![0x8016]
+...자, 뭘 기다리고 있어?! [0x8016]

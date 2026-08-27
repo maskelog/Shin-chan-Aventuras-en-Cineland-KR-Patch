@@ -1,2 +1,2 @@
-Musculman:[0x800a]
-What else could it be?[0x8013]
+머슬맨: [0x800a]
+그럼 뭐가 다른데? [0x8013]

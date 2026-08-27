@@ -1,1 +1,1 @@
-He'll help me jump high![0x8013]
+점프를 할 수 있어![0x8013]

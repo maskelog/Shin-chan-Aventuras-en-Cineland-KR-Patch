@@ -1,0 +1,6 @@
+Oye...[0x8006]
+¿No huele mal?[0x800e]
+Como a algo ácido...[0x8014]
+O a sudor, no sé...[0x8013]
+¡A cualquiera le afecta[0x8017]
+una peste como esta![0x8014]

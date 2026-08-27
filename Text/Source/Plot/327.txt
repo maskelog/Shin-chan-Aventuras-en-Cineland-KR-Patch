@@ -1,0 +1,2 @@
+Papá. He venido a[0x8011]
+buscarte. Vuelve a casa.[0x8018]

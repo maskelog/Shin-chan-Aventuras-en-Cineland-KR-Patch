@@ -1,4 +1,4 @@
-The White Snake Gang's[0x8013]
-submarine is headed[0x8013]
-towards the Palace of the[0x8015]
-Buri Buri Hill Island...[0x8016]
+백화뱀단의 잠수함은[0x8013]
+부리부리 힐 섬의[0x8013]
+궁전으로 향하고[0x8015]
+있었다... [0x8016]

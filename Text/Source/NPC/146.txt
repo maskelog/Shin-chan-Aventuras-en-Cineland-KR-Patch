@@ -1,0 +1,7 @@
+Te enseñaré algo:[0x8011]
+¿Has visto los bloques?[0x8017]
+¡Son [quote]bloques cerdito[quote]![0x8017]
+¡No se rompen con nada![0x8017]
+Excepto con una cosa: la[0x8018]
+fuerza de Ultra Héroe.[0x8016]
+Dudo que lo consigas...[0x8017]

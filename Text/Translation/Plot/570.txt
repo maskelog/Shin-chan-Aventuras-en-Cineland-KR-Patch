@@ -1,2 +1,2 @@
-They are filming a movie,[0x8013]
-but where's the camera?[0x8010]
+영화를 찍고 있다는데,[0x8013]
+카메라는 어디 있지?[0x8010]

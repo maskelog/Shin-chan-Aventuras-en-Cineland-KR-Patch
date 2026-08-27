@@ -1,2 +1,2 @@
-Do you have many cards?[0x8019]
-I only found 3...[0x8019]
+카드가 많니?[0x8019]
+3개밖에 못 찾았어...[0x8019]

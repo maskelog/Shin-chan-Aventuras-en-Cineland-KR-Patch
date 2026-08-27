@@ -1,0 +1,4 @@
+Es el robot de YUZAME,[0x8016]
+una organización[0x8010]
+antibalnearios liderada[0x8017]
+por el ruin Dr. Roñoso.[0x8017]

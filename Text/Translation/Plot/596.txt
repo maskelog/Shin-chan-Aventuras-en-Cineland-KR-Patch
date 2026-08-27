@@ -1,4 +1,4 @@
-We will be fine here.[0x8014]
+우리는 여기서 괜찮다.[0x8014]
 [0x8014]
-This is our fight, it has[0x8014]
-nothing to do with you.[0x8014]
+이건 우리의 싸움이니[0x8014]
+너희와는 상관없다.[0x8014]

@@ -1,3 +1,2 @@
-The kids are waiting for[0x8018]
-the adults to come back[0x8018]
-to the ship, but...[0x8018]
+아이들은 어른들이 배로 돌아오기를[0x8018]
+기다리고 있었다. 하지만... [0x8018]

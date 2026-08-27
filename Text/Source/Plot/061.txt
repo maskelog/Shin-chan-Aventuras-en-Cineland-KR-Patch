@@ -1,0 +1,6 @@
+¡Pulsa el Botón L para[0x8016]
+abrir la ventana Trajes![0x8018]
+Elige el de Ultra Héroe,[0x8018]
+Elige pulsando A,[0x8011]
+¡y me transformaré [0x8013]
+en Ultra Héroe![0x800f]

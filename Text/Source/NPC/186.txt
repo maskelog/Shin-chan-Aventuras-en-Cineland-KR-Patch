@@ -1,0 +1,4 @@
+Kazama[0x8006]
+Fase O5[0x8007]
+Mono[0x8004]
+No superada[0x800b]

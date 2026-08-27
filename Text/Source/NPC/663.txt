@@ -1,0 +1,5 @@
+OJO: Sugerimos partir[0x8015]
+una línea en dos, si es posible, [0x8021]
+para mantener el formato de la frase que se repite [0x8033]
+[quote]Has obtenido...[quote]. Si no, [0x801a]
+cambiar a: [quote]Tienes la pegatina.[quote][0x8020]

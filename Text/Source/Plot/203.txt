@@ -1,0 +1,2 @@
+¿Quién me ha llamado?[0x8015]
+¿Y por qué razón?[0x8011]

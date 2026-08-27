@@ -1,0 +1,4 @@
+¿Por qué?[0x8009]
+Dime, ¡¿por qué?![0x8011]
+¡El mundo del s. XXI[0x8014]
+es una aberración!      [0x8018]

@@ -1,2 +1,2 @@
-The director is waiting[0x8015]
-for you. This way.[0x8015]
+원장님이 기다리고 있어.[0x8015]
+이쪽으로 와.[0x8015]

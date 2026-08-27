@@ -1,4 +1,4 @@
-That's us.[0x8014]
+바로 우리다. [0x8014]
 [0x8000]
-We came from far away[0x8014]
-to meet with you.[0x8011]
+너를 만나러 멀리서[0x8014]
+왔어. [0x8011]

@@ -1,4 +1,4 @@
-This level has something[0x8014]
-very very shocking.[0x8014]
-So much so that it might[0x8014]
-leave you paralyzed.[0x8014]
+이 레벨에는[0x8014]
+아주 충격적인 일이 있어.[0x8014]
+너무 충격적이라[0x8014]
+몸이 굳을지도 몰라.[0x8014]

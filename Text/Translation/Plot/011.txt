@@ -1,2 +1,2 @@
-Thanks, boy! Could you[0x8018]
-go help my friends?[0x8014]
+고마워, 꼬마! 친구들도[0x8018]
+좀 도와줄 수 있겠니?[0x8014]

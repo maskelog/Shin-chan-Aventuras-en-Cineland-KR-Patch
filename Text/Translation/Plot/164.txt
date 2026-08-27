@@ -1,4 +1,3 @@
-After finding himself[0x8014]
-defeated, Unkokusai fled[0x8014]
-to the present, his real[0x8014]
-name is Stinkpoop![0x8014]
+패배한 운코쿠사이는 현재로[0x8014]
+도망쳤다. 그의 진짜 이름은[0x8014]
+똥똥똥이다! [0x8014]

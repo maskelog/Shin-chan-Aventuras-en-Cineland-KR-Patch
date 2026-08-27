@@ -1,1 +1,1 @@
-I float in the air![0x8014]
+공중에 떠 있어![0x8014]

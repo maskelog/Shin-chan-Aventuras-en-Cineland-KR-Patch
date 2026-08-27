@@ -1,0 +1,2 @@
+Ay, qué asco...[0x800f]
+Shin-cha, ¡para ya![0x8013]

@@ -1,2 +1,2 @@
-I'm from Kasukabe, but I[0x8015]
-don't know where we are.[0x8015]
+나는 떡잎마을 출신인데,[0x8015]
+여기가 어딘지는 모르겠어.[0x8015]

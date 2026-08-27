@@ -1,0 +1,3 @@
+Boo-chan Cinecon[0x8010]
+Normal[0x8006]
+Cinecon 4[0x8009]

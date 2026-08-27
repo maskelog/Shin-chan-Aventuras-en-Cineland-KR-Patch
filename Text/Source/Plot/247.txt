@@ -1,0 +1,3 @@
+Musculman:[0x800a]
+Sería la onda[0x800d]
+expansiva.[0x800a]

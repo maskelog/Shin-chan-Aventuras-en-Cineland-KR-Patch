@@ -1,2 +1,1 @@
-You got the item [0x8010]
-[quote]figurine[quote]. [0x800c]
+카드 116![0x800c]

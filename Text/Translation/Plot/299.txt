@@ -1,2 +1,2 @@
-Who cares?[0x8010]
-Let's return to our boat.[0x8010]
+상관없잖아? [0x8010]
+우리 배로 돌아가자. [0x8010]

@@ -1,4 +1,4 @@
-They land safe and[0x8013]
-sound, but...[0x800d]
-They end up lost[0x8008]
-in a dense jungle... [0x8013]
+무사히 착륙했고[0x8013]
+괜찮았지만...[0x800d]
+결국 울창한 정글에서[0x8008]
+길을 잃게 된다... [0x8013]

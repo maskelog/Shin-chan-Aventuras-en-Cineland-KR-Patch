@@ -1,0 +1,5 @@
+No sé, los niños[0x8010]
+se lo pasan tan bien[0x8014]
+que estoy tentada[0x8011]
+de quedarme, ¿tú no?[0x8014]
+Además, es gratis... [0x8015]

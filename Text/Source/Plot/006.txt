@@ -1,0 +1,8 @@
+Gracias, chico. [0x8010]
+¡Me has salvado la vida![0x8018]
+Hay más gente encerrada [0x8018]
+en los armarios.[0x8010]
+Yo no puedo abrirlos. [0x8016]
+¿Podrías abrirlos? [0x8013]
+Sálvales a todos[0x8010]
+y ven a la salida.[0x8012]

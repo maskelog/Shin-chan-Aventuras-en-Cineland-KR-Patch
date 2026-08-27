@@ -1,2 +1,2 @@
-Oh, no! We need to leave![0x8015]
-We are going to sink![0x8017]
+안 돼! 도망쳐야 해![0x8015]
+우리 가라앉는다고![0x8017]

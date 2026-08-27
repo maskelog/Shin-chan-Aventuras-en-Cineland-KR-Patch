@@ -1,4 +1,4 @@
-When Shin-chan reaches[0x8014]
-the ship, he finds that[0x8014]
-Leotard Devil was[0x8017]
-waiting for him![0x8017]
+신짱이 배에 도착했을 때[0x8014]
+레오타드 데빌이[0x8014]
+자신을 기다리고 있었다는[0x8017]
+것을 알게 된다![0x8017]

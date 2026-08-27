@@ -1,0 +1,6 @@
+Ojo dónde te agarras[0x8014]
+con el colgador-rana: [0x8016]
+¡Saltarás más o menos![0x8016]
+Escoge la derecha o la[0x8016]
+izquierda para saltar[0x8015]
+más hacia donde quieras.[0x8018]

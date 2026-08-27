@@ -1,4 +1,4 @@
-They say there's a golden[0x8019]
-card in this level that [0x8019]
-grants the [quote]head bump[quote],[0x8019]
-where might it be? [0x8019]
+황금 카드가 있다는데[0x8019]
+이 레벨의 카드가[0x8019]
+[quote]헤드 범프[quote]를 준대,[0x8019]
+어디에 있을까?[0x8019]

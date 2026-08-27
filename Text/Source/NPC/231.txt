@@ -1,0 +1,4 @@
+Si el ascensor llega[0x8014]
+antes que Shin chan, [0x8015]
+¡tendrás problemas! [0x8014]
+¡Ánimo, Shinnosuke![0x8013]

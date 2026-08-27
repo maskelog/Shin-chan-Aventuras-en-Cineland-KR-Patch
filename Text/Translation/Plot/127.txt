@@ -1,2 +1,2 @@
-There's something I[0x8018]
-have to tell you.[0x8018]
+네게 꼭 들려줘야 할[0x8018]
+이야기가 있어.[0x8018]

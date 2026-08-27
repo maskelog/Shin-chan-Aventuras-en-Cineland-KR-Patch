@@ -1,4 +1,3 @@
-Unkokusai's castle has[0x8017]
-transformed into a giant[0x8017]
-robot and is about to[0x8017]
-squash Shin-chan and Co.![0x8017]
+운코쿠사이의 성이 거대 로봇으로[0x8017]
+변형되어 신짱 일행을 짓[0x8017]
+누르려 한다! [0x8017]

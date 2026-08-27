@@ -1,0 +1,4 @@
+¡Vamos, cerdo![0x800e]
+¡Ve a explotar el mundo![0x8018]
+¡Que el terror gobierne[0x8017]
+el corazón de la gente![0x8017]

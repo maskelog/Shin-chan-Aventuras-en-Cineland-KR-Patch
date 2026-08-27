@@ -1,2 +1,2 @@
-Shin-chan remembers[0x8018]
-what Ken said.[0x8018]
+짱구는 켄의 말을[0x8018]
+떠올렸다.[0x8018]

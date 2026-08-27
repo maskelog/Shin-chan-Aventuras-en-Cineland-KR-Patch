@@ -1,4 +1,4 @@
-Thanks, boy. [0x8010]
-You saved my life.[0x8017]
-As a reward, have these[0x8016]
-cookies from the locker![0x8015]
+고마워, 꼬마야.[0x8010]
+목숨을 구했어.[0x8017]
+보상으로 이걸 줄게.[0x8016]
+사물함 속 쿠키야![0x8015]

@@ -1,0 +1,6 @@
+Si llegas al final sin [0x8017]
+heridas, más puntos. [0x8015]
+Y si coges las galletas [0x8018]
+del camino, ¡aún más! [0x8016]
+Avanza con cuidado [0x8013]
+hacia la meta.  [0x8010]

@@ -1,2 +1,1 @@
-You got the 91th[0x8016]
-collectible card.[0x800a]
+카드 91![0x800a]

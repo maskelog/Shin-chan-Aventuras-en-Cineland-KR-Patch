@@ -1,0 +1,3 @@
+En esta fase cae[0x8010]
+[quote]algodón de azúcar[quote]...[0x8016]
+¿Se podrá comer?[0x8010]

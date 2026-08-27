@@ -1,2 +1,2 @@
-Shinnosuke, write a[0x8019]
-missive for your parents.[0x8019]
+신노스케, 부모님께[0x8019]
+편지를 쓰도록 해라.[0x8019]

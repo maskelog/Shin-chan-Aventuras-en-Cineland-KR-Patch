@@ -1,2 +1,1 @@
-You got the 79th[0x8016]
-collectible card.[0x800a]
+카드 79![0x800a]

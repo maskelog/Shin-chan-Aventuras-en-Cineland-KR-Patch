@@ -1,0 +1,6 @@
+He aquí el dispositivo[0x8016]
+que destruirá la base.[0x8016]
+En 5 minutos[0x800c]
+desaparecerá todo.[0x8012]
+Es mi fin... ¡Pero[0x8012]
+también será el vuestro![0x8018]

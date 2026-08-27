@@ -1,2 +1,2 @@
-Takatora unsheathes and[0x8014]
-attacks Shin-chan.[0x8014]
+타카토라는 칼을 뽑아[0x8014]
+짱구를 공격한다.[0x8014]

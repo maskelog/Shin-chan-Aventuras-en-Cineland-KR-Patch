@@ -1,2 +1,2 @@
-Shin-chan places the card[0x8016]
-against the crystal core.[0x8016]
+짱구는 카드를[0x8016]
+수정핵에 갖다 댄다.[0x8016]

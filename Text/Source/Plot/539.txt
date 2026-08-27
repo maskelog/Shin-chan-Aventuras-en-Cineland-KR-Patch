@@ -1,0 +1,8 @@
+¡Hey! [0x8006]
+¡Sí es ella! ¡Fíjate![0x8015]
+¡Heey!   [0x8009]
+¡Reeen!   [0x800a]
+Que entre Mataré, [0x8012]
+papá, mamá y yo,        [0x8018]
+¡hemos dado una lección [0x8018]
+a ese fantasma! [0x8010]

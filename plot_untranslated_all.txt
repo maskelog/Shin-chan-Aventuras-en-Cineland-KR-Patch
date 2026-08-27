@@ -1,0 +1,2135 @@
+﻿=== 000.txt
+Having trouble jumping[0x8018]
+high enough?[0x8018]
+Don't sweat it. [0x8017]
+Hop on, let's go!    [0x8017]
+
+=== 001.txt
+If you are in trouble[0x8017]
+press R to call on us.[0x8015]
+We will lend you a hand![0x8018]
+
+=== 002.txt
+Well, I can't go through[0x8016]
+a closed door, can I...[0x8016]
+
+=== 003.txt
+Shin-chan, the![0x8015]
+frog suit![0x8015]
+
+=== 004.txt
+Here I go: Helplease![0x8015]
+
+=== 005.txt
+I lost...[0x800d]
+
+=== 006.txt
+Thanks, kid. [0x8010]
+I owe you my life![0x8018]
+There's more people [0x8018]
+stuck in the lockers.[0x8010]
+I can't get them open. [0x8016]
+Could you try? [0x8013]
+Rescue everyone and[0x8010]
+come to the exit.[0x8012]
+
+=== 007.txt
+Many thanks... [0x8013]
+[0x8000]
+Can you reach the lift[0x8014]
+switch with a butt poke?[0x8016]
+
+=== 008.txt
+Thanks. Could you go[0x8018]
+help everyone else?[0x8013]
+
+=== 009.txt
+Thanks. Save everyone[0x8010]
+and leave the boat.[0x8018]
+I'll be waiting at the[0x8010]
+exit with the captain.[0x8017]
+
+=== 010.txt
+Thanks, boy. [0x8010]
+You saved my life.[0x8017]
+As a reward, have these[0x8016]
+cookies from the locker![0x8015]
+
+=== 011.txt
+Thanks, boy! Could you[0x8018]
+go help my friends?[0x8014]
+
+=== 012.txt
+I won't repeat myself.[0x8016]
+Press A to jump![0x8010]
+While in the air, press[0x8018]
+it again to double jump![0x801b]
+To defeat foes, jump[0x8019]
+on them, squish them![0x8015]
+You can also press B[0x8016]
+to use the butt poke![0x8016]
+The butt poke[0x8016]
+never fails![0x8016]
+Now, you be careful out[0x8016]
+there, alright?![0x8016]
+
+=== 013.txt
+Alright... If I lose, [0x8018]
+I will leave this planet.[0x8016]
+
+=== 014.txt
+Show yourself! I know [0x8014]
+you came from the future,[0x8013]
+I'm well aware![0x8010]
+
+=== 015.txt
+La... Lalaralaraaa... [0x8016]
+Funky dynamiteee![0x8012]
+
+=== 016.txt
+Thank you, Shin-chan.[0x8013]
+Now, listen:[0x8010]
+If you speak with[0x8011]
+people, they'll help you! [0x8018]
+Press the [uparrowchar] button[0x8010]
+to interact with them.[0x8016]
+Here, have a blue card![0x8017]
+Try to get them all, ok?[0x8016]
+
+=== 017.txt
+Oh, nice, the 5th[0x8015]
+collectible card.[0x8009]
+Yeesh, Masao...[0x8015]
+Always asking for help.[0x8017]
+
+=== 018.txt
+No fair, Shin-chan![0x8018]
+I even gave you a card... [0x8017]
+Waaah![0x8008]
+
+=== 019.txt
+Shinnosuke-kun[0x800e]
+This is a Supertricycle[0x8018]
+It's capable of flight.[0x8012]
+It has three features.[0x8012]
+1: Omnidirectionality.[0x8015]
+You can use the D-pad to[0x8012]
+move in any direction you[0x800f]
+want, without delay.[0x8014]
+2: The trunk attack.[0x8012]
+Press B to strike.[0x8018]
+3: The smoke bomb.[0x8017]
+Press A to launch it.[0x8017]
+The smoke blinds foes![0x8016]
+Good luck Shin-chan![0x8018]
+
+=== 020.txt
+Right! Let's goooo![0x8015]
+
+=== 021.txt
+Hey, the monkey suit.[0x8017]
+I'll try it on, mhm.  [0x801a]
+
+=== 022.txt
+After jumping I can press [0x8016]
+A and the D-pad direction[0x8015]
+the wall is towards to [0x8017]
+bounce off of it.[0x8017]
+I can climb up walls by[0x8018]
+wall jumping like that![0x8014]
+Heh!, I bet the grownups[0x8018]
+would never figure it out[0x8018]
+
+=== 023.txt
+Oh! The monkey[0x8017]
+from earlier. [0x8017]
+
+=== 024.txt
+Ok, I just have to [0x8013]
+jump on the ropes...[0x8017]
+To get down, I use [downarrowchar] and[0x8018]
+A and... That's it?... [0x8010]
+Ugh... There's too many[0x8015]
+steps to memorize! [0x8015]
+
+=== 025.txt
+I need to climb up there[0x8012]
+to stop the witches![0x8012]
+I have to get there[0x8013]
+without getting caught![0x8012]
+
+=== 026.txt
+The base is about to[0x8017]
+be blown to bits![0x8000]
+Quick, we have to flee[0x8015]
+the base before that[0x8015]
+bomb goes off on us![0x8015]
+[0x8000]
+Hurry up![0x8000]
+
+=== 027.txt
+Having trouble jumping[0x8018]
+high enough?[0x8018]
+Don't sweat it. [0x8017]
+Hop on, let's go!    [0x8017]
+
+=== 028.txt
+If you are in trouble[0x8017]
+press R to call on us.[0x8015]
+We will lend you a hand![0x8018]
+
+=== 029.txt
+Well, I can't go through[0x8016]
+a closed door, can I...[0x8016]
+
+=== 030.txt
+Use the help suit![0x8017]
+Just say Helplease![0x800e]
+
+=== 031.txt
+Here I go:[0x8009]
+Helplease![0x800b]
+
+=== 032.txt
+I lost... [0x800e]
+
+=== 033.txt
+I'm hungry... [0x8010]
+
+=== 034.txt
+Shin-chan convinces his[0x8012]
+mom to buy him cookies.[0x8012]
+In the cookie pack from[0x8017]
+the candy story, he gets[0x8017]
+the 99th card, a very[0x8017]
+special collectible card![0x8017]
+With it, he can jump[0x8017]
+between the two worlds![0x8017]
+
+=== 035.txt
+Shin-chan and Co., chosen[0x8016]
+as the Ultra Soldiers,[0x8018]
+get on the time-space [0x8013]
+machine in order to[0x8012]
+travel to a whole[0x8008]
+different world...[0x8013]
+
+=== 036.txt
+Leotard Devil is laying[0x8017]
+in wait for them.[0x8012]
+She transforms people[0x8010]
+in a horrible way![0x800b]
+
+=== 037.txt
+Guys, Action Mask is[0x8016]
+missing in action![0x800f]
+They sent him to[0x800f]
+the other world and[0x800e]
+we need your help[0x800f]
+to get him back![0x800f]
+
+=== 038.txt
+So then, the Action Mask[0x8018]
+on TV was the real deal?[0x8016]
+
+=== 039.txt
+That's right.[0x8007]
+
+=== 040.txt
+I knew it! Action Mask[0x8017]
+is real, of course he is![0x8014]
+
+=== 041.txt
+You didn't know jack![0x8012]
+[0x8012]
+You just wanted to[0x8012]
+believe it was true![0x8016]
+
+=== 042.txt
+It's like an[0x800f]
+anime movie...[0x8016]
+
+=== 043.txt
+If we manage to carry the[0x8017]
+Action Stone to Shinjuku[0x8017]
+Action Mask will be[0x8017]
+pulled back to this[0x8017]
+dimension by it...[0x8017]
+
+=== 044.txt
+I'll do it![0x800c]
+[0x8000]
+I'll help Action Mask[0x8016]
+get back home![0x8009]
+
+=== 045.txt
+Really?![0x800a]
+You'll go?! [0x8007]
+My Supertricycle is in[0x8007]
+the outskirts!, it can[0x8007]
+fly and will take you[0x8007]
+to Shinjuku in a flash![0x8007]
+
+=== 046.txt
+The city is full of[0x8017]
+inavaders. Be careful![0x8018]
+
+=== 047.txt
+When Shin-chan reaches[0x8014]
+the ship, he finds that[0x8014]
+Leotard Devil was[0x8017]
+waiting for him![0x8017]
+
+=== 048.txt
+I am Leotard Devil,[0x8016]
+ruler of the planet.[0x8017]
+You have the Action[0x8014]
+Stone in your tummy... [0x8014]
+And you are going to[0x8013]
+be handing it over![0x8013]
+
+=== 049.txt
+Nah ah![0x800d]
+Not in a million years! [0x8016]
+
+=== 050.txt
+Action Maaask![0x800f]
+
+=== 051.txt
+With the Action Stone,[0x8012]
+he summons Action Mask![0x8015]
+
+=== 052.txt
+Shinnosuke![0x800c]
+The Action Beam![0x800f]
+With the Action Stone,[0x8016]
+you too can cast it![0x8018]
+
+=== 053.txt
+Here I go![0x800a]
+Action Beaaam![0x800e]
+
+=== 054.txt
+Defenseless against the[0x8017]
+combined Action Beam,[0x8016]
+Leotard Devil surrenders.[0x8012]
+
+=== 055.txt
+Haaa, ha, ha, ha, ha![0x8016]
+Haaa, ha, ha, ha, ha![0x8016]
+
+=== 056.txt
+Action Mask[0x800b]
+Here, the Action Stone. [0x8015]
+
+=== 057.txt
+Thank you, Shinnosuke.[0x8014]
+I want to reward you.[0x8017]
+
+=== 058.txt
+A few days later... [0x8014]
+
+=== 059.txt
+Shinnosuke.[0x800b]
+There's mail for you.[0x8012]
+
+=== 060.txt
+Action Mask sent him a[0x8015]
+full Transformation Kit![0x8018]
+
+=== 061.txt
+Press the L button to[0x800f]
+open the suit menu![0x800f]
+Then, choose the suit[0x800f]
+and I will transform into[0x800f]
+Action Mask right there![0x800f]
+
+=== 062.txt
+Just like Action Mask, I[0x8016]
+can shoot beams with B![0x8016]
+I can also do a spin[0x8016]
+attack while jumping![0x8016]
+Just press B and [downarrowchar]![0x8016]
+[0x8016]
+The Action Beam and[0x8016]
+the Action Whirlwind![0x8016]
+
+=== 063.txt
+A good day like any[0x800d]
+other, on a raffle,[0x800d]
+Shin-chan wins[0x800f]
+a trip abroad![0x8017]
+
+=== 064.txt
+However, this is a trap[0x8013]
+that the White Snake Gang[0x8018]
+tended for him![0x8018]
+
+=== 065.txt
+In order to escape from[0x8018]
+the bad guys, the family[0x8018]
+ends up jumping off the[0x8018]
+plane with parachutes![0x8018]
+
+=== 066.txt
+They land safe and[0x8013]
+sound, but...[0x800d]
+They end up lost[0x8008]
+in a dense jungle... [0x8013]
+
+=== 067.txt
+Walking without respite,[0x8014]
+they find some old ruins.[0x8017]
+
+=== 068.txt
+A group of monkeys leads[0x8014]
+them to the train tracks.[0x8017]
+
+=== 069.txt
+Aboard the next train,[0x8015]
+a young woman arrives. [0x8015]
+
+=== 070.txt
+Prince?![0x800c]
+Prince Sunnokeshi!![0x8017]
+It's me, Lulu![0x800e]
+My grace, you are safe![0x8010]
+
+=== 071.txt
+Huh...?![0x8009]
+[0x8000]
+You look just like the,[0x8016]
+prince, somehow... [0x8013]
+
+=== 072.txt
+Lulu, commander[0x8010]
+of the Royal Guard,[0x8013]
+is searching for[0x8011]
+Prince Sunnokeshi.[0x800b]
+
+=== 073.txt
+I see... [0x800c]
+Prince Sunnokeshi's[0x8013]
+kidnappers and the White[0x8018]
+Snake Gang that attacked[0x8017]
+you are one and the same.[0x8018]
+
+=== 074.txt
+But why would[0x800f]
+they do that?![0x800f]
+
+=== 075.txt
+Finding out and rescuing[0x8017]
+Prince Sunnokeshi[0x8016]
+is my duty![0x800c]
+
+=== 076.txt
+Even though you[0x8018]
+are so young...[0x8018]
+
+=== 077.txt
+There are so many[0x8018]
+weird jobs out there.[0x8018]
+
+=== 078.txt
+My teammates are over at[0x8016]
+the next train station.[0x8015]
+You can rest easy now.[0x8018]
+
+=== 079.txt
+When they thought this[0x8016]
+whole ordeal was over,[0x8018]
+the White Snake Gang[0x8015]
+attacks once again![0x8010]
+
+=== 080.txt
+Luckily Shin-chan just[0x8017]
+happened to be carrying a[0x8018]
+radio transmitter that[0x8018]
+will come in handy.[0x8018]
+
+=== 081.txt
+You! You are the[0x8012]
+prince's kidnappeers![0x8018]
+For your own good,[0x8018]
+disclose his location![0x8014]
+
+=== 082.txt
+Not a chance...[0x8016]
+
+=== 083.txt
+Lulu fights fiercely,[0x8015]
+but Habu is victorious...[0x8015]
+And takes Shin-chan![0x8017]
+
+=== 084.txt
+That man wasn't[0x8016]
+even armed...[0x8015]
+Next time I will[0x8014]
+settle the score.[0x800f]
+Change of plans![0x8016]
+Strike back![0x8011]
+
+=== 085.txt
+Meanwhile, Shin-chan[0x8017]
+is locked up in a cell[0x800c]
+it's there that he[0x800c]
+meets a boy his age.[0x8017]
+
+=== 086.txt
+Oooh?![0x8008]
+
+=== 087.txt
+Who would you be?[0x800f]
+
+=== 088.txt
+Shinnosuke Nohara,[0x8012]
+I'm 5 years old.[0x8012]
+And what about you?[0x8011]
+
+=== 089.txt
+Sunnokeshi, prince of[0x8014]
+the Buri Buri Kingdom. [0x8014]
+
+=== 090.txt
+Pretty face...[0x800f]
+
+=== 091.txt
+Uuh... [0x8008]
+[0x8000]
+You, too, are[0x800f]
+very handsome. [0x800c]
+
+=== 092.txt
+I thought so... [0x8011]
+
+=== 093.txt
+...[0x8003]
+[0x8010]
+We are like two[0x8010]
+peas in a pod.[0x8010]
+
+=== 094.txt
+Whaat?! Yeah, no!![0x8014]
+I'm twice as handsome!! [0x8015]
+
+=== 095.txt
+...[0x8003]
+
+=== 096.txt
+Have you ever been told[0x8015]
+you are a bit bizarre?[0x8015]
+
+=== 097.txt
+All the time![0x800f]
+Ahem![0x8006]
+
+=== 098.txt
+He, he, he... [0x800e]
+
+=== 099.txt
+We'll get along fine.[0x8014]
+We can be friends.[0x800f]
+I'm Shin-chan.[0x8014]
+Do you want me[0x800c]
+to call you Sun-chan[0x8012]
+so it matches my name?[0x800b]
+
+=== 100.txt
+Huh...?[0x800e]
+Whatever you want.[0x800d]
+
+=== 101.txt
+I'll break the seal on[0x8014]
+your new nickname![0x8014]
+
+=== 102.txt
+Sun-chan![0x800a]
+
+=== 103.txt
+Here I am![0x8004]
+
+=== 104.txt
+Nice.[0x8005]
+Now you say mine![0x8017]
+
+=== 105.txt
+Shin-chan![0x800b]
+
+=== 106.txt
+He, he![0x8008]
+What is it?[0x800d]
+
+=== 107.txt
+Uhm... [0x8006]
+
+=== 108.txt
+The White Snake Gang's[0x8013]
+submarine is headed[0x8013]
+towards the Palace of the[0x8015]
+Buri Buri Hill Island...[0x8016]
+
+=== 109.txt
+Shin-chan, when I saw you[0x8014]
+I remembered something... [0x8015]
+
+=== 110.txt
+Oooh...[0x8007]
+
+=== 111.txt
+A very old legend told[0x8016]
+in the royal family... [0x8016]
+
+=== 112.txt
+Oooh...[0x8007]
+
+=== 113.txt
+...[0x8003]
+Oh, heirs of the[0x800d]
+Buri Buri Kingdom,[0x8013]
+he who, after his fifth[0x8013]
+spring, would find his[0x8014]
+visage reflected upon[0x8012]
+that of another, is[0x8016]
+the chosen one.[0x8016]
+Reach the sealed door[0x8016]
+and follow the path.[0x8016]
+Thus you will reach the[0x8016]
+Golden Palace below.[0x8016]
+It is there that I will[0x8016]
+grant you the power...[0x8016]
+
+=== 114.txt
+Anaconda, leader of[0x8016]
+the White Snake Gang,[0x8011]
+kidnapped Shin-chan and[0x8016]
+the prince in order to[0x8012]
+get his hands on this[0x8015]
+legendary treasure...[0x8011]
+
+=== 115.txt
+The Palace is[0x800d]
+sacred ground.[0x8016]
+It's there that lies the[0x8018]
+treasure that not even[0x8010]
+a thousand elephants[0x8017]
+could carry...[0x8017]
+
+=== 116.txt
+It is over those who dare[0x8012]
+try to steal the treasure[0x8012]
+that the curse falls on.[0x8012]
+They will be trapped in[0x8017]
+eternal darkness...[0x8018]
+It's a place nobody[0x8017]
+should enter...[0x8016]
+And much less should the[0x8015]
+sleeping one we woken...[0x8010]
+It creeps me out...[0x8014]
+Shin-chan! We must[0x8014]
+stop Anaconda![0x8013]
+
+=== 117.txt
+Alright![0x8006]
+
+=== 118.txt
+One, two...[0x800d]
+
+=== 119.txt
+When both insert[0x8010]
+their keystones, the[0x8012]
+Palace door is sealed. [0x8017]
+
+=== 120.txt
+Oh, no! We need to leave![0x8015]
+We are going to sink![0x8017]
+
+=== 121.txt
+Thanks to Lulu's[0x800f]
+lifeboat, they[0x8013]
+managed to escape[0x800e]
+just in time.[0x800e]
+
+=== 122.txt
+The one time they go on a[0x8018]
+vacation, this happens...[0x8018]
+What a shame...[0x8018]
+[0x8018]
+Well, at least the prince[0x8018]
+threw them a party.[0x8018]
+
+=== 123.txt
+And they all lived ha-...[0x8017]
+
+=== 124.txt
+Hey, Sun-chan![0x800f]
+That's my line![0x8012]
+
+=== 125.txt
+On a morning like[0x800e]
+any other... [0x800e]
+
+=== 126.txt
+Mom! Dad! Shiro wants[0x800e]
+to say something![0x800e]
+
+=== 127.txt
+There's something I[0x8018]
+have to tell you.[0x8018]
+
+=== 128.txt
+...?![0x8007]
+Sh... Shiro...[0x800f]
+
+=== 129.txt
+...He can talk![0x800a]
+
+=== 130.txt
+Ok, let's set the[0x8017]
+record straight.[0x8017]
+You are [quote]Ring Snow Storm[quote][0x8016]
+from the Time Patrol.[0x8016]
+and you came from the[0x8016]
+30th century.[0x8016]
+Your ship's busted deep[0x8017]
+below Shiro's house, so[0x8017]
+you are stuck there...[0x8017]
+[0x8017]
+You took over Shiro so[0x8014]
+you could get help...[0x8014]
+A Japanese officer on a[0x8015]
+mission will do whatever[0x8015]
+it takes, right?...[0x8015]
+
+=== 131.txt
+That's it![0x8008]
+
+=== 132.txt
+Oooh![0x8006]
+Dad, you are so cool![0x8012]
+
+=== 133.txt
+I didn't break a sweat... [0x8014]
+
+=== 134.txt
+I must ask you to come[0x8014]
+with me to the Warring[0x8014]
+States Period![0x8014]
+
+=== 135.txt
+What's in it for us?[0x8010]
+
+=== 136.txt
+If we don't act the Earth[0x8013]
+might end up being[0x8013]
+annihilated! Please![0x8013]
+[0x8013]
+Nobody else would believe[0x8013]
+this story, I need you![0x8013]
+
+=== 137.txt
+I will help![0x800f]
+
+=== 138.txt
+Shinnosuke?![0x800e]
+
+=== 139.txt
+Shinnosuke?![0x800e]
+
+=== 140.txt
+Coz we are friends![0x8015]
+
+=== 141.txt
+I'm not too concerned[0x8017]
+about the Earth... but[0x8017]
+if Shinnosuke says he[0x8017]
+is going to help...[0x8017]
+
+=== 142.txt
+Let's go![0x800b]
+
+=== 143.txt
+Thus, the Nohara family[0x8017]
+embarks on a journey.[0x8017]
+
+=== 144.txt
+Upon arrival, they are[0x8017]
+attacked by ninjas![0x8017]
+Luckily a warrior comes[0x8017]
+to their rescue.[0x8017]
+
+=== 145.txt
+Damn...[0x800a]
+I am Fubukimaru.[0x8014]
+You must be the 3[0x8015]
+huamans and 1 dog[0x8015]
+that came to save us.[0x8015]
+
+=== 146.txt
+Fubukimaru was searching[0x8012]
+for heroes that could[0x8018]
+beat Unkokusai. [0x8017]
+
+=== 147.txt
+That's us.[0x8014]
+[0x8000]
+We came from far away[0x8014]
+to meet with you.[0x8011]
+
+=== 148.txt
+Shin-chan and Co., the[0x8016]
+legendary warriors,[0x8016]
+accompany Fubukimaru[0x8016]
+to Unkokusai's castle.[0x8016]
+
+=== 149.txt
+They are confronted by[0x8018]
+Unkokusai's subordinates![0x8018]
+But with the combined[0x8018]
+efforts of Fubukimaru and[0x8018]
+the Nohara family, they[0x8018]
+are quickly dispatched![0x8018]
+
+=== 150.txt
+Finally they reach[0x8012]
+Unkokusai's castle...[0x8017]
+
+=== 151.txt
+Shinnosuke, over here...[0x8017]
+
+=== 152.txt
+Comin'... [0x8007]
+
+=== 153.txt
+My... My body won't...[0x800b]
+It won't move...[0x800b]
+
+=== 154.txt
+The gas from the previous[0x8017]
+fight must be the cause.[0x8017]
+
+=== 155.txt
+Shin-chan and Co. make[0x8015]
+their way into the[0x8017]
+fortress, however...[0x8017]
+[0x8017]
+Fubukimaru has been fully[0x8017]
+immobilized by the gas.[0x8017]
+
+=== 156.txt
+Fubukimaru hands over the[0x8014]
+shattered katana to[0x8015]
+Shinnosuke...[0x8015]
+
+=== 157.txt
+I beg of you... Take it![0x8017]
+
+=== 158.txt
+Mom says blades and[0x8017]
+kids don't mix...[0x8017]
+
+=== 159.txt
+Come on, Shin-chan![0x8012]
+Aren't you a warrior?![0x8017]
+Go get them!![0x8014]
+Onwards!   [0x800d]
+
+=== 160.txt
+Here I go![0x8016]
+Take this! [0x8007]
+Soiled pants attack![0x8016]
+Whirlwind, gooo![0x800c]
+
+=== 161.txt
+Upon hearing Fubukimaru's[0x8013]
+words, Shin-chan, filled[0x8018]
+with determination,[0x8018]
+climbs up to where[0x8018]
+Unkokusai is hiding.[0x8018]
+
+=== 162.txt
+After beating Unkokusai,[0x8015]
+the Nohara family returns[0x8015]
+to the present, but...[0x8015]
+[0x8015]
+Something strange is[0x8015]
+taking place...[0x8015]
+
+=== 163.txt
+Upon arrival, Ring Snow[0x8016]
+Storm of the Time Patrol[0x8016]
+fills them in on[0x8016]
+the situation[0x8016]
+
+=== 164.txt
+After finding himself[0x8014]
+defeated, Unkokusai fled[0x8014]
+to the present, his real[0x8014]
+name is Stinkpoop![0x8014]
+
+=== 165.txt
+He aims to change history[0x8016]
+and take over of Japan.[0x8016]
+
+=== 166.txt
+The Nohara family joins[0x8016]
+the fight against him![0x8015]
+
+=== 167.txt
+Stinkpoop, time criminal![0x800e]
+[0x800e]
+How can a human[0x800e]
+be so ugly?![0x800e]
+I mean... You are under[0x800e]
+arrest for violating the[0x800e]
+laws of time travel![0x800e]
+
+=== 168.txt
+Huh... Fascinating, you[0x800e]
+know of my true name...[0x800e]
+It must mean I'm famous,[0x800e]
+I might even make my way[0x800e]
+into history books...[0x800e]
+[quote]Stinkpoop, the great[0x800e]
+conqueror of the Japan[0x800e]
+of the 20th century[quote].[0x800e]
+But if I allow myself to[0x800e]
+be captured now, all my[0x800e]
+work will go to waste...[0x800e]
+That'd be no fun...[0x800e]
+Instead, I will wipe out[0x800e]
+all of you right now![0x800e]
+
+=== 169.txt
+Unkokusai's castle has[0x8017]
+transformed into a giant[0x8017]
+robot and is about to[0x8017]
+squash Shin-chan and Co.![0x8017]
+
+=== 170.txt
+Ring Snow Storm fights[0x800f]
+against the robot and she[0x8016]
+gives Shin-chan the[0x8015]
+[quote]defender's helmet[quote].[0x8016]
+
+=== 171.txt
+The helmet will interface[0x8018]
+with your mind and allow[0x8018]
+you to transform into a[0x8018]
+powerful giant robot![0x8018]
+
+=== 172.txt
+Such violence...[0x8011]
+
+=== 173.txt
+We square adults can't[0x8018]
+keep up with this...[0x8018]
+
+=== 174.txt
+I know this is a lot to[0x8018]
+ask of you, but time is[0x8018]
+running out, you must act[0x8018]
+now, don't hesitate![0x8018]
+Shin-chan, you can do it![0x8018]
+
+=== 175.txt
+Okay! Here he comes, the[0x8014]
+mighty Kuntam Robo![0x8010]
+
+=== 176.txt
+The helmet connects[0x8018]
+Shin-chan's brain to the[0x8018]
+time machina and...[0x8018]
+[0x8018]
+He transforms into[0x8018]
+Kuntam Robo![0x8018]
+
+=== 177.txt
+Very interesting...[0x8011]
+Your demise is nigh![0x8011]
+This will be fun![0x8011]
+
+=== 178.txt
+Alright![0x800a]
+Mom! Dad![0x800d]
+Mash the buttons with[0x8013]
+me and we'll beat him![0x8015]
+
+=== 179.txt
+Kuntam Robo defeats the[0x8012]
+foe with a powerful beam.[0x8017]
+And just like that,[0x8017]
+Stinkpoop is done for![0x8017]
+
+=== 180.txt
+Hiroshi:[0x8008]
+We did it![0x8008]
+With this, we protected[0x8017]
+the ozone layer, the cute[0x8017]
+animals and the family[0x8017]
+bonds across the globe.[0x8017]
+
+=== 181.txt
+Misae:[0x8006]
+Wait, what?[0x8017]
+What are you even[0x8017]
+talking about...[0x8017]
+
+=== 182.txt
+Hiroshi:[0x8008]
+I just felt the need to![0x8017]
+I've always wanted to[0x8017]
+say something like that![0x8017]
+
+=== 183.txt
+Shinnosuke:[0x800b]
+Haaa, ha, ha, ha, ha![0x8016]
+
+=== 184.txt
+A long time ago...[0x8011]
+[0x8011]
+The Tamayomi and[0x800e]
+the Tamayura were[0x8012]
+two clans that protected[0x8018]
+the world from all[0x800b]
+evil spirits.[0x8014]
+
+=== 185.txt
+Both of them were[0x8011]
+highly powerful and[0x8011]
+together they sealed the[0x8011]
+Devil Jack in an idol.[0x8011]
+
+=== 186.txt
+Many years later...[0x8016]
+[0x8000]
+The descendants of the[0x8000]
+Tamayomi clan plan to[0x8000]
+resurrect Devil Jack.[0x8000]
+[0x8000]
+They want to use him[0x8000]
+to conquer the world.[0x8000]
+
+=== 187.txt
+In order to prevent this,[0x8000]
+the Tamayura steal one of[0x8000]
+Devil Jack's balls, which[0x8000]
+contain his magic power.[0x8000]
+However...![0x8000]
+[0x8000]
+Himawari swallows it![0x8000]
+
+=== 188.txt
+A man named Hecson[0x8000]
+suddenly barges in,[0x8000]
+he wants to take the ball[0x8000]
+that Himawari swallowed.[0x8000]
+
+=== 189.txt
+Shin-chan and Co. team up[0x8000]
+to protect Himawari,[0x8000]
+however, Hecson wins and[0x8000]
+he kidnaps the baby.[0x8000]
+
+=== 190.txt
+In order to rescue her,[0x8000]
+they sneak into the main[0x8000]
+office of the Tamayomi[0x8000]
+clan, where Hecson is.[0x8000]
+
+=== 191.txt
+The son of the Tamayomi[0x8000]
+chief, Satake, grows fond[0x8000]
+of Himawari and turns on[0x8000]
+his own clan to save her.[0x8000]
+
+=== 192.txt
+But she has already[0x8000]
+pooped out the ball.[0x8000]
+The Tamayomi clan has[0x8000]
+everything they need[0x8000]
+to summon Devil Jack.[0x8000]
+
+=== 193.txt
+If you want to save the[0x8000]
+world, you'll have to[0x8000]
+stop me first.[0x8000]
+[0x8000]
+Come on, I'm bored![0x8000]
+Give me something to do!![0x8000]
+Let's dance!![0x8000]
+
+=== 194.txt
+He can read our minds![0x8000]
+[0x8000]
+That's why he can dodge[0x8000]
+all of our attacks![0x8000]
+
+=== 195.txt
+We'll keep him busy![0x8000]
+[0x8000]
+Shin-chan, attack him[0x8000]
+while he's distracted![0x8000]
+
+=== 196.txt
+I know your weak spot![0x8000]
+I can beat you![0x8000]
+Wait and see...![0x8000]
+Coochy, coochy, coo...[0x8000]
+
+=== 197.txt
+Ahh, ha, ha, ha, ha![0x8016]
+Stop! Ahh, ha, ha...![0x8017]
+
+=== 198.txt
+However, Shin-chan slips[0x8000]
+up and ends up inserting[0x8000]
+the balls in the idol...[0x8000]
+[0x8000]
+He has resurrected[0x8000]
+Devil Jack![0x8000]
+
+=== 199.txt
+So... They lived happily[0x8000]
+ever after, right?[0x8000]
+
+=== 200.txt
+Of course not![0x800e]
+
+=== 201.txt
+Do you realize what[0x8000]
+you just did?![0x8017]
+
+=== 202.txt
+The idol is bathed in[0x8000]
+light, and out comes...[0x8000]
+
+=== 203.txt
+Who woke me up and why?[0x8000]
+
+=== 204.txt
+It was me![0x8000]
+I want to recruit you![0x8000]
+
+=== 205.txt
+...[0x8003]
+[0x8000]
+Same story all over[0x8012]
+again! Unbelievable.[0x8017]
+You look just like the[0x8000]
+dude that so long ago[0x8000]
+made me conquer the Earth[0x8000]
+and her people![0x8000]
+
+=== 206.txt
+...[0x8003]
+
+=== 207.txt
+Oh no, another[0x8000]
+drag queen![0x8000]
+
+=== 208.txt
+What can you expect, my[0x8000]
+balls were taken away for[0x8000]
+over a thousand years![0x8000]
+[0x8000]
+What would you know?![0x8000]
+Smartass![0x8000]
+I'm sorry, but I can't[0x8000]
+help you out, if you look[0x8000]
+here you'll see my magic[0x8000]
+powers expired last year.[0x8000]
+We devils don't really[0x8000]
+last that long...[0x8000]
+Now I'm just a regular[0x8000]
+drag queen. Sorry![0x8000]
+
+=== 209.txt
+We barely made it...[0x8000]
+
+=== 210.txt
+So much pain[0x8000]
+for naught...[0x8000]
+
+=== 211.txt
+Devil Jack being a drag[0x8000]
+queen just adds insult to[0x8000]
+injury, am I right?[0x8000]
+Mom! Dad![0x8000]
+
+=== 212.txt
+The principal won a night[0x8015]
+on a cruise in a raffle.[0x8015]
+While dining, a[0x8015]
+woman shows up.[0x8015]
+She's called Sexygirl.[0x8015]
+[0x8015]
+She is a SML member.[0x8015]
+They protect the Earth.[0x8015]
+
+=== 213.txt
+A mysterious aircraft[0x8017]
+is after the woman.[0x8017]
+Shin-chan and his friends[0x8017]
+end up being captured[0x8017]
+alongside her.[0x8017]
+
+=== 214.txt
+... What did the[0x8003]
+officers say?[0x8015]
+
+=== 215.txt
+That they'll call us back[0x8017]
+and we shouldn't go out.[0x8017]
+
+=== 216.txt
+Are you joking?![0x8017]
+[0x8017]
+I'm going to that[0x8017]
+lake right now![0x8017]
+
+=== 217.txt
+Are you blind? The boat[0x8017]
+was blown to bits...![0x8017]
+
+=== 218.txt
+Shut up![0x8014]
+Nonsense![0x8000]
+Our ignorant scoundrel[0x8017]
+wouldn't die like that![0x8017]
+
+=== 219.txt
+Your kid lives.[0x8013]
+
+=== 220.txt
+...?![0x8007]
+
+=== 221.txt
+What did you say...?[0x800e]
+
+=== 222.txt
+This man that came to see[0x8014]
+the Noharas is Musculman.[0x8014]
+A member of the SML.[0x8014]
+
+=== 223.txt
+He tells them that the[0x8014]
+kids have been kidnapped[0x8014]
+by the Pig's Hoof Gang.[0x8014]
+
+=== 224.txt
+The Pig's Hoof Gang want[0x8018]
+to take back a disk that[0x8018]
+Sexygirl stole from them.[0x8018]
+
+=== 225.txt
+This disk contains a[0x8018]
+very dangerous virus.[0x8018]
+This computer virus is[0x8018]
+known as Brave Pig![0x8018]
+
+=== 226.txt
+They are going to launch[0x8018]
+an attack using the disk![0x8018]
+
+=== 227.txt
+Go, piggy, go![0x8018]
+Destroy this world![0x8018]
+Let panic take over the[0x8018]
+hearts of the people![0x8018]
+
+=== 228.txt
+Right... I was[0x8018]
+created to rule over[0x8018]
+humanity with[0x8018]
+an iron hoof.[0x8018]
+
+=== 229.txt
+No, Brave Pig![0x8018]
+[0x8018]
+You are my friend[0x8018]
+and a great hero![0x8018]
+
+=== 230.txt
+I'm a hero...?[0x8018]
+Go on, go on...[0x8018]
+
+=== 231.txt
+Sure.[0x8005]
+
+=== 232.txt
+Shin-chan talks the Brave[0x8018]
+Pig virus into being[0x8018]
+reborn as a great hero.[0x8018]
+[0x8018]
+The Pig decides to[0x8018]
+disassemble himself...[0x8018]
+
+=== 233.txt
+But the Pig's Hoof Gang[0x8018]
+chief, Mouse, is angry at[0x8018]
+Shin-chan for stopping[0x8018]
+his evil plan![0x8018]
+
+=== 234.txt
+This device will start[0x8018]
+the self-destruct[0x8018]
+sequence of the base![0x8018]
+[0x8018]
+In just 5 minutes[0x8018]
+everything will be gone.[0x8018]
+This will be my end...[0x8018]
+but also yours![0x8018]
+
+=== 235.txt
+Can't we just fly out?[0x8018]
+
+=== 236.txt
+That's right,[0x8018]
+the airship![0x8018]
+It's still in[0x8018]
+the basemenet![0x8018]
+
+=== 237.txt
+Let's go![0x800d]
+
+=== 238.txt
+Go to the loudspeaker[0x8018]
+room and tell the staff[0x8018]
+of the base to drop their[0x8018]
+weapons and board the[0x8018]
+airship right now![0x8018]
+[0x8018]
+We have about 3[0x8018]
+minutes to do this![0x8018]
+
+=== 239.txt
+You want to save even[0x8018]
+the Pig's Hoof staff?[0x8018]
+
+=== 240.txt
+The SML is the protector[0x8018]
+of justice, as members[0x8018]
+we can't leave them[0x8018]
+to perish here![0x8018]
+
+=== 241.txt
+The Kasukabe Defence[0x8018]
+Force won't allow[0x8018]
+that to happen either![0x8018]
+
+=== 242.txt
+Understood! Hurry up![0x8015]
+
+=== 243.txt
+They all board the ship,[0x8018]
+but they realize the[0x8018]
+load is too heavy...[0x8018]
+[0x8018]
+The airship can't take[0x8018]
+off like this...[0x8018]
+
+=== 244.txt
+Brave Pig![0x8018]
+Heeeeelp![0x8018]
+
+=== 245.txt
+Hiroshi:[0x8008]
+It was as if a great[0x8018]
+force pushed us along.[0x8018]
+
+=== 246.txt
+Misae:[0x8006]
+Yes. As if pressure[0x8018]
+carried the ship.[0x8018]
+
+=== 247.txt
+Musculman:[0x800a]
+It must have been[0x8018]
+the blast wave.[0x8018]
+
+=== 248.txt
+Sexygirl:[0x8009]
+You think so?[0x800a]
+
+=== 249.txt
+Musculman:[0x800a]
+What else could it be?[0x8013]
+
+=== 250.txt
+Misae:[0x8006]
+It doesn't matter. [0x8013]
+
+=== 251.txt
+Sexygirl:[0x8009]
+You are right... [0x8010]
+
+=== 252.txt
+Seigi:[0x8006]
+Shin-chan, what's that?[0x8013]
+
+=== 253.txt
+Shin-chan:[0x800a]
+Oh, this? Just... [0x8013]
+
+=== 254.txt
+My hero.[0x800c]
+The Brave Pig... [0x8017]
+
+=== 255.txt
+The teachers are enjoying[0x8017]
+the balneary, but...[0x8017]
+A huge shadow rises[0x8017]
+just behind them...[0x8017]
+
+=== 256.txt
+The robot belongs to the[0x8017]
+YUZAME organization,[0x8017]
+a balneary-hating[0x8017]
+organization.[0x8017]
+Its leader is[0x8017]
+Dr. Filthman.[0x8017]
+
+=== 257.txt
+Dr. Filthman and his[0x800e]
+followers are hell-bent[0x8015]
+on destryoing all the[0x8015]
+balnearies of Japan![0x8015]
+
+=== 258.txt
+Hoewever, there is also[0x8017]
+a resistance group that[0x8017]
+defends balnearies,[0x8017]
+they are the G Men![0x8017]
+They want to use the[0x8017]
+power of the Spirit[0x8017]
+Water that is deep below[0x8017]
+the Nohara household![0x8017]
+
+=== 259.txt
+YUZAME kidnaps the family[0x8015]
+for being with the G Men.[0x8015]
+They are taken to[0x8015]
+Filthalnd for torture.[0x8015]
+And now everyone knows[0x8015]
+about the Spirit Water...[0x8015]
+
+=== 260.txt
+We've been bested...[0x8011]
+
+=== 261.txt
+Now that the YUZAME know[0x8015]
+the secret of the Water[0x8015]
+they won't take long to[0x8015]
+attack Kasukabe...[0x8015]
+
+=== 262.txt
+This is it, we[0x8015]
+are back home...[0x8015]
+
+=== 263.txt
+Shin-chan comes[0x8015]
+to the rescue![0x8015]
+
+=== 264.txt
+Upon bathing in the[0x8016]
+Spirit Water, the Nohara[0x8016]
+family transforms into[0x8016]
+the balneary warriors![0x8016]
+
+=== 265.txt
+Their strength is greater[0x8016]
+than that of the robot![0x8016]
+
+=== 266.txt
+Even Filthman comes back[0x8016]
+to his senses after[0x8016]
+bathing in Spirit Water.[0x8016]
+[0x8016]
+He agrees to help[0x8016]
+resconstruct the city[0x8016]
+
+=== 267.txt
+So... [0x800b]
+
+=== 268.txt
+Let the water wash[0x8016]
+the pain away...[0x8016]
+
+=== 269.txt
+Ultra Mask's new[0x8016]
+movie: Millenium Wars![0x8016]
+
+=== 270.txt
+Shin-chan, family and[0x8018]
+friends enter a raffle...[0x8018]
+And they win a[0x8018]
+cruise trip![0x8018]
+The movie will be[0x8018]
+premiered on board.[0x8018]
+
+=== 271.txt
+During the premiere[0x8018]
+wild monkeys show up[0x8018]
+and kidnap the adults.[0x8018]
+
+=== 272.txt
+The kids are waiting for[0x8018]
+the adults to come back[0x8018]
+to the ship, but...[0x8018]
+
+=== 273.txt
+Waiting's boring.[0x8018]
+[0x8018]
+Should we go[0x8018]
+look for them?[0x8018]
+
+=== 274.txt
+We cannot...[0x8017]
+
+=== 275.txt
+The monkeys[0x8018]
+would get us![0x8018]
+
+=== 276.txt
+But aren't we the[0x8018]
+Kasukabe Defence Force!?[0x8018]
+Kazama, will you[0x8018]
+not come with us?[0x8018]
+You're always pretending[0x8018]
+to be sooo brave,[0x8018]
+you can't back down[0x8018]
+now, can you?[0x8018]
+
+=== 277.txt
+I-it's not... Like[0x8016]
+that... Well...[0x8016]
+First let's see what the[0x8016]
+others have to say...[0x8016]
+
+=== 278.txt
+Waiting is for naught.[0x8016]
+[0x8016]
+We might even find some[0x8016]
+clues in this island![0x8016]
+
+=== 279.txt
+Wooow...[0x8007]
+[0x8016]
+Yeah, Boo-chan, spoken[0x8016]
+like a true champ![0x8016]
+
+=== 280.txt
+...Well, what are[0x8016]
+be waiting for?![0x8016]
+
+=== 281.txt
+Boo-chan's right.[0x8015]
+I'll go, too![0x8010]
+
+=== 282.txt
+Eeeh...?[0x8009]
+Do I have to go?[0x8014]
+
+=== 283.txt
+You are coming...[0x8016]
+RIGHT?[0x8016]
+
+=== 284.txt
+Eeeek! Of... Of course.[0x8018]
+
+=== 285.txt
+That's right![0x800b]
+
+=== 286.txt
+Oh, Masao... I want to[0x8016]
+see where you end up[0x8016]
+when you grow up...[0x8016]
+
+=== 287.txt
+Alright! Kasukabe[0x8016]
+Defence Force, forward![0x8016]
+
+=== 288.txt
+The kids hid among the[0x8016]
+bananas to infiltrate[0x8016]
+the monkey lair and[0x8016]
+rescue the adults.[0x8016]
+The monkey lair is[0x8016]
+owned by Paradise King.[0x8016]
+
+=== 289.txt
+The adults are being[0x8016]
+forced to work as[0x8016]
+animators for Paradise[0x8016]
+King's future show.[0x8016]
+
+=== 290.txt
+Paradise King wants to[0x8016]
+beat Action Mask in front[0x8016]
+of the kids and force[0x8016]
+them to join him too.[0x8016]
+
+=== 291.txt
+However, Shin-chan is[0x8016]
+freing the adults.[0x8016]
+
+=== 292.txt
+One, two![0x8017]
+One, two![0x8017]
+
+=== 293.txt
+Since their hands and[0x8015]
+feet are tied, Shin-chan[0x8015]
+decides to teach them how[0x8015]
+to walk on their butts.[0x8015]
+
+=== 294.txt
+The monkeys see them and[0x8015]
+flee, absolutely shocked.[0x8015]
+
+=== 295.txt
+Shin-chan mimics the King[0x8015]
+using Shiro as a wig.[0x8015]
+He speaks to the monkeys:[0x8015]
+
+=== 296.txt
+Hey, monkeys! Stop with[0x8015]
+the mean stuff! Go back[0x8015]
+to the jungle and[0x8015]
+live there in peace![0x8015]
+
+=== 297.txt
+While Shin-chan is[0x8011]
+talking to the monkeys,[0x8011]
+Paradise King flees.[0x8011]
+
+=== 298.txt
+Hey! Where's the guy?[0x8010]
+That scoundrel![0x8010]
+
+=== 299.txt
+Who cares?[0x8010]
+Let's return to our boat.[0x8010]
+
+=== 300.txt
+Let's leave the island[0x8010]
+as soon as possible![0x8010]
+Who knows what[0x8010]
+he is up to.[0x8010]
+
+=== 301.txt
+You're right. [0x800b]
+
+=== 302.txt
+Everyone goes back to[0x8010]
+the boat and leave the[0x8010]
+island behind.[0x8010]
+
+=== 303.txt
+But the King is tailing[0x8016]
+them in his gyroplane![0x8016]
+
+=== 304.txt
+Hey, you guys![0x8017]
+Listen up![0x8017]
+Now you'll see what's in[0x8017]
+store for those who dare[0x8017]
+to defy their King![0x8017]
+
+=== 305.txt
+Paradise King starts[0x8017]
+flinging dynamite sticks.[0x8017]
+
+=== 306.txt
+If dynamite lands on the[0x8017]
+deck, the boat will sink![0x8017]
+Shin-chan, you'll kick[0x8017]
+the dynamite if it lands[0x8017]
+on the ship, alright?[0x8017]
+
+=== 307.txt
+Got it!![0x800d]
+
+=== 308.txt
+In the end, Paradise King[0x8017]
+falls to the combined[0x8017]
+strength of team[0x8017]
+Shin-chan-Action Mask.[0x8017]
+
+=== 309.txt
+I knew it! Action[0x8016]
+Mask is unbeatable![0x8016]
+
+=== 310.txt
+That's right![0x8008]
+
+=== 311.txt
+Although this time I did[0x8016]
+a better job than you!![0x8016]
+
+=== 312.txt
+Mmm... [0x8007]
+[0x8000]
+Actually, you[0x8016]
+are right!![0x8018]
+
+=== 313.txt
+We will come pick you[0x8010]
+up tomorrow morning.[0x8010]
+Let's all enjoy[0x8010]
+the past together![0x8010]
+
+=== 314.txt
+Early to bed... [0x8016]
+
+=== 315.txt
+... And early to rise...[0x8016]
+
+=== 316.txt
+An amusement park opens[0x8013]
+its doors in Kasukabe.[0x8013]
+The 20th Century Park.[0x8013]
+[0x8013]
+Here, adults completely[0x8013]
+lose track of time.[0x8013]
+One day, some cars come[0x8013]
+pick the adults up.[0x8013]
+All the adults leave,[0x8013]
+abandoning the kids.[0x8013]
+
+=== 317.txt
+With no trace of the[0x8013]
+adults in sight, the[0x8013]
+kids decide to gather.[0x8013]
+[0x8013]
+Then, a message starts[0x8013]
+playing on the radio:[0x8013]
+Good evening, kids.[0x8013]
+I am ken, leader of[0x8013]
+Yesterday Once More.[0x8013]
+[0x8013]
+Time has moved backwards,[0x8013]
+this can't be undone...[0x8013]
+Your parents are[0x8013]
+kids once more.[0x8013]
+Your future is no more.[0x8013]
+[0x8013]
+We are sending cars to[0x8013]
+pick you up, please, do[0x8013]
+not refuse to ride them.[0x8013]
+We will provide food, and[0x8013]
+you'll get to see your[0x8013]
+parents again.[0x8013]
+Any kid that refuses will[0x8013]
+be branded as a Rebel.[0x8013]
+At 8 o'clock all Rebels[0x8013]
+will be arrested, and[0x8013]
+they will lose the right[0x8013]
+to see their parents.[0x8013]
+The choice is yours...[0x8013]
+[0x8013]
+Just keep in mind that[0x8013]
+I really like obedience.[0x8013]
+
+=== 318.txt
+In order to avoid arrest,[0x8013]
+Shin-chan and friends[0x8013]
+hide in the school bus...[0x8013]
+[0x8013]
+The kids start the bus[0x8013]
+and the chase is on![0x8013]
+
+=== 319.txt
+Oh, no! We are heading[0x8013]
+towards the Park![0x8013]
+
+=== 320.txt
+Hey, fleeing doesn't[0x8013]
+get you anything.[0x8013]
+Why don't we just[0x8013]
+infiltrate the Park?[0x8013]
+
+=== 321.txt
+Yeah, why not?[0x8013]
+Our parents are there![0x8013]
+
+=== 322.txt
+Okay![0x8006]
+
+=== 323.txt
+Alright! Count me in![0x8013]
+
+=== 324.txt
+Well said! We will get in[0x8018]
+and free all the adults![0x8018]
+
+=== 325.txt
+Kasukabe Defence Force![0x8018]
+Chaaaaarge![0x8018]
+
+=== 326.txt
+Shin-chan manages to find[0x8018]
+his father in the Park.[0x8018]
+
+=== 327.txt
+Dad, I came looking[0x8018]
+for you, go back home.[0x8018]
+
+=== 328.txt
+Are you talking to me?[0x8018]
+[0x8018]
+Just who are you?[0x8018]
+
+=== 329.txt
+Dad, it's me![0x8018]
+
+=== 330.txt
+Come on! I can't[0x8018]
+be your father![0x8018]
+
+=== 331.txt
+Your parents are[0x8018]
+kids once more.[0x8018]
+
+=== 332.txt
+Well, smell this![0x8011]
+
+=== 333.txt
+You are my father![0x8011]
+Can't you smell it?![0x8011]
+
+=== 334.txt
+Upon smelling the stinky[0x8011]
+shoes, the family goes[0x8011]
+back to normal, but[0x8011]
+Ken shows up....[0x8011]
+
+=== 335.txt
+How intriguing...[0x8012]
+
+=== 336.txt
+So you are behind this?![0x8017]
+We're leaving![0x8017]
+
+=== 337.txt
+We must talk.[0x8014]
+
+=== 338.txt
+Ken invites the Noharas[0x8017]
+over and explains to them[0x8017]
+his plan to spread the[0x8017]
+essence of the past from[0x8017]
+the top of the tower,[0x8017]
+which he thinks should[0x8017]
+affect all of Japan.[0x8017]
+
+=== 339.txt
+If you are so in love[0x8017]
+with the 21th century,[0x8017]
+then prove it![0x8017]
+Fight for the future![0x8017]
+Stop us from getting to[0x8017]
+the top of the tower[0x8017]
+and pressing that button![0x8017]
+What are you waiting for?[0x8017]
+Hurry up or the past will[0x8017]
+get a hook on you again.[0x8017]
+
+=== 340.txt
+What should we do?![0x8017]
+
+=== 341.txt
+Well, for starters we[0x8017]
+stop that machine![0x8017]
+
+=== 342.txt
+Nohara family, forward![0x8017]
+
+=== 343.txt
+... It can't be.[0x800c]
+
+=== 344.txt
+What?![0x8007]
+
+=== 345.txt
+Look at the essence[0x8017]
+level readings.[0x8017]
+
+=== 346.txt
+...![0x8005]
+
+=== 347.txt
+When people saw their[0x8017]
+passion, they wished[0x8017]
+to go back to the[0x8017]
+21th century.[0x8017]
+
+=== 348.txt
+No! It can't be![0x8017]
+[0x8017]
+Our own people[0x8017]
+turned on us?![0x8017]
+
+=== 349.txt
+Exactly.[0x8008]
+
+=== 350.txt
+All of you, thanks.[0x8017]
+Go follow your heart.[0x8017]
+
+=== 351.txt
+We wish only the[0x8017]
+best for you.[0x8017]
+
+=== 352.txt
+But why?[0x8017]
+Tell me, why?![0x8017]
+The 21th century is[0x8017]
+an abomination![0x8017]
+
+=== 353.txt
+...[0x8017]
+Because...[0x8017]
+Because I want to be with[0x8017]
+Mom and dad... and...[0x8017]
+Hima and Shiro...[0x8017]
+[0x8017]
+Even if we often argue[0x8017]
+I want to be with them...[0x8017]
+
+=== 354.txt
+I want to grow up![0x8017]
+[0x8017]
+I'll grow up and ask out[0x8017]
+pretty girls like you...[0x8017]
+That's why![0x8017]
+
+=== 355.txt
+It's over...[0x800b]
+
+=== 356.txt
+Yes...[0x8017]
+The 20th century is over.[0x8017]
+
+=== 357.txt
+The cars take everyone[0x8017]
+back to their homes.[0x8017]
+They all return to their[0x8017]
+21th century lifes.[0x8017]
+
+=== 358.txt
+Tonight, the Noharas have[0x8017]
+grilled beef for dinner![0x8017]
+Well... that's what they[0x8017]
+were planning to have...[0x8017]
+A group called Sweet[0x8017]
+Boys shows up and[0x8017]
+everyone starts going[0x8017]
+after the family![0x8017]
+
+=== 359.txt
+The whole world branded[0x8017]
+the family as criminals.[0x8017]
+In order to escape the[0x8017]
+city, they dress up.[0x8017]
+
+=== 360.txt
+But why would this[0x800c]
+happen to us...?[0x800c]
+What do these Sweet[0x800c]
+Boys want from us?[0x800c]
+
+=== 361.txt
+He said it was something[0x800c]
+you can't touch...[0x800c]
+
+=== 362.txt
+That would change[0x800c]
+the whole world. [0x8018]
+
+=== 363.txt
+He also said their base[0x800c]
+is in Atami, right?[0x800c]
+
+=== 364.txt
+Well, let's go, to Atami![0x800c]
+[0x800c]
+This has to be just[0x800c]
+a misunderstanding.[0x800c]
+We'll talk it out[0x800c]
+with their boss.[0x800c]
+And then we can have[0x800c]
+our grilled beef![0x800c]
+
+=== 365.txt
+Think of the meat![0x800c]
+[0x800c]
+First grade beef[0x800c]
+in our fridge![0x800c]
+Today, we eat beef![0x800c]
+
+=== 366.txt
+Yeah![0x8004]
+
+=== 367.txt
+Today, we eat beef![0x800c]
+
+=== 368.txt
+Tai ta ta ta te![0x8011]
+Woof! Woof! Woof![0x8014]
+
+=== 369.txt
+Thus, the family start[0x8017]
+their journey to Atami.[0x8017]
+However, the Sweet Boys[0x8017]
+are on their trail, and[0x8017]
+they cause the family[0x8017]
+to get divided.[0x8017]
+Shin-chan takes Kazama's[0x8017]
+bike and heads to Atami,[0x8017]
+directly to the main[0x8017]
+base of the Sweet Boys.[0x8017]
+
+=== 370.txt
+Is that...[0x8017]
+The boss...?[0x8017]
+
+=== 371.txt
+I'm the sweatiest man[0x8017]
+in the whole peninsula.[0x8017]
+Allow me to speak[0x8017]
+from my bathtub...[0x8017]
+I'm sorry I dragged[0x8017]
+you guys into this...[0x8017]
+
+=== 372.txt
+What do you[0x8017]
+want from us?![0x8017]
+
+=== 373.txt
+[quote]This[quote]. [0x8008]
+
+=== 374.txt
+The boss' brother, which[0x8017]
+deserted the Sweet Boys,[0x8017]
+recorded a conversation[0x8017]
+the Noharas had.[0x8017]
+He used it as password[0x8017]
+for the Atami Crown.[0x8017]
+This is why the Sweet[0x8017]
+Boys were after them.[0x8017]
+
+=== 375.txt
+Without the password,[0x8017]
+we can't use the Crown.[0x8017]
+
+=== 376.txt
+To revivify this city...[0x8016]
+[0x8016]
+We need your voice[0x8016]
+and the Atami Crown.[0x8016]
+
+=== 377.txt
+I implore of you.[0x8018]
+Please, help us.[0x8016]
+
+=== 378.txt
+Okay, okay. We will help.[0x8016]
+[0x8016]
+But after that,[0x8016]
+we'll leave![0x8016]
+
+=== 379.txt
+You'll drive us[0x8016]
+home, I hope![0x8016]
+
+=== 380.txt
+After repeating this[0x8016]
+morning's conversations[0x8016]
+over 72 times, they find[0x8016]
+the right password.[0x8016]
+But the boss is not[0x8016]
+willing to let them go.[0x8016]
+
+=== 381.txt
+When I said I would free[0x8016]
+you... I was lying![0x8016]
+
+=== 382.txt
+Whaaaat?![0x800a]
+
+=== 383.txt
+I will need the password[0x8015]
+every time I use this.[0x8015]
+We are too far in, the[0x8015]
+password can no longer[0x8015]
+be changed...[0x8015]
+It is permanent![0x8015]
+
+=== 384.txt
+Heck no!![0x8015]
+
+=== 385.txt
+Was the whole Crown[0x8015]
+thing just a lie?[0x8015]
+
+=== 386.txt
+No, the Crown will serve[0x8015]
+its purpoes for me.[0x8015]
+The Crown can hipnotize[0x8015]
+people and send orders.[0x8015]
+I can make them believe[0x8015]
+anything I want.[0x8015]
+
+=== 387.txt
+If I wish you[0x800b]
+to be dogs...[0x800b]
+You'll literally turn[0x800b]
+into actual dogs!![0x800b]
+
+=== 388.txt
+Shin-chan manages to[0x800b]
+snatch the crown and[0x800b]
+turns everyone[0x800b]
+into Brave Pigs![0x800b]
+
+=== 389.txt
+Boss, show yourself! [0x8013]
+[0x8000]
+You'll regret what[0x800b]
+you did to us!![0x800b]
+Where are you?![0x800b]
+
+=== 390.txt
+Stop hiding!![0x8012]
+
+=== 391.txt
+No fair![0x800b]
+You coward...!![0x800b]
+
+=== 392.txt
+Dad, dad. [0x800c]
+Look...[0x8007]
+
+=== 393.txt
+Oh, right, the boss...[0x800b]
+
+=== 394.txt
+He couldn't[0x800b]
+stop sweating![0x800b]
+
+=== 395.txt
+After defeating the boss[0x800b]
+Shin-chan used the Crown[0x800b]
+to turn everyone[0x800b]
+back into people.[0x800b]
+Finally, they return[0x800b]
+back to their home...[0x800b]
+That same night...[0x800b]
+
+=== 396.txt
+Dig in![0x800b]
+
+=== 602.txt
+...[0x8003]

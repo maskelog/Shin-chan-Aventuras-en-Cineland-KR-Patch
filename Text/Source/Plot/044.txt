@@ -1,0 +1,4 @@
+¡Yo lo haré![0x800c]
+[0x8000]
+¡Ayudaré a Ultra Héroe[0x8016]
+a volver![0x8009]

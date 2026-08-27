@@ -1,4 +1,4 @@
-Oh, nice, the 5th[0x8015]
-collectible card.[0x8009]
-Yeesh, Masao...[0x8015]
-Always asking for help.[0x8017]
+오, 좋아, 다섯 번째[0x8015]
+컬렉션 카드다.[0x8009]
+아이고, 마사오라...[0x8015]
+늘 도움만 청하네.[0x8017]

@@ -1,0 +1,8 @@
+¿Te acuerdas de [0x8010]
+ir en bicicleta?[0x8010]
+Usa [rightarrowchar] y [leftarrowchar] para más[0x8012]
+o menos velocidad. [0x8013]
+Y con A, ¡salta y ataca [0x8018]
+con la rueda delantera!  [0x8019]
+Cuidado con chocar,[0x8013]
+¡se acaba el juego![0x8013]

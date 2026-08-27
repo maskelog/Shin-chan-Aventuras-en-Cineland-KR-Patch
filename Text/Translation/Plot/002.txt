@@ -1,2 +1,2 @@
-Well, I can't go through[0x8016]
-a closed door, can I...[0x8016]
+닫힌 문은 통과할 수[0x8016]
+없잖아, 그치...[0x8016]

@@ -1,0 +1,4 @@
+Otra acción de Ultra [0x8015]
+Héroe: ¡Ultra remolino![0x8017]
+¡Pulsa [downarrowchar] y B[0x800c]
+en pleno salto doble![0x8015]

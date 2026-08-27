@@ -1,0 +1,4 @@
+Con ese traje[0x800d]
+puedes conseguirlo. [0x8014]
+¡Pero cuidado[0x800d]
+con la energía![0x800f]

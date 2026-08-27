@@ -1,3 +1,2 @@
-Misae:[0x8006]
-Yes. As if pressure[0x8018]
-carried the ship.[0x8018]
+봉미선: [0x8006]
+응. 압력이 배를 밀어 올린 것처럼. [0x8018]

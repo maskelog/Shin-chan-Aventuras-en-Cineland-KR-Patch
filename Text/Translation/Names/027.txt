@@ -1,1 +1,1 @@
-Delivery Man[0x800b]
+배달원[0x800b]

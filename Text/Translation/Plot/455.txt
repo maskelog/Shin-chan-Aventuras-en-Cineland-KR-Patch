@@ -1,4 +1,4 @@
-The director is such[0x800e]
-a wonderful person...[0x8016]
-Oh, no... I'm starting[0x8013]
-to sound like him![0x8013]
+원장님은 정말[0x800e]
+좋은 분이야...[0x8016]
+어머, 안 돼... 나도[0x8013]
+원장님처럼 말하잖아![0x8013]

@@ -1,0 +1,4 @@
+¡Ojo con los lanceros![0x8016]
+[0x8000]
+¡Hazte a un lado, o [0x8014]
+no podrás derrotarles! [0x8017]

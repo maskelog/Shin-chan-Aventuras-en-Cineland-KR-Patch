@@ -1,2 +1,2 @@
-Oh, no! We are heading[0x8013]
-towards the Park![0x8013]
+안 돼! 파크로 향하고[0x8013]
+있어! [0x8013]

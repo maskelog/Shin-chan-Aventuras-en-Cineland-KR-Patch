@@ -1,4 +1,4 @@
-The SML is the protector[0x8018]
-of justice, as members[0x8018]
-we can't leave them[0x8018]
-to perish here![0x8018]
+SML은 정의의 수호자다. [0x8018]
+멤버로서 그들을 이곳에서[0x8018]
+죽게 내버려 둘 수는[0x8018]
+없어! [0x8018]

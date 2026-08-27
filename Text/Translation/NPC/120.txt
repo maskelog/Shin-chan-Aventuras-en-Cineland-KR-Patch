@@ -1,2 +1,2 @@
-As a bee, you can reach[0x8018]
-more collectible cards.[0x8018]
+벌 슈트라면[0x8018]
+더 많은 수집 카드를 얻을 수 있어.[0x8018]

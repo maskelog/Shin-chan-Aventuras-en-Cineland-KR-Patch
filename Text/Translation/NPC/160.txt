@@ -1,4 +1,4 @@
-The energy for the Action[0x8015]
-Beam can run out.[0x8015]
-Do not go around wasting[0x8015]
-it, you hear me?![0x8015]
+액션[0x8015]
+빔의 에너지는 떨어질 수 있어.[0x8015]
+함부로 낭비하지 마,[0x8015]
+알겠지?![0x8015]

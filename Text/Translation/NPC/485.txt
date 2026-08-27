@@ -1,2 +1,2 @@
-This rancid smell...[0x8017]
-It could be a clue...[0x8017]
+이 지독한 냄새...[0x8017]
+단서일지도 몰라...[0x8017]

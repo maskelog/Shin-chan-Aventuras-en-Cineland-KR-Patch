@@ -1,0 +1,2 @@
+Aquí este traje [0x8010]
+no sirve de mucho...[0x8014]

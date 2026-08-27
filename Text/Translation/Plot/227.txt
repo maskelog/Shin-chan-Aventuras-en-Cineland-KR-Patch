@@ -1,4 +1,4 @@
-Go, piggy, go![0x8018]
-Destroy this world![0x8018]
-Let panic take over the[0x8018]
-hearts of the people![0x8018]
+돼지야, 돌진해라! [0x8018]
+이 세계를 파괴해라! [0x8018]
+사람들의 마음에 공포가[0x8018]
+가득하게 하라! [0x8018]

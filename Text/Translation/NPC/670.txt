@@ -1,4 +1,4 @@
-You can leave levels you[0x8017]
-already beat whenever you[0x8017]
-want, just press Start[0x8017]
-and then choose EXIT.[0x8017]
+이미 깬 레벨은[0x8017]
+언제든 나갈 수 있어[0x8017]
+Start를 누르고[0x8017]
+EXIT를 선택하면 돼.[0x8017]

@@ -1,2 +1,2 @@
-With the Action Stone,[0x8012]
-he summons Action Mask![0x8015]
+액션 스톤의 힘으로[0x8012]
+액션가면을 소환했다![0x8015]

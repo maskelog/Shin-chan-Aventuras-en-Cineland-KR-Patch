@@ -1,1 +1,1 @@
-A collector's item[0x8013]
+아이템[0x8013]

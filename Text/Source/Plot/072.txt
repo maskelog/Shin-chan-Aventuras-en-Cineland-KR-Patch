@@ -1,0 +1,4 @@
+Lulú, comandante[0x8010]
+de la Guardia Real,[0x8013]
+busca al príncipe[0x8011]
+Sunnokeshi.[0x800b]

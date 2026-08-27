@@ -1,2 +1,2 @@
-There are 100 blue cards[0x8018]
-to find. So exciting![0x8018]
+파란 카드 100개를[0x8018]
+찾아야 해. 정말 신난다![0x8018]

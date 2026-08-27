@@ -1,4 +1,4 @@
-The teachers are enjoying[0x8017]
-the balneary, but...[0x8017]
-A huge shadow rises[0x8017]
-just behind them...[0x8017]
+선생님들은 목욕탕을 즐기고 있었다.[0x8017]
+하지만... [0x8017]
+거대한 그림자가[0x8017]
+바로 뒤에서 솟아올랐다... [0x8017]

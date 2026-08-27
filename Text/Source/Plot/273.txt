@@ -1,0 +1,2 @@
+Esperar es un rollo.[0x8014]
+¿Vamos a buscarles?[0x8013]

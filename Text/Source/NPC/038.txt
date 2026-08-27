@@ -1,0 +1,6 @@
+¡Ah! ¡Shin chan![0x8010]
+¡Socorro![0x8009]
+No puedo volver.[0x8010]
+¡Llévame contigo, anda![0x8017]
+Pero... ¡No me dejes![0x8015]
+¡Shin-chaaan![0x800d]

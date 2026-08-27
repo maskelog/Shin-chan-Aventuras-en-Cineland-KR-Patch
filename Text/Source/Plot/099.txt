@@ -1,0 +1,6 @@
+Nos llevaremos bien.[0x8014]
+Seremos amigos.[0x800f]
+Me llaman Shin chan.[0x8014]
+¿Quieres que[0x800c]
+te llame Sun-chan,[0x8012]
+a conjunto?[0x800b]

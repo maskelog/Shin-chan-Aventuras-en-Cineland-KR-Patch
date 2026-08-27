@@ -1,0 +1,3 @@
+Al encajar ambos[0x8010]
+sus llaves, sellan[0x8012]
+la puerta del Palacio. [0x8017]

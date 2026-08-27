@@ -1,0 +1,4 @@
+¡Vamos, Shin chan![0x8012]
+¡¿No eres un guerrero?![0x8017]
+¡¡Pues a por ellos!![0x8014]
+¡Adelante!   [0x800d]

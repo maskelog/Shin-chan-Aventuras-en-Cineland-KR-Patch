@@ -1,0 +1,5 @@
+Vaya, ¿el traje de mono?[0x8018]
+[0x8000]
+Con él, los monos te[0x8014]
+tomarán por uno de los[0x8016]
+suyos y no te atacarán. [0x8018]

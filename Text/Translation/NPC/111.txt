@@ -1,2 +1,2 @@
-Against their spears, use[0x8018]
-Action Beams from afar![0x8018]
+창을 상대할 때는[0x8018]
+멀리서 액션 빔을 써![0x8018]

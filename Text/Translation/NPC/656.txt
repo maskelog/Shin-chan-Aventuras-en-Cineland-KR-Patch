@@ -1,2 +1,2 @@
-I wonder, who truly[0x8010]
-was the director?[0x8010]
+정말 누가[0x8010]
+원장이었을까?[0x8010]

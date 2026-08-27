@@ -1,0 +1,4 @@
+Aunque te hayas pasado[0x8016]
+una pantalla, vuelve a[0x8016]
+jugar. Seguro que quedan[0x8018]
+objetos interesantes.[0x8015]

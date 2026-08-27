@@ -1,2 +1,2 @@
-It was me![0x8000]
-I want to recruit you![0x8000]
+내가 깨웠어! [0x8000]
+너를 부하로 만들고 싶어! [0x8000]

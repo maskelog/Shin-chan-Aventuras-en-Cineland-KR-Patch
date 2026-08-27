@@ -1,1 +1,1 @@
-Today, we eat beef![0x800c]
+오늘은 소고기다! [0x800c]

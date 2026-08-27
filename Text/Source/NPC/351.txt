@@ -1,0 +1,3 @@
+Si pudiera volar[0x8010]
+¡sería fácil cruzar![0x8014]
+¿Qué traje me serviría?[0x8017]

@@ -1,0 +1,4 @@
+¿Así que los calcetines [0x8018]
+de Hiroshi apestan...? [0x8017]
+El enemigo se desmaya [0x8016]
+al olerlos, ¿verdad?[0x8014]

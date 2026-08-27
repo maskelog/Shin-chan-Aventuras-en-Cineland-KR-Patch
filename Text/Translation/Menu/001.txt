@@ -1,1 +1,1 @@
-I shoot a Beam with B.[0x8018]
+B로 광선을 쏴![0x8018]

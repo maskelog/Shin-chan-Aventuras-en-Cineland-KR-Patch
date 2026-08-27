@@ -1,0 +1,2 @@
+Con la puerta cerrada,[0x8016]
+no puedo entrar...[0x8012]

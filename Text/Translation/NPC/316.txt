@@ -1,4 +1,4 @@
-This area is[0x8000]
-pretty dangerous![0x8000]
-Be careful or you'll[0x8000]
-fall into a pit![0x8000]
+이 구역은[0x8000]
+아주 위험해![0x8000]
+조심하지 않으면[0x8000]
+구덩이에 빠져![0x8000]

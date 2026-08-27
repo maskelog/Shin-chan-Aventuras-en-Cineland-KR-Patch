@@ -1,2 +1,2 @@
-Use the walljump when[0x8016]
-two walls are close.[0x8016]
+두 벽이 가까울 때[0x8016]
+벽점프를 사용해.[0x8016]

@@ -1,0 +1,6 @@
+¡Quiero hacerme mayor![0x8016]
+[0x8000]
+Quiero ser mayor[0x8010]
+y salir con chicas[0x8012]
+monas como tú...[0x8010]
+¡Por eso! [0x800a]

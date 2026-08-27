@@ -1,0 +1,6 @@
+Cada vez que la use,[0x8014]
+necesitaré contraseña.[0x8016]
+Y a estas alturas, [0x8013]
+no podemos cambiarla. [0x8016]
+Lamento comunicaros [0x8014]
+¡que es para siempre![0x8015]

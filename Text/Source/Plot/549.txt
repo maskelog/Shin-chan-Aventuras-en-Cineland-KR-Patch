@@ -1,0 +1,6 @@
+Son brujas malvadas [0x8014]
+venidas a vuestro mundo [0x8018]
+para conquistarlo.           [0x801d]
+También hay monstruos. [0x8017]
+¡Fíjate, este [0x800e]
+se transforma en lobo! [0x8017]

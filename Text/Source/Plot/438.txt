@@ -1,0 +1,4 @@
+¡Shinnosuke! ¡El jefe es[0x8018]
+el Cerdito que suda![0x8014]
+¡Ve a por él! ¡Atacar[0x8015]
+a los demás es inútil![0x8016]

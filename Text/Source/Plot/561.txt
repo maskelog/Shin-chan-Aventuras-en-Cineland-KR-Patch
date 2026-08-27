@@ -1,0 +1,3 @@
+Estarán bien, no sufras.    [0x801c]
+Ellos quieren las cartas, [0x801a]
+les tienen como rehenes.[0x8018]

@@ -1,4 +1,4 @@
-In order to escape from[0x8018]
-the bad guys, the family[0x8018]
-ends up jumping off the[0x8018]
-plane with parachutes![0x8018]
+나쁜 녀석들에게서[0x8018]
+도망치기 위해 가족은[0x8018]
+결국 낙하산을 타고[0x8018]
+비행기에서 뛰어내린다![0x8018]

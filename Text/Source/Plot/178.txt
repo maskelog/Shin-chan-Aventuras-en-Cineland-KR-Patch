@@ -1,0 +1,4 @@
+¡Muy bien![0x800a]
+¡Papá! ¡Mamá![0x800d]
+Pulsad los comandos[0x8013]
+conmigo para ganarle![0x8015]

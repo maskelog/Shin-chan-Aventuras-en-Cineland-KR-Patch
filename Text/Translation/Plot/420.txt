@@ -1,2 +1,2 @@
-Stop saying dumb stuff![0x8010]
-Let's go already![0x8010]
+쓸데없는 소리 그만해![0x8010]
+얼른 가자![0x8010]

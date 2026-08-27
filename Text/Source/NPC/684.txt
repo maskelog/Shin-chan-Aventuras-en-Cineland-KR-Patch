@@ -1,0 +1,2 @@
+¡Hay tarjetas que están[0x8017]
+solo en el modo difícil![0x8018]

@@ -1,1 +1,1 @@
-Concert ticket[0x8014]
+아이템[0x8014]

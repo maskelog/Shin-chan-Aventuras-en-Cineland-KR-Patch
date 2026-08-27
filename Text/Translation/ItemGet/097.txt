@@ -1,2 +1,1 @@
-You got the 98th[0x8016]
-collectible card.[0x800a]
+카드 98![0x800a]

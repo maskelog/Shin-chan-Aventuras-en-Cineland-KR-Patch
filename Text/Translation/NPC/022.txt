@@ -1,2 +1,2 @@
-Tonight we will[0x8014]
-have fried chicken![0x8014]
+오늘 밤은[0x8014]
+치킨을 먹을 거야![0x8014]

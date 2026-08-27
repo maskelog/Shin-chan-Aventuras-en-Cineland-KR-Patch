@@ -1,0 +1,5 @@
+Caramba...[0x800a]
+Me llamo Fubukimaru.[0x8014]
+Y vosotros debéis ser[0x8015]
+los 3 humanos y 1 perro[0x8017]
+venidos para salvarnos. [0x8018]

@@ -1,0 +1,4 @@
+¡Salgamos de esta[0x8011]
+isla cuanto antes![0x8012]
+Ese tipo puede tramar[0x8015]
+cualquier cosa. [0x8010]

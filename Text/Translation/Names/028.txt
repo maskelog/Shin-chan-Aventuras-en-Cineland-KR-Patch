@@ -1,1 +1,1 @@
-Cinema-Land Staff[0x8014]
+영화랜드 직원[0x8014]

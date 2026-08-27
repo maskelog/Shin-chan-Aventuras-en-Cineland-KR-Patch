@@ -1,0 +1,4 @@
+¡No, Cerdito Valiente![0x8016]
+[0x8000]
+Tú eres mi amigo,[0x8011]
+¡un héroe salvador![0x8013]

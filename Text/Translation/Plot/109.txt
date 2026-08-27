@@ -1,2 +1,2 @@
-Shin-chan, when I saw you[0x8014]
-I remembered something... [0x8015]
+신짱아, 너를 보고[0x8014]
+뭔가 떠올랐어... [0x8015]

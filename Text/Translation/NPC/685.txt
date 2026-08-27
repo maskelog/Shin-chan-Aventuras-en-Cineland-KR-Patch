@@ -1,2 +1,2 @@
-This is not a good place[0x8018]
-to leave a kid alone...[0x8018]
+여기는 좋은 곳이 아니야[0x8018]
+아이를 혼자 두기엔 좋은 곳이 아니야...[0x8018]

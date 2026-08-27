@@ -1,3 +1,3 @@
-However, this is a trap[0x8013]
-that the White Snake Gang[0x8018]
-tended for him![0x8018]
+그러나 이것은 백화뱀단이[0x8013]
+그를 위해 파 놓은[0x8018]
+함정이었다![0x8018]

@@ -1,2 +1,2 @@
-Hello, dire! Look, here,[0x800c]
-I have lots of [quote]stomps[quote].[0x8016]
+안녕하세요, 원장님![0x800c]
+저 [quote]도짱[quote] 많이 모았어요.[0x8016]

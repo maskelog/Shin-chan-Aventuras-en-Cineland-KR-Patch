@@ -1,2 +1,2 @@
-The past was like this?[0x8018]
-Things changed so much![0x8018]
+옛날은 이랬어?[0x8018]
+정말 많이 변했네![0x8018]

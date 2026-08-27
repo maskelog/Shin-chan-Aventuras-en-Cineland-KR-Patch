@@ -1,3 +1,3 @@
-Con [uparrowchar] y B, alargas[0x8012]
-la lengua en vertical[0x8015]
-hacia arriba, sab�as?[0x8016]
+[uparrowchar]와 B를 누르면[0x8012]
+혀를 위로 쭉 내밀 수 있어[0x8015]
+알고 있었어?[0x8016]

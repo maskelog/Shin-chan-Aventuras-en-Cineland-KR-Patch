@@ -1,2 +1,2 @@
-Action Mask[0x800b]
-Here, the Action Stone. [0x8015]
+액션가면[0x800b]
+여기, 액션 스톤이야. [0x8015]

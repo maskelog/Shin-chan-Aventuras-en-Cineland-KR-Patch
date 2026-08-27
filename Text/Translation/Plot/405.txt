@@ -1,2 +1,2 @@
-Mom, dad, I want to enter[0x8017]
-the world of movies![0x8017]
+엄마, 아빠! 나도[0x8017]
+영화 속에 들어갈래![0x8017]

@@ -1,0 +1,4 @@
+Nené[0x8004]
+Fase O3[0x8007]
+Rana[0x8004]
+No superada[0x800b]

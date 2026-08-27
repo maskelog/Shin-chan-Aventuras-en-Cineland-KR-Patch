@@ -1,0 +1,5 @@
+¡Pensad en la carne![0x8014]
+[0x8000]
+¡Los filetes de primera[0x8017]
+esperan en la nevera![0x8015]
+¡Hoy cenamos carne![0x8013]

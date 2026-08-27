@@ -1,2 +1,2 @@
-They are going to launch[0x8018]
-an attack using the disk![0x8018]
+그들은 디스크를 이용해 공격을[0x8018]
+개시하려 하고 있다! [0x8018]

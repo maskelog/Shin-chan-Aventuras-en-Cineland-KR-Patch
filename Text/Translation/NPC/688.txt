@@ -1,4 +1,4 @@
-If you don't beat levels[0x8017]
-1 through 4, you can't[0x8017]
-enter the levels on the[0x8017]
-2nd floor... Remember it.[0x8017]
+레벨 1~4를 깨지 않으면[0x8017]
+[0x8017]
+2층 레벨에[0x8017]
+들어갈 수 없어... 기억해.[0x8017]

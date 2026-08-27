@@ -1,0 +1,6 @@
+¡Enhorabuena![0x800d]
+[0x8000]
+¡Has superado[0x800d]
+las 11 pantallas![0x8011]
+¡Eres el 1° visitante[0x8015]
+que lo consigue![0x8010]

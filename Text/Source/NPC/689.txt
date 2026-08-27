@@ -1,0 +1,4 @@
+En la pantalla que se[0x8015]
+abre con Start... [0x8012]
+Aparecen los objetos[0x8014]
+reunidos hasta ahora... [0x8018]

@@ -1,0 +1,2 @@
+¿Eh? Anda...[0x800c]
+¿Qué nos ha pasado? [0x8014]

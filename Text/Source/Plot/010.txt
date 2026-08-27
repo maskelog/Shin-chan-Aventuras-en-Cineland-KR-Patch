@@ -1,0 +1,4 @@
+Gracias, chico. [0x8010]
+Me has salvado la vida.[0x8017]
+Como recompensa, ¡toma[0x8016]
+galletas del armario![0x8015]

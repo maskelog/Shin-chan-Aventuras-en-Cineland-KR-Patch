@@ -1,0 +1,4 @@
+Si ya te has pasado una[0x8017]
+pantalla, puedes dejarla[0x8018]
+cuando quieras con Start[0x8018]
+y eligiendo SALIR con A.[0x8018]

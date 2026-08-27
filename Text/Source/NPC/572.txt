@@ -1,0 +1,2 @@
+Para cenar, hay puchero.[0x8018]
+[0x8000]

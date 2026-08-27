@@ -1,0 +1,7 @@
+Si queréis salvar[0x8011]
+el mundo, ¡tendréis[0x8013]
+que vencerme primero![0x8015]
+[0x8000]
+¡Vamos, que me aburro![0x8016]
+¡¡Entretenedme un poco!![0x8018]
+¡¡Quiero marcha!![0x8011]

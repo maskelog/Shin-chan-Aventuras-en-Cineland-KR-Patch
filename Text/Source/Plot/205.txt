@@ -1,0 +1,8 @@
+...[0x8003]
+[0x8000]
+¡Otra vez la misma[0x8012]
+historia! Es increíble.[0x8017]
+¡Eres la viva imagen[0x8014]
+del tío que hace siglos[0x8017]
+me obligó a conquistar[0x8016]
+el mundo y a su gente![0x8016]

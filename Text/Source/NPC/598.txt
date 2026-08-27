@@ -1,0 +1,3 @@
+Las atracciones aquí[0x8014]
+están en preparación. [0x8016]
+Esperen unos instantes.[0x8017]

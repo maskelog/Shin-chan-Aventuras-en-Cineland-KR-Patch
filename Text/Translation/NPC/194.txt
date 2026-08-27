@@ -1,4 +1,4 @@
-Be careful not to[0x8016]
-fall from now on![0x8016]
-This level has some[0x8016]
-loose floor panels![0x8016]
+조심해서[0x8016]
+이제 떨어지지 마![0x8016]
+이 레벨에는[0x8016]
+떨어지는 바닥이 있어![0x8016]

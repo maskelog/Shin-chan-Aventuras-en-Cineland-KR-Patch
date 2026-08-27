@@ -1,2 +1,2 @@
-Mom says blades and[0x8017]
-kids don't mix...[0x8017]
+엄마가 무기랑 아이는[0x8017]
+어울리지 않는다고... [0x8017]

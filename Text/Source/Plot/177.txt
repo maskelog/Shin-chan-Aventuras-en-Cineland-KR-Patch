@@ -1,0 +1,3 @@
+Esto está interesante.[0x8016]
+¡Tu fin está cerca![0x8013]
+¡No te aburrirás![0x8011]

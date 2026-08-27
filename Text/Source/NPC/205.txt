@@ -1,0 +1,4 @@
+Qué crío eres... [0x8011]
+¡No me das envidia![0x8013]
+¡Que lo digo en serio![0x8016]
+¡¿Me oyes Shinnosuke!?[0x8016]

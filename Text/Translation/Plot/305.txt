@@ -1,2 +1,2 @@
-Paradise King starts[0x8017]
-flinging dynamite sticks.[0x8017]
+파라다이스 킹이 다이너마이트를[0x8017]
+던지기 시작했다. [0x8017]

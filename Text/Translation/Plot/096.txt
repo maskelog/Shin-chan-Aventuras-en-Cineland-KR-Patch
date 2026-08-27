@@ -1,2 +1,2 @@
-Have you ever been told[0x8015]
-you are a bit bizarre?[0x8015]
+너 좀 별스럽다는[0x8015]
+말 들어본 적 있어?[0x8015]

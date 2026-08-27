@@ -1,2 +1,2 @@
-Dad, I came looking[0x8018]
-for you, go back home.[0x8018]
+아빠, 찾으러 왔어. [0x8018]
+집으로 돌아가자. [0x8018]

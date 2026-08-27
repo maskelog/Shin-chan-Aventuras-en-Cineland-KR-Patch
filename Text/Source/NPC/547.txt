@@ -1,0 +1,6 @@
+Puedes agarrarte[0x8010]
+a las tuberías, [0x8010]
+¿sabes?[0x8007]
+[0x8000]
+Eso sí, mucho ojo con[0x8015]
+el vapor que sueltan. [0x8016]

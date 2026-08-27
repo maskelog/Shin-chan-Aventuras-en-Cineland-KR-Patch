@@ -1,2 +1,1 @@
-This is it, we[0x8015]
-are back home...[0x8015]
+드디어 돌아왔구나... [0x8015]

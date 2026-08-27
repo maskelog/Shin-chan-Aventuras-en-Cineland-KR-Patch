@@ -1,4 +1,4 @@
-Here I go![0x8016]
-Take this! [0x8007]
-Soiled pants attack![0x8016]
-Whirlwind, gooo![0x800c]
+가볼게! [0x8016]
+받아라! [0x8007]
+오줌싸 개그 공격! [0x8016]
+회오리, 고우고우! [0x800c]

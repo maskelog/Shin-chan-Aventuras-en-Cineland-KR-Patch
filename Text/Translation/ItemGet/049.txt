@@ -1,2 +1,1 @@
-You got the 50th[0x8015]
-collectible card.[0x800a]
+카드 50![0x800a]

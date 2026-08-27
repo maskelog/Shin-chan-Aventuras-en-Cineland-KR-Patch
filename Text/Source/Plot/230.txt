@@ -1,0 +1,2 @@
+¿Un héroe, yo...?[0x8011]
+Cuéntame más.[0x800d]

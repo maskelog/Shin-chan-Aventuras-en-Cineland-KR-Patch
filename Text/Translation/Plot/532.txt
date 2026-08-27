@@ -1,2 +1,2 @@
-This is all your fault![0x8013]
-I won't let you leave![0x8013]
+모두 네 탓이다![0x8013]
+절대 보내지 않겠다![0x8013]

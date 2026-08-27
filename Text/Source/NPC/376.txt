@@ -1,0 +1,4 @@
+Ahora hay pinchos que [0x8016]
+se mueven. ¡Y duelen![0x8015]
+Calcula el tiempo y[0x8013]
+salta por encima.[0x8011]

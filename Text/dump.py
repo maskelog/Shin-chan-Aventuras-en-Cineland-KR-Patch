@@ -275,10 +275,11 @@ def dump(rom,offset):
 	x = 0
 	end = 0
 	while end == 0:
-		if short(rom,offset+(x*2)) < 32768:
-			result = result+(characterTable[short(rom,offset+(x*2))])
+		code = short(rom,offset+(x*2))
+		if code < len(characterTable):
+			result = result + characterTable[code]
 		else:
-			result = result+"["+str(hex(short(rom,offset+(x*2))))+"]"
+			result = result + "[" + str(hex(code)) + "]"
 			end = 1
 		x = x+1
 	return(result)
@@ -383,4 +384,5 @@ while i < 630: #Plot
 			w.write("\n")
 		j = j+1
 	i = i+1
+
 

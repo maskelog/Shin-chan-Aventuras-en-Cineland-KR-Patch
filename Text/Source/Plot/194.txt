@@ -1,0 +1,4 @@
+¡Nos está leyendo[0x8011]
+el pensamiento![0x800f]
+¡Por eso se anticipa[0x8014]
+a nuestros movimientos![0x8017]

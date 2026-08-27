@@ -1,1 +1,1 @@
-Items: Descriptions of[0x8018]
+아이템: 설명[0x8018]

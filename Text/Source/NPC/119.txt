@@ -1,0 +1,2 @@
+Como abeja, igual llegas[0x8018]
+a las tarjetas azules.[0x8016]

@@ -1,0 +1,4 @@
+Masao[0x8005]
+Fase O3[0x8007]
+Rana[0x8004]
+No superada[0x800b]

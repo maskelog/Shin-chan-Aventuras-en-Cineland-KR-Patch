@@ -1,0 +1,2 @@
+Mereció la pena remontar[0x8018]
+el tiempo hasta ahora.[0x8016]

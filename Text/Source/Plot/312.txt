@@ -1,0 +1,3 @@
+Mmm... [0x8007]
+[0x8000]
+¡¡Tienes toda la razón!![0x8018]

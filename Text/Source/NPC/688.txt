@@ -1,0 +1,4 @@
+Si no te pasas de la[0x8014]
+pantalla 1 a la 4... [0x8015]
+No puedes avanzar a la[0x8016]
+2ª planta... Tomo nota.[0x8017]

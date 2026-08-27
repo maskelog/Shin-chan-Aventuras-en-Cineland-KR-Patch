@@ -1,2 +1,2 @@
-Are you blind? The boat[0x8017]
-was blown to bits...![0x8017]
+눈이 멀었니? 배는 산산조각[0x8017]
+났잖아...! [0x8017]

@@ -1,4 +1,4 @@
-That suit is not going to[0x8018]
-be of any help here...[0x8018]
-Why don't you change[0x8018]
-to a different one?[0x8018]
+그 슈트는 여기서[0x8018]
+아무 도움도 안 돼...[0x8018]
+다른 슈트로[0x8018]
+바꾸는 게 어때?[0x8018]

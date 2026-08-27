@@ -1,2 +1,2 @@
-Well, for starters we[0x8017]
-stop that machine![0x8017]
+일단 저 기계부터[0x8017]
+멈춰야 해! [0x8017]

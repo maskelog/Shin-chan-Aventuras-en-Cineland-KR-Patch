@@ -1,0 +1,4 @@
+¡A ver a cuántos rivales[0x8018]
+puedes vencer! [0x800f]
+¡Cuando llegues a 1OO, [0x8017]
+ganas la partida![0x8011]

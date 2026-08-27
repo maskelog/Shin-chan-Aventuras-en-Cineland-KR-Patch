@@ -1,0 +1,6 @@
+Yoshirín[0x8008]
+¿Reúnes tarjetas azules?[0x8018]
+Mira tu colección en el [0x8018]
+mostrador de la derecha[0x8017]
+Sería genial reunir las[0x8017]
+escenas famosas, ¿eh?[0x8015]

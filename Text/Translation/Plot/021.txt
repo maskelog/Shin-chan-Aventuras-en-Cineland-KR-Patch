@@ -1,2 +1,2 @@
-Hey, the monkey suit.[0x8017]
-I'll try it on, mhm.  [0x801a]
+이봐, 원숭이 슈트다.[0x8017]
+입어 볼게, 음.[0x801a]

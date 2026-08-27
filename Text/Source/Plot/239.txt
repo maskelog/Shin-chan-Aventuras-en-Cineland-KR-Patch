@@ -1,0 +1,2 @@
+¿Quieres evacuar[0x8010]
+la base entera?[0x800f]

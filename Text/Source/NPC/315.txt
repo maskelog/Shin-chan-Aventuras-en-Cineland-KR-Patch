@@ -1,0 +1,4 @@
+¡Esta zona es peligrosa![0x8018]
+[0x8000]
+Cuidado con caerte entre[0x8018]
+los edificios, ¿eh?[0x8013]

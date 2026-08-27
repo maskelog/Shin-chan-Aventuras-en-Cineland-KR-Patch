@@ -1,2 +1,2 @@
-We are having[0x8000]
-soup tonight.[0x8000]
+오늘 밤은[0x8000]
+수프를 먹을 거야.[0x8000]

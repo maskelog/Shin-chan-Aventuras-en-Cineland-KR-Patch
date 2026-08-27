@@ -1,2 +1,2 @@
-Are you thinking[0x8014]
-of running away?![0x8014]
+도망칠 생각이냐?![0x8014]
+겁쟁이 녀석![0x8014]

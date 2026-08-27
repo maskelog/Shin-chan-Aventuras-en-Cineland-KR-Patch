@@ -1,0 +1,2 @@
+Ruedan una peli... [0x8013]
+¿Y las cámaras? [0x8010]

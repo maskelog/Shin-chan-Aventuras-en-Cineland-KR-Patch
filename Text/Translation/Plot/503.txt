@@ -1,1 +1,1 @@
-We are outside. [0x800f]
+밖으로 나왔어.[0x800f]

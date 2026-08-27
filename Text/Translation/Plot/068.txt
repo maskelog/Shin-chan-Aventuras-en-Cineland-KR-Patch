@@ -1,2 +1,2 @@
-A group of monkeys leads[0x8014]
-them to the train tracks.[0x8017]
+원숭이 무리가 그들을[0x8014]
+철길로 이끈다.[0x8017]

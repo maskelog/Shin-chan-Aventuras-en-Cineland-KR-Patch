@@ -1,2 +1,1 @@
-You got the 47th[0x8015]
-collectible card.[0x800a]
+카드 47![0x800a]

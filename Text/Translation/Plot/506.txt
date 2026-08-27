@@ -1,3 +1,3 @@
-The stamps... So then[0x8016]
-it wasn't a dream...[0x8012]
-That really happened?[0x8017]
+도장이라니... 그럼[0x8016]
+꿈이 아니었어...[0x8012]
+정말 있었던 일이야?[0x8017]

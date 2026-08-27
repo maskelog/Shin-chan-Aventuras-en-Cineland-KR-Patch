@@ -1,2 +1,1 @@
-You got the 45th[0x8015]
-collectible card.[0x800a]
+카드 45![0x800a]

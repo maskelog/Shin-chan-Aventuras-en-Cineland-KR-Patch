@@ -1,0 +1,4 @@
+Yoshirín[0x8008]
+En el modo fácil no[0x8013]
+están todos los cromos.[0x8017]
+¡Anímate al difícil![0x8014]

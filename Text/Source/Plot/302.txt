@@ -1,0 +1,2 @@
+Juntos, vuelven al barco[0x8018]
+y se alejan de la isla.[0x8017]

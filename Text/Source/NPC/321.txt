@@ -1,0 +1,2 @@
+Cuántos colgadores...[0x8015]
+¿Adónde llevarán?[0x8011]

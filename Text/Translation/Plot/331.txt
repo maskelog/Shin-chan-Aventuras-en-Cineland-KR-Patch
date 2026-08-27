@@ -1,2 +1,2 @@
-Your parents are[0x8018]
-kids once more.[0x8018]
+부모님들은 다시[0x8018]
+아이가 된 거야. [0x8018]

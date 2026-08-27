@@ -1,4 +1,4 @@
-Upon arrival, they are[0x8017]
-attacked by ninjas![0x8017]
-Luckily a warrior comes[0x8017]
-to their rescue.[0x8017]
+도착하자마자 닌자들의[0x8017]
+공격을 받았다! [0x8017]
+다행히 무사가 나타나[0x8017]
+그들을 구해 주었다.[0x8017]

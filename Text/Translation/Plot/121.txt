@@ -1,4 +1,4 @@
-Thanks to Lulu's[0x800f]
-lifeboat, they[0x8013]
-managed to escape[0x800e]
-just in time.[0x800e]
+루루의 구명보트 덕분에[0x800f]
+그들은 간신히[0x8013]
+시간 안에 탈출할 수[0x800e]
+있었다.[0x800e]

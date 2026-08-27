@@ -1,0 +1,3 @@
+Vale, vale. [0x800c]
+Os ayudaremos. [0x800f]
+¡Pero luego nos vamos![0x8016]

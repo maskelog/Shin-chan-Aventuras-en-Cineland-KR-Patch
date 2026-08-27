@@ -1,4 +1,4 @@
-Alright![0x800a]
-Mom! Dad![0x800d]
-Mash the buttons with[0x8013]
-me and we'll beat him![0x8015]
+좋았어! [0x800a]
+엄마! 아빠! [0x800d]
+같이 버튼 눌러서 녀석을[0x8013]
+쓰러뜨리자! [0x8015]

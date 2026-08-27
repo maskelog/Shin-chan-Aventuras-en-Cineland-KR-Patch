@@ -1,2 +1,1 @@
-Shin-chan comes[0x8015]
-to the rescue![0x8015]
+신짱이 구하러 왔다! [0x8015]

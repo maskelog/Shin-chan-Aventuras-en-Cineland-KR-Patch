@@ -1,4 +1,4 @@
-Silence! Do not speak[0x8013]
-or I won't take[0x8013]
-responsibility of[0x8013]
-what happens next.[0x8013]
+닥쳐라! 더 말하면[0x8013]
+앞으로 무슨 일이 생겨도[0x8013]
+책임지지 않겠다.[0x8013]
+알겠느냐.[0x8013]

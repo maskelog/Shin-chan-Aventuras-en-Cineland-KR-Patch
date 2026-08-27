@@ -1,0 +1,4 @@
+¡Ésa es! ¡Ésa es[0x8010]
+la reacción que buscaba![0x8018]
+¡Eso es Boboenergía![0x8014]
+[0x8000]

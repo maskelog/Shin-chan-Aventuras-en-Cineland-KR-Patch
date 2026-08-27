@@ -1,0 +1,6 @@
+Si no hacemos algo,[0x8013]
+¡el mundo entero[0x8010]
+peligrará! ¡Por favor![0x8016]
+¡Vosotros sois[0x800e]
+los únicos[0x800a]
+que vais a creerme![0x8013]

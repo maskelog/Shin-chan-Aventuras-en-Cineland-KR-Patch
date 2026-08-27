@@ -1,2 +1,1 @@
-You got the item [0x8010]
-[quote]english course[quote]. [0x8013]
+카드 117![0x8013]

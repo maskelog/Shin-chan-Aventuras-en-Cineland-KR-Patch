@@ -1,4 +1,4 @@
-This disk contains a[0x8018]
-very dangerous virus.[0x8018]
-This computer virus is[0x8018]
-known as Brave Pig![0x8018]
+이 디스크에는 매우 위험한[0x8018]
+바이러스가 담겨 있다. [0x8018]
+이 컴퓨터 바이러스의 이름은[0x8018]
+브레이브 피그! [0x8018]
